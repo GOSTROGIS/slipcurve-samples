@@ -1,0 +1,49 @@
+{
+  "id": "ab-pufpp-designated",
+  "title": "Alberta PUFPP designated areas; permit and conditions required",
+  "output": "data/canada-expansion6/ab-pufpp-designated.geojson",
+  "sourceUrl": "https://www.alberta.ca/personal-use-forest-products-permit",
+  "license": "Open Government Licence — Alberta; exact current service item licensing declaration",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 13600,
+  "requestedObjectIds": 13600,
+  "returnedObjectIds": 13600,
+  "skippedRows": 0,
+  "normalizedEmptyPolygonIds": [
+    "130461"
+  ],
+  "normalizedEmptyPolygonCount": 1,
+  "missingGeometryCount": 1,
+  "inventoryVerifiedBeforeAndAfter": true,
+  "sourceIdInventorySha256": "32dbb98c230fc76f797b415bcd2cd4063953821927f6788407b7b16850b00185",
+  "sourceUpdatedAt": null,
+  "sourceDataLastEditDate": null,
+  "sourceMaintenanceLastEditDate": null,
+  "sourceSchemaLastEditDate": null,
+  "publishedDataRevisionAvailable": false,
+  "sourceDateNote": "Provider publishes no data-edit timestamp; HTTP maintenance and retrieval dates do not date the geometry.",
+  "partitionCoverageVerifiedBeforeAndAfter": true,
+  "coverageGuard": {
+    "where": "HarvestStatus IS NULL OR HarvestStatus NOT IN ('Area Not Permitted for harvest under a personal use forest product permit.','Area Permitted for harvest under a personal use forest product permit.','Grazing Lease area may permit with conditions.','Grazing Reserve area may permit with conditions.') OR (HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND (FA_NAME IS NULL OR FA_NAME NOT IN ('Calgary Forest Area','Edson Forest Area','Fort McMurray Forest Area','Grande Prairie Forest Area','High Level Forest Area','Lac La Biche Forest Area','Peace River Forest Area','Rocky Mountain House Forest Area','Slave Lake Forest Area','Whitecourt Forest Area','non Forest Area')))",
+    "expectedCount": 0
+  },
+  "featureCount": 13600,
+  "bounds": [
+    -120.00140068020488,
+    48.99774329229718,
+    -110.0057285973495,
+    60.00046984826287
+  ],
+  "sourcePublishedAt": null,
+  "receivedBytes": 76679980,
+  "etag": "\"8275c50b\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "Published Web Mercator EPSG:3857 source explicitly requested as WGS84 GeoJSON with outSR=4326. Full geometry retained without rounding, simplification, clipping, buffering or sliver removal. Published categories describe availability subject to obtaining a PUFPP and conditions, not individual issued permits.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "39970e3538fb314c70f882e900eac2dfd560ac425edbaefdfab04fa87ea5c195",
+  "byteSize": 74953163
+}

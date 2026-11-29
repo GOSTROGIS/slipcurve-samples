@@ -1,0 +1,312 @@
+{
+  "id": "ab-pufpp-availability",
+  "checkedAt": "2026-10-25T10:05:48.870038+00:00",
+  "classification": "Designated availability for personal-use forest-products permits; not a register of issued permits, commercial cutting licences, actual harvest or unconditional permission.",
+  "officialSourceChain": {
+    "page": "https://www.alberta.ca/personal-use-forest-products-permit",
+    "application": "https://geospatial.alberta.ca/portal/apps/experiencebuilder/experience/?id=bd81b8b150b24573a4a8aae2bac41168",
+    "webmap": "https://geospatial.alberta.ca/portal/sharing/rest/content/items/a63561b068884bed8f807597b8ceb00e/data?f=json",
+    "serviceItem": "https://geospatial.alberta.ca/portal/sharing/rest/content/items/1c4602026519408cbd9ad8c67b612397?f=json",
+    "layer": "https://geospatial.alberta.ca/mimas/rest/services/puffp/puffp/MapServer/143"
+  },
+  "fullExtraction": {
+    "partitionCount": 14,
+    "recordCount": 24320,
+    "polygonCount": 24316,
+    "uniqueObjectIds": 24320,
+    "missingGeometryIds": [
+      130461,
+      132663,
+      133246,
+      134215
+    ],
+    "statusCounts": {
+      "Area Not Permitted for harvest under a personal use forest product permit.": 8830,
+      "Area Permitted for harvest under a personal use forest product permit.": 13600,
+      "Grazing Lease area may permit with conditions.": 1700,
+      "Grazing Reserve area may permit with conditions.": 190
+    },
+    "bytes": 178751244,
+    "noSimplification": true,
+    "noBuffering": true,
+    "noDroppedRecords": true,
+    "freshFullInventoryReconciled": true,
+    "freshInventoryResponseBytes": 170286,
+    "freshInventorySha256": "2f870f3e50d3df4701a50b7323ef99c104bd17598208c92b96ad549a018c218a",
+    "sourceFeatureRevisionAvailable": false
+  },
+  "partitions": [
+    {
+      "id": "ab-pufpp-not-permitted-non-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'non Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "non Forest Area",
+      "records": 3063,
+      "polygons": 3063,
+      "missingGeometryIds": [],
+      "bytes": 18519017,
+      "sha256": "e37b9dbc733ca4ff3f9074b1488090686cad0b8719d6d15ed88ae368b2563f09",
+      "retrievedAt": "2026-10-25T10:03:14.831Z",
+      "idInventorySha256": "4483180c2ca4367c5ca9d7b1648e5b965ac531f2573528351eb0ca1ef9d25e3b"
+    },
+    {
+      "id": "ab-pufpp-designated",
+      "where": "HarvestStatus = 'Area Permitted for harvest under a personal use forest product permit.'",
+      "status": "Area Permitted for harvest under a personal use forest product permit.",
+      "forestArea": null,
+      "records": 13600,
+      "polygons": 13599,
+      "missingGeometryIds": [
+        130461
+      ],
+      "bytes": 74953163,
+      "sha256": "39970e3538fb314c70f882e900eac2dfd560ac425edbaefdfab04fa87ea5c195",
+      "retrievedAt": "2026-10-25T10:03:14.835Z",
+      "idInventorySha256": "32dbb98c230fc76f797b415bcd2cd4063953821927f6788407b7b16850b00185"
+    },
+    {
+      "id": "ab-pufpp-grazing-lease",
+      "where": "HarvestStatus = 'Grazing Lease area may permit with conditions.'",
+      "status": "Grazing Lease area may permit with conditions.",
+      "forestArea": null,
+      "records": 1700,
+      "polygons": 1697,
+      "missingGeometryIds": [
+        132663,
+        133246,
+        134215
+      ],
+      "bytes": 3570980,
+      "sha256": "fa0e000bce6496140e71b062c33eca5091e3311e0ca128c8cdb40f4da22ceb85",
+      "retrievedAt": "2026-10-25T10:03:27.787Z",
+      "idInventorySha256": "e9864844c5a11259eef8e4d766ccaeab1f87cf246b50adae7dd65c7cecc46140"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-calgary-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Calgary Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Calgary Forest Area",
+      "records": 321,
+      "polygons": 321,
+      "missingGeometryIds": [],
+      "bytes": 6855563,
+      "sha256": "fc3120a55492f70956f29a0705289ccabaad0dddfacdc72b50526d65ebc14d0f",
+      "retrievedAt": "2026-10-25T10:03:37.001Z",
+      "idInventorySha256": "1ca742a8eac3b382df400f1f4ee33705112cb588491f7069d2024d061d274c06"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-rocky-mountain-house-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Rocky Mountain House Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Rocky Mountain House Forest Area",
+      "records": 374,
+      "polygons": 374,
+      "missingGeometryIds": [],
+      "bytes": 14492044,
+      "sha256": "84bcbedbb97f41448a9ccb1f20430a5f3eb9f0696444f2a6abd2428a4c78609a",
+      "retrievedAt": "2026-10-25T10:03:44.021Z",
+      "idInventorySha256": "cabba92cfd3699dae51902599c14449a247779741bd0ee6a4859e2e81b781e5b"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-edson-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Edson Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Edson Forest Area",
+      "records": 493,
+      "polygons": 493,
+      "missingGeometryIds": [],
+      "bytes": 11295096,
+      "sha256": "ecf1740ee611cc270f67bc1a5549f49f52291c7b22a9f417a7bd2419ca26630d",
+      "retrievedAt": "2026-10-25T10:03:52.878Z",
+      "idInventorySha256": "b395a6020fdda663e4b7042a3e0333d13e4316410af2ee8e1ffd443d9eb68d83"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-grande-prairie-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Grande Prairie Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Grande Prairie Forest Area",
+      "records": 660,
+      "polygons": 660,
+      "missingGeometryIds": [],
+      "bytes": 5999649,
+      "sha256": "13c12acbe37e5f5099cc35acd333dde12554d941030b5690d9a3a7dc38799f40",
+      "retrievedAt": "2026-10-25T10:04:00.856Z",
+      "idInventorySha256": "325696737317e0ab259c7960e4424660d16d2666d7bd2b4b95c1743ab8c400be"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-fort-mcmurray-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Fort McMurray Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Fort McMurray Forest Area",
+      "records": 702,
+      "polygons": 702,
+      "missingGeometryIds": [],
+      "bytes": 7425569,
+      "sha256": "fb540745b5de92f25becdfbee895e1b0c565bf2ad53b14db02bd3de07796fae3",
+      "retrievedAt": "2026-10-25T10:04:07.621Z",
+      "idInventorySha256": "7096633287bd0359d0ee0db11019559f6e63496060be616df5ede79608dbf1eb"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-high-level-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'High Level Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "High Level Forest Area",
+      "records": 948,
+      "polygons": 948,
+      "missingGeometryIds": [],
+      "bytes": 7881535,
+      "sha256": "126441f1805d35719995a825e8d1c82644c54f485d4c04a0d7d0e9cec5a05168",
+      "retrievedAt": "2026-10-25T10:04:14.406Z",
+      "idInventorySha256": "d914aacaf6355b80d59abf27b185d665b7dc34464b77b631c691ddbd04cd1da6"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-lac-la-biche-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Lac La Biche Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Lac La Biche Forest Area",
+      "records": 517,
+      "polygons": 517,
+      "missingGeometryIds": [],
+      "bytes": 4671566,
+      "sha256": "68b2240f187e3be64eb5ed40d98bc966d6b01eae7f712bd47853a278796ce6c8",
+      "retrievedAt": "2026-10-25T10:04:19.132Z",
+      "idInventorySha256": "635f4ccb1aff619537b620daafb4615132a11ac8237b266eeefaf1375eeaf7f4"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-whitecourt-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Whitecourt Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Whitecourt Forest Area",
+      "records": 270,
+      "polygons": 270,
+      "missingGeometryIds": [],
+      "bytes": 9536847,
+      "sha256": "3d430d4d98899ee4162ce833e3f344345c78116e6b8c93a4d5f12ce06559b09c",
+      "retrievedAt": "2026-10-25T10:04:23.337Z",
+      "idInventorySha256": "3860c8e116fd37308d750b5de1da8428c736068232c69c7b3ad7ebb1e2354bd5"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-slave-lake-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Slave Lake Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Slave Lake Forest Area",
+      "records": 720,
+      "polygons": 720,
+      "missingGeometryIds": [],
+      "bytes": 6854569,
+      "sha256": "c3a72bbdc031cff9ab8cec568d36f00dc5aa2546551dd50694e76b3b9654869b",
+      "retrievedAt": "2026-10-25T10:04:23.889Z",
+      "idInventorySha256": "b940b8a21507020d8d9aba461dbefaff8a60012ac8b20b9dbd1e176c0cd60ea1"
+    },
+    {
+      "id": "ab-pufpp-not-permitted-peace-river-forest-area",
+      "where": "HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND FA_NAME = 'Peace River Forest Area'",
+      "status": "Area Not Permitted for harvest under a personal use forest product permit.",
+      "forestArea": "Peace River Forest Area",
+      "records": 762,
+      "polygons": 762,
+      "missingGeometryIds": [],
+      "bytes": 6309997,
+      "sha256": "40f4be49f5395914cad1f8be6d6ea8bd6409318e7f0065924e9a2bfe9eff9cab",
+      "retrievedAt": "2026-10-25T10:04:28.959Z",
+      "idInventorySha256": "78a13fce1a1d544a538c2b80e725724462676ba73a70e460f1c9d76bf5d148e4"
+    },
+    {
+      "id": "ab-pufpp-grazing-reserve",
+      "where": "HarvestStatus = 'Grazing Reserve area may permit with conditions.'",
+      "status": "Grazing Reserve area may permit with conditions.",
+      "forestArea": null,
+      "records": 190,
+      "polygons": 190,
+      "missingGeometryIds": [],
+      "bytes": 385649,
+      "sha256": "02759c27606714f4caaf3a0d62e04e68fd9a2a5561290260ca310341bec61b0c",
+      "retrievedAt": "2026-10-25T10:04:29.293Z",
+      "idInventorySha256": "35906158e9284b4b93578b7c5d82e103403a9ffe2224a7869e3ac9134f40cd8b"
+    }
+  ],
+  "partitionCoverageGuard": {
+    "checkedAt": "2026-10-25T10:02:27.650092+00:00",
+    "where": "HarvestStatus IS NULL OR HarvestStatus NOT IN ('Area Not Permitted for harvest under a personal use forest product permit.','Area Permitted for harvest under a personal use forest product permit.','Grazing Lease area may permit with conditions.','Grazing Reserve area may permit with conditions.') OR (HarvestStatus = 'Area Not Permitted for harvest under a personal use forest product permit.' AND (FA_NAME IS NULL OR FA_NAME NOT IN ('Calgary Forest Area','Edson Forest Area','Fort McMurray Forest Area','Grande Prairie Forest Area','High Level Forest Area','Lac La Biche Forest Area','Peace River Forest Area','Rocky Mountain House Forest Area','Slave Lake Forest Area','Whitecourt Forest Area','non Forest Area')))",
+    "url": "https://geospatial.alberta.ca/mimas/rest/services/puffp/puffp/MapServer/143/query?f=json&where=HarvestStatus+IS+NULL+OR+HarvestStatus+NOT+IN+%28%27Area+Not+Permitted+for+harvest+under+a+personal+use+forest+product+permit.%27%2C%27Area+Permitted+for+harvest+under+a+personal+use+forest+product+permit.%27%2C%27Grazing+Lease+area+may+permit+with+conditions.%27%2C%27Grazing+Reserve+area+may+permit+with+conditions.%27%29+OR+%28HarvestStatus+%3D+%27Area+Not+Permitted+for+harvest+under+a+personal+use+forest+product+permit.%27+AND+%28FA_NAME+IS+NULL+OR+FA_NAME+NOT+IN+%28%27Calgary+Forest+Area%27%2C%27Edson+Forest+Area%27%2C%27Fort+McMurray+Forest+Area%27%2C%27Grande+Prairie+Forest+Area%27%2C%27High+Level+Forest+Area%27%2C%27Lac+La+Biche+Forest+Area%27%2C%27Peace+River+Forest+Area%27%2C%27Rocky+Mountain+House+Forest+Area%27%2C%27Slave+Lake+Forest+Area%27%2C%27Whitecourt+Forest+Area%27%2C%27non+Forest+Area%27%29%29%29&returnCountOnly=true&returnGeometry=false",
+    "count": 0,
+    "responseBytes": 11,
+    "responseSha256": "618de7d9f46f3f697d827a1b6d84974760d5deda62e4e592adaa3c646602a94c",
+    "meaning": "Exact complement of all 14 partitions, including null statuses and null/new forest-area names for prohibited status."
+  },
+  "rawOfficialEvidence": {
+    "serviceItemUrl": {
+      "url": "https://geospatial.alberta.ca/portal/sharing/rest/content/items/1c4602026519408cbd9ad8c67b612397?f=json",
+      "bytes": 4959,
+      "sha256": "4815306534a0f4ec1c6f00b066dfcf8f4a0c5b6fb1a9b4f03883f6e05578f1b3"
+    },
+    "webmapItemUrl": {
+      "url": "https://geospatial.alberta.ca/portal/sharing/rest/content/items/a63561b068884bed8f807597b8ceb00e/data?f=json",
+      "bytes": 7513,
+      "sha256": "a5e3097a660ea6bc3681aad1ece2a64daee30ada67915e0a8d6774ac97d6ee46"
+    },
+    "layerUrl": {
+      "url": "https://geospatial.alberta.ca/mimas/rest/services/puffp/puffp/MapServer/143?f=json",
+      "bytes": 9069,
+      "sha256": "9b43ae001927c6c051bcff6afd41af2848bb658a159047c7048964ec3b53dea1"
+    }
+  },
+  "emptyGeometryEvidence": {
+    "path": "data/canada-expansion6/source-empty-geometries.json",
+    "bytes": 3341,
+    "sha256": "2d94d895d4ab7c9ed8fa7c989c4c0ff5187b7cb49cb8eec6eb744716e4252490",
+    "meaning": "All four records independently return empty native rings and source area/length zero; null geometry preserves the records without fabricating locations."
+  },
+  "licence": {
+    "name": "Open Government Licence — Alberta",
+    "url": "https://open.alberta.ca/licence",
+    "appliesToExactService": true,
+    "evidence": "Exact service item 1c4602026519408cbd9ad8c67b612397 licenseInfo states that access/use is governed by OGL-Alberta, in force as of access. Current official application has the same explicit OGL-Alberta condition.",
+    "licenseInfoHtml": "<div style='text-align:Left;font-size:12pt'><p><span>Access Constraints: Other Restrictions</span></p><p><span>To access the data you must agree to the terms of the Open Government Licence - Alberta.</span></p><p><span>Use Constraints: Licence</span></p><p><span>Your use of this information will be governed by the terms of the Open Government Licence - Alberta, in force as of the date you accessed the information, found at https://open.alberta.ca/licence</span></p><p><span>Use Limitation: Distribution Liability</span></p><p><span>Distribution Liability: Under the terms of the Open Government Licence - Alberta, the Information is licensed as is, and the Information Provider excludes all representations, warranties, obligations, and liabilities, whether express or implied, to the maximum extent permitted by law. The Information Provider is not liable for any errors or omissions in the Information, and will not under any circumstances be liable for any direct, indirect, special, incidental, consequential, or other loss, injury or damage caused by its use or otherwise arising in connection with this licence or the Information, even if specifically advised of the possibility of such loss, injury or damage.</span></p></div>",
+    "licenceTextRetrieval": "Canonical licence returned HTTP 403 in browser-fetch and urllib during this verification. No claim of a newly retrieved raw licence text/hash. Exact service-level licensing declaration was retrieved successfully.",
+    "attribution": "Contains information licensed under the Open Government Licence — Alberta. Government of Alberta; include licence link and identify modifications.",
+    "restrictions": "Preserve attribution and licence link; no endorsement; no warranty. Do not include official logos as licensed data."
+  },
+  "dates": {
+    "serviceItemCreatedAt": "2024-10-24T14:55:30.954000Z",
+    "serviceItemModifiedAt": "2025-08-26T21:45:58.831000Z",
+    "appModifiedAt": "2026-07-20T16:52:30.204000Z",
+    "featureDateFields": [],
+    "layerEditingInfo": null,
+    "interpretation": "Item modification/application update dates are not a feature revision date, permit issue/expiry date or legal-effective date. This is the current published map at retrieval. Individual PUFPPs expire 30 days after issue."
+  },
+  "sourceSemantics": {
+    "sources": [
+      "https://www.alberta.ca/personal-use-forest-products-permit",
+      "https://www.alberta.ca/system/files/custom_downloaded_images/af-pufpp-terms-and-conditions.pdf"
+    ],
+    "summary": "The official page says a PUFPP is required for harvest and can only be used in designated areas. Small-scale personal use only, no resale; permit document must be carried when cutting/transporting. Area-specific permit conditions and site/access restrictions apply. A map polygon grants no permit by itself. Grazing lease/reserve categories require contact with the leaseholder/reserve manager and conditions.",
+    "publishedDescriptions": [
+      {
+        "HarvestStatus": "Grazing Lease area may permit with conditions.",
+        "Description": "A PUFPP may be used on agricultural Crown land within a forest area. If you wish to use your PUFPP on an agricultural disposition, such as a grazing lease, you must contact the leaseholder first. See <a href=\"https://www.alberta.ca/recreation-on-agricultural-public-land\">Recreation on Agricultural Public Land</a>."
+      },
+      {
+        "HarvestStatus": "Area Not Permitted for harvest under a personal use forest product permit.",
+        "Description": "Please find another area which is permitted for PUFPP. "
+      },
+      {
+        "HarvestStatus": "Area Permitted for harvest under a personal use forest product permit.",
+        "Description": "Please read the Terms and Conditions, and fill out the <a href=\"https://extranet.gov.ab.ca/env/treecuttingpermits/permits/\">permit form</a>."
+      },
+      {
+        "HarvestStatus": "Grazing Reserve area may permit with conditions.",
+        "Description": "A PUFPP may be used on agricultural Crown land designated as a grazing reserve. Contact the reserve manager first. See <a href=\"https://www.alberta.ca/recreation-on-agricultural-public-land\">Recreation on Agricultural Public Land</a>."
+      }
+    ]
+  },
+  "sourceStability": {
+    "notes": [
+      "Current official webmap and service metadata identify layer 143, PUFPP Layer. App dataSources still contains a stale /69 PUFFP Permission reference, which returns errors. Verify layer name/schema against service metadata each run rather than trusting stale app child IDs.",
+      "Older explicitly licensed titan/pufpp/christmas_tree_and_firewood_harvest_areas/MapServer/0 is a different 34,958-record layer, 5,982 Permitted / 28,976 Not Permitted. It is not the current official webmap layer and is rejected for this current-use milestone.",
+      "OBJECTID is the sole technical key; no GlobalID or long-term permit ID is supplied. Treat IDs as snapshot identities, check inventory before/after retrieval, and use composite source/service/layer/OID identifiers.",
+      "Keep all four categories, with prohibited and conditional categories visually distinct. Never present conditional grazing categories as unconditional permitted areas."
+    ]
+  },
+  "validationLimits": "Every partition is individually bracketed by IDs/count/schema/coverage checks and retains its own retrieval date. The provider supplies no feature-edit timestamp, so coordinate changes under identical IDs cannot be ruled out by revision checks. This is not an atomic provincewide temporal snapshot. Structural validation does not certify topology, overlap, land rights or legal permission."
+}
