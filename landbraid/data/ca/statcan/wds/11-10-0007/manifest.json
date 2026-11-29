@@ -1,0 +1,2206 @@
+{
+ "table": "11-10-0007",
+ "productId": 11100007,
+ "title": "Tax filers and dependants with income by source of income",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2025-07-18T08:30",
+ "cubeStartDate": "2000-01-01",
+ "cubeEndDate": "2023-01-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110000701",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/11100007-eng.zip",
+ "archiveBytes": 4733337,
+ "archiveSha256": "4a5bdf4cda5f1e89e7d4fe25ee55eb09aefa708413b674aef402d304e99b2086",
+ "retrievedAt": "2026-11-23T18:22:02+00:00",
+ "rowsInSource": 348948,
+ "rowsKept": 348948,
+ "filter": null,
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "249": "Persons",
+  "81": "Dollars"
+ },
+ "scalarFactors": {
+  "0": "units",
+  "3": "thousands"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Canada",
+     "parentMemberId": null,
+     "classificationCode": "11124",
+     "geoLevel": null,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Newfoundland and Labrador",
+     "parentMemberId": 1,
+     "classificationCode": "10",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "St. John's, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "001",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "49": {
+     "memberNameEn": "Bay Roberts, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "005",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "50": {
+     "memberNameEn": "Grand Falls-Windsor, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "010",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "184": {
+     "memberNameEn": "Gander, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "011",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "51": {
+     "memberNameEn": "Corner Brook, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "015",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "52": {
+     "memberNameEn": "Non CMA-CA, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "10000",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Prince Edward Island",
+     "parentMemberId": 1,
+     "classificationCode": "11",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "53": {
+     "memberNameEn": "Charlottetown, Prince Edward Island",
+     "parentMemberId": 4,
+     "classificationCode": "105",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "54": {
+     "memberNameEn": "Summerside, Prince Edward Island",
+     "parentMemberId": 4,
+     "classificationCode": "110",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "55": {
+     "memberNameEn": "Non CMA-CA, Prince Edward Island",
+     "parentMemberId": 4,
+     "classificationCode": "11100",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Nova Scotia",
+     "parentMemberId": 1,
+     "classificationCode": "12",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Halifax, Nova Scotia",
+     "parentMemberId": 5,
+     "classificationCode": "205",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "56": {
+     "memberNameEn": "Kentville, Nova Scotia",
+     "parentMemberId": 5,
+     "classificationCode": "210",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "57": {
+     "memberNameEn": "Truro, Nova Scotia",
+     "parentMemberId": 5,
+     "classificationCode": "215",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "58": {
+     "memberNameEn": "New Glasgow, Nova Scotia",
+     "parentMemberId": 5,
+     "classificationCode": "220",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "59": {
+     "memberNameEn": "Cape Breton, Nova Scotia",
+     "parentMemberId": 5,
+     "classificationCode": "225",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "60": {
+     "memberNameEn": "Non CMA-CA, Nova Scotia",
+     "parentMemberId": 5,
+     "classificationCode": "12200",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "New Brunswick",
+     "parentMemberId": 1,
+     "classificationCode": "13",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "43": {
+     "memberNameEn": "Moncton, New Brunswick",
+     "parentMemberId": 7,
+     "classificationCode": "305",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Saint John, New Brunswick",
+     "parentMemberId": 7,
+     "classificationCode": "310",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "61": {
+     "memberNameEn": "Fredericton, New Brunswick",
+     "parentMemberId": 7,
+     "classificationCode": "320",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "62": {
+     "memberNameEn": "Bathurst, New Brunswick",
+     "parentMemberId": 7,
+     "classificationCode": "328",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "63": {
+     "memberNameEn": "Miramichi, New Brunswick",
+     "parentMemberId": 7,
+     "classificationCode": "329",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "64": {
+     "memberNameEn": "Campbellton, New Brunswick part",
+     "parentMemberId": 7,
+     "classificationCode": "13330",
+     "geoLevel": 506,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "65": {
+     "memberNameEn": "Edmundston, New Brunswick",
+     "parentMemberId": 7,
+     "classificationCode": "335",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "66": {
+     "memberNameEn": "Non CMA-CA, New Brunswick",
+     "parentMemberId": 7,
+     "classificationCode": "13300",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "24",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "67": {
+     "memberNameEn": "Campbellton, Quebec part",
+     "parentMemberId": 9,
+     "classificationCode": "24330",
+     "geoLevel": 506,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "68": {
+     "memberNameEn": "Matane, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "403",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "69": {
+     "memberNameEn": "Rimouski, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "404",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "70": {
+     "memberNameEn": "Rivière-du-loup, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "405",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "71": {
+     "memberNameEn": "Baie-Comeau, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "406",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Saguenay, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "408",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "72": {
+     "memberNameEn": "Alma, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "410",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "73": {
+     "memberNameEn": "Dolbeau-Mistassini, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "411",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "74": {
+     "memberNameEn": "Sept-Îles, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "412",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Québec, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "421",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "185": {
+     "memberNameEn": "Sainte-Marie, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "423",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "75": {
+     "memberNameEn": "Saint-Georges, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "428",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "76": {
+     "memberNameEn": "Thetford Mines, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "430",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Sherbrooke, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "433",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "77": {
+     "memberNameEn": "Cowansville, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "437",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "78": {
+     "memberNameEn": "Victoriaville, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "440",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Trois-Rivières, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "442",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "79": {
+     "memberNameEn": "Shawinigan, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "444",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "80": {
+     "memberNameEn": "La Tuque, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "446",
+     "geoLevel": 504,
+     "vintage": 2006,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "81": {
+     "memberNameEn": "Drummondville, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "447",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "82": {
+     "memberNameEn": "Granby, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "450",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "83": {
+     "memberNameEn": "Saint-Hyacinthe, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "452",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "84": {
+     "memberNameEn": "Sorel-Tracy, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "454",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "85": {
+     "memberNameEn": "Joliette, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "456",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "86": {
+     "memberNameEn": "Saint-Jean-sur-Richelieu, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "459",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Montréal, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "462",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "87": {
+     "memberNameEn": "Salaberry-de-Valleyfield, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "465",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "192": {
+     "memberNameEn": "Sainte-Agathe-des-Monts, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "467",
+     "geoLevel": 504,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "88": {
+     "memberNameEn": "Lachute, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "468",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "89": {
+     "memberNameEn": "Val-d'Or, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "480",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "90": {
+     "memberNameEn": "Amos, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "481",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "91": {
+     "memberNameEn": "Rouyn-Noranda, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "485",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "92": {
+     "memberNameEn": "Hawkesbury, Quebec part",
+     "parentMemberId": 9,
+     "classificationCode": "24502",
+     "geoLevel": 506,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Ottawa-Gatineau, Quebec part",
+     "parentMemberId": 9,
+     "classificationCode": "24505",
+     "geoLevel": 505,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "93": {
+     "memberNameEn": "Non CMA-CA, Quebec",
+     "parentMemberId": 9,
+     "classificationCode": "24400",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "35",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "94": {
+     "memberNameEn": "Cornwall, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "501",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "95": {
+     "memberNameEn": "Hawkesbury, Ontario part",
+     "parentMemberId": 16,
+     "classificationCode": "35502",
+     "geoLevel": 506,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario part",
+     "parentMemberId": 16,
+     "classificationCode": "35505",
+     "geoLevel": 505,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "186": {
+     "memberNameEn": "Arnprior, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "507",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "187": {
+     "memberNameEn": "Carleton Place, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "509",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "96": {
+     "memberNameEn": "Brockville, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "512",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "97": {
+     "memberNameEn": "Pembroke, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "515",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "98": {
+     "memberNameEn": "Petawawa, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "516",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "41": {
+     "memberNameEn": "Kingston, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "521",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "99": {
+     "memberNameEn": "Belleville-Quinte West, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "522",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "100": {
+     "memberNameEn": "Cobourg, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "527",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "101": {
+     "memberNameEn": "Port Hope, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "528",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "44": {
+     "memberNameEn": "Peterborough, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "529",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "102": {
+     "memberNameEn": "Kawartha Lakes, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "530",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "103": {
+     "memberNameEn": "Centre Wellington, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "531",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Oshawa, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "532",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "104": {
+     "memberNameEn": "Ingersoll, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "533",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Toronto, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "535",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Hamilton, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "537",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "St. Catharines-Niagara, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "539",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Kitchener-Cambridge-Waterloo, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "541",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "45": {
+     "memberNameEn": "Brantford, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "543",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "105": {
+     "memberNameEn": "Woodstock, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "544",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "106": {
+     "memberNameEn": "Tillsonburg, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "546",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "107": {
+     "memberNameEn": "Norfolk, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "547",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "46": {
+     "memberNameEn": "Guelph, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "550",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "108": {
+     "memberNameEn": "Stratford, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "553",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "London, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "555",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "109": {
+     "memberNameEn": "Chatham-Kent, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "556",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "110": {
+     "memberNameEn": "Leamington, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "557",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Windsor, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "559",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "111": {
+     "memberNameEn": "Sarnia, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "562",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "193": {
+     "memberNameEn": "Essa, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "563",
+     "geoLevel": 504,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "188": {
+     "memberNameEn": "Wasaga Beach, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "565",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "112": {
+     "memberNameEn": "Owen Sound, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "566",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "113": {
+     "memberNameEn": "Collingwood, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "567",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "47": {
+     "memberNameEn": "Barrie, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "568",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "114": {
+     "memberNameEn": "Orillia, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "569",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "115": {
+     "memberNameEn": "Midland, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "571",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "116": {
+     "memberNameEn": "North Bay, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "575",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "Greater Sudbury, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "580",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "117": {
+     "memberNameEn": "Elliot Lake, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "582",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "118": {
+     "memberNameEn": "Temiskaming Shores, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "584",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "119": {
+     "memberNameEn": "Timmins, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "586",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "120": {
+     "memberNameEn": "Sault Ste. Marie, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "590",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Thunder Bay, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "595",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "121": {
+     "memberNameEn": "Kenora, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "598",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "122": {
+     "memberNameEn": "Non CMA-CA, Ontario",
+     "parentMemberId": 16,
+     "classificationCode": "35500",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Manitoba",
+     "parentMemberId": 1,
+     "classificationCode": "46",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Winnipeg, Manitoba",
+     "parentMemberId": 27,
+     "classificationCode": "602",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "189": {
+     "memberNameEn": "Winkler, Manitoba",
+     "parentMemberId": 27,
+     "classificationCode": "603",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "179": {
+     "memberNameEn": "Steinbach, Manitoba",
+     "parentMemberId": 27,
+     "classificationCode": "605",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "123": {
+     "memberNameEn": "Portage la Prairie, Manitoba",
+     "parentMemberId": 27,
+     "classificationCode": "607",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "124": {
+     "memberNameEn": "Brandon, Manitoba",
+     "parentMemberId": 27,
+     "classificationCode": "610",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "125": {
+     "memberNameEn": "Thompson, Manitoba",
+     "parentMemberId": 27,
+     "classificationCode": "640",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "126": {
+     "memberNameEn": "Non CMA-CA, Manitoba",
+     "parentMemberId": 27,
+     "classificationCode": "46600",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Saskatchewan",
+     "parentMemberId": 1,
+     "classificationCode": "47",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Regina, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "705",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "127": {
+     "memberNameEn": "Yorkton, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "710",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "128": {
+     "memberNameEn": "Moose Jaw, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "715",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "129": {
+     "memberNameEn": "Swift Current, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "720",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Saskatoon, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "725",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "130": {
+     "memberNameEn": "North Battleford, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "735",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "131": {
+     "memberNameEn": "Prince Albert, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "745",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "132": {
+     "memberNameEn": "Estevan, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "750",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "190": {
+     "memberNameEn": "Weyburn, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "755",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "133": {
+     "memberNameEn": "Lloydminster, Saskatchewan part",
+     "parentMemberId": 29,
+     "classificationCode": "47840",
+     "geoLevel": 506,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "134": {
+     "memberNameEn": "Non CMA-CA, Saskatchewan",
+     "parentMemberId": 29,
+     "classificationCode": "47700",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "32": {
+     "memberNameEn": "Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "48",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "135": {
+     "memberNameEn": "Medicine Hat, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "805",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "136": {
+     "memberNameEn": "Brooks, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "806",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "137": {
+     "memberNameEn": "Lethbridge, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "810",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "138": {
+     "memberNameEn": "Okotoks, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "820",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "180": {
+     "memberNameEn": "High River, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "821",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "33": {
+     "memberNameEn": "Calgary, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "825",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "181": {
+     "memberNameEn": "Strathmore, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "826",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "139": {
+     "memberNameEn": "Canmore, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "828",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "140": {
+     "memberNameEn": "Red Deer, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "830",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "182": {
+     "memberNameEn": "Sylvan Lake, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "831",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "183": {
+     "memberNameEn": "Lacombe, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "832",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "141": {
+     "memberNameEn": "Camrose, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "833",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "34": {
+     "memberNameEn": "Edmonton, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "835",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "142": {
+     "memberNameEn": "Lloydminster, Alberta part",
+     "parentMemberId": 32,
+     "classificationCode": "48840",
+     "geoLevel": 506,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "143": {
+     "memberNameEn": "Cold Lake, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "845",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "144": {
+     "memberNameEn": "Grande Prairie, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "850",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "145": {
+     "memberNameEn": "Wood Buffalo, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "860",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "146": {
+     "memberNameEn": "Wetaskiwin, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "865",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "147": {
+     "memberNameEn": "Non CMA-CA, Alberta",
+     "parentMemberId": 32,
+     "classificationCode": "48800",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "35": {
+     "memberNameEn": "British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "59",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "148": {
+     "memberNameEn": "Cranbrook, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "905",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "191": {
+     "memberNameEn": "Nelson, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "907",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "194": {
+     "memberNameEn": "Trail, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "910",
+     "geoLevel": 504,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "149": {
+     "memberNameEn": "Penticton, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "913",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "48": {
+     "memberNameEn": "Kelowna, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "915",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "150": {
+     "memberNameEn": "Vernon, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "918",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "151": {
+     "memberNameEn": "Salmon Arm, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "920",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "152": {
+     "memberNameEn": "Kamloops, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "925",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "153": {
+     "memberNameEn": "Chilliwack, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "930",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "42": {
+     "memberNameEn": "Abbotsford-Mission, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "932",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "36": {
+     "memberNameEn": "Vancouver, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "933",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "154": {
+     "memberNameEn": "Squamish, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "934",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "37": {
+     "memberNameEn": "Victoria, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "935",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "195": {
+     "memberNameEn": "Ladysmith, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "936",
+     "geoLevel": 504,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "155": {
+     "memberNameEn": "Duncan, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "937",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "156": {
+     "memberNameEn": "Nanaimo, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "938",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "157": {
+     "memberNameEn": "Parksville, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "939",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "158": {
+     "memberNameEn": "Port Alberni, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "940",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "159": {
+     "memberNameEn": "Courtenay, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "943",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "160": {
+     "memberNameEn": "Campbell River, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "944",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "161": {
+     "memberNameEn": "Powell River, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "945",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "162": {
+     "memberNameEn": "Williams Lake, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "950",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "163": {
+     "memberNameEn": "Quesnel, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "952",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "164": {
+     "memberNameEn": "Prince Rupert, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "955",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "165": {
+     "memberNameEn": "Kitimat, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "960",
+     "geoLevel": 504,
+     "vintage": 2006,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "166": {
+     "memberNameEn": "Terrace, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "965",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "167": {
+     "memberNameEn": "Prince George, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "970",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "168": {
+     "memberNameEn": "Dawson Creek, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "975",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "169": {
+     "memberNameEn": "Fort St. John, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "977",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "170": {
+     "memberNameEn": "Non CMA-CA, British Columbia",
+     "parentMemberId": 35,
+     "classificationCode": "59900",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "38": {
+     "memberNameEn": "Yukon",
+     "parentMemberId": 1,
+     "classificationCode": "60",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "171": {
+     "memberNameEn": "Whitehorse, Yukon",
+     "parentMemberId": 38,
+     "classificationCode": "990",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "172": {
+     "memberNameEn": "Non CMA-CA, Yukon",
+     "parentMemberId": 38,
+     "classificationCode": "60A00",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "39": {
+     "memberNameEn": "Northwest Territories",
+     "parentMemberId": 1,
+     "classificationCode": "61",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "173": {
+     "memberNameEn": "Yellowknife, Northwest Territories",
+     "parentMemberId": 39,
+     "classificationCode": "995",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "174": {
+     "memberNameEn": "Non CMA-CA, Northwest Territories",
+     "parentMemberId": 39,
+     "classificationCode": "61B00",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "40": {
+     "memberNameEn": "Nunavut",
+     "parentMemberId": 1,
+     "classificationCode": "62",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "175": {
+     "memberNameEn": "Campbellton, combined New Brunswick/Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "330",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "176": {
+     "memberNameEn": "Hawkesbury, combined Ontario/Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "502",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "177": {
+     "memberNameEn": "Ottawa - Gatineau, combined Ontario/Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "505",
+     "geoLevel": 503,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "178": {
+     "memberNameEn": "Lloydminster, combined Alberta/Saskatchewan",
+     "parentMemberId": 1,
+     "classificationCode": "840",
+     "geoLevel": 504,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 2,
+   "name": "Sex",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Both sexes",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Males",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Females",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 3,
+   "name": "Individuals and income",
+   "hasUom": true,
+   "members": {
+    "1": {
+     "memberNameEn": "Number of tax filers and dependants",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "2": {
+     "memberNameEn": "Amount of income (Dollars)",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 81
+    }
+   }
+  },
+  {
+   "position": 4,
+   "name": "Source of income",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Total income",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Total employment income",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Wages, salaries and commissions",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Net self-employment income",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": " Dividend and interest income",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Total government transfers",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Employment Insurance (EI) benefits",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Old Age Security (OAS) and net federal supplements",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Canada Pension Plan (CPP) and Quebec Pension Plan (QPP) benefits",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Federal Child Benefits",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Goods and Services Tax (GST) Credit and Harmonized Sales Tax (HST) Credit",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Workers' Compensation Benefits",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Social Assistance Benefits",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Provincial Refundable Tax Credits and Family Benefits",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Other government transfers",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Private pensions",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Registered Retirement Savings Plan (RRSP)",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Other income",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  }
+ ],
+ "files": {
+  "2021A1112": {
+   "path": "data/ca/statcan/wds/11-10-0007/2021a1112.csv.gz",
+   "encoding": "gzip",
+   "bytes": 19194,
+   "sha256": "d735a60c6a329cc9329a233d5e4972ebdc98f6510541b674ca9a2a55502a94f4",
+   "decodedBytes": 137806,
+   "decodedSha256": "89fb70e8a6296662570c5ed6d67674b816478c98d6a5b674249e9cba9094a5f8",
+   "charset": "utf-8",
+   "rows": 2532,
+   "level": {
+    "dguidPrefix": "2021A1112",
+    "geoLevel": 1112,
+    "label": null
+   },
+   "firstPeriod": "2000",
+   "lastPeriod": "2023"
+  },
+  "2021A0002": {
+   "path": "data/ca/statcan/wds/11-10-0007/2021a0002-province-territory.csv.gz",
+   "encoding": "gzip",
+   "bytes": 284512,
+   "sha256": "919c8561431ae5720a569fb3edf9597888be3dbe1c2e8e968ba287b8468f42be",
+   "decodedBytes": 1785695,
+   "decodedSha256": "b42728655bb39ec3874c8ee422e49390c59e142d756ace0a52b4d4c1874bf234",
+   "charset": "utf-8",
+   "rows": 32916,
+   "level": {
+    "dguidPrefix": "2021A0002",
+    "geoLevel": 2,
+    "label": "province-territory"
+   },
+   "firstPeriod": "2000",
+   "lastPeriod": "2023"
+  },
+  "2016S0503": {
+   "path": "data/ca/statcan/wds/11-10-0007/2016s0503-census-metropolitan-area.csv.gz",
+   "encoding": "gzip",
+   "bytes": 700272,
+   "sha256": "ee0b86e19ffdf5c1e81b49517ae6bdfc228345e750a76ef28f3875327bf54c24",
+   "decodedBytes": 4555330,
+   "decodedSha256": "81623259260a5d8dcb5cc0c9eafdecc1960946b91c6ae1350d87b2c4a06dc4c8",
+   "charset": "utf-8",
+   "rows": 82296,
+   "level": {
+    "dguidPrefix": "2016S0503",
+    "geoLevel": 503,
+    "label": "census-metropolitan-area"
+   },
+   "firstPeriod": "2000",
+   "lastPeriod": "2023"
+  },
+  "2016S0505": {
+   "path": "data/ca/statcan/wds/11-10-0007/2016s0505-census-metropolitan-area-provincial-part.csv.gz",
+   "encoding": "gzip",
+   "bytes": 32915,
+   "sha256": "4ecbf98e93679604c9f2ba72945715f451649a9786f48e8e957d403a236ff2b7",
+   "decodedBytes": 291611,
+   "decodedSha256": "d144841945225ec7cbb1286123acecf1d3e71c9b3c3121ddbaeaad5210e3b948",
+   "charset": "utf-8",
+   "rows": 5064,
+   "level": {
+    "dguidPrefix": "2016S0505",
+    "geoLevel": 505,
+    "label": "census-metropolitan-area-provincial-part"
+   },
+   "firstPeriod": "2000",
+   "lastPeriod": "2023"
+  },
+  "2016S0504": {
+   "path": "data/ca/statcan/wds/11-10-0007/2016s0504-census-agglomeration.csv.gz",
+   "encoding": "gzip",
+   "bytes": 1482877,
+   "sha256": "0620f6fa7e7b2cdb5ad89b9979f236aca5aeb98846061073e64cbf24d69f0738",
+   "decodedBytes": 10487756,
+   "decodedSha256": "a523568fd8fd6deae3d699187233a4a3c6ebe14d810b3a24db10a219000c9860",
+   "charset": "utf-8",
+   "rows": 190236,
+   "level": {
+    "dguidPrefix": "2016S0504",
+    "geoLevel": 504,
+    "label": "census-agglomeration"
+   },
+   "firstPeriod": "2008",
+   "lastPeriod": "2023"
+  },
+  "no-dguid": {
+   "path": "data/ca/statcan/wds/11-10-0007/no-dguid.csv.gz",
+   "encoding": "gzip",
+   "bytes": 172509,
+   "sha256": "d17ce0cde1e7ca996c922f412a817b5661597772c546e454623bf8237f0fa697",
+   "decodedBytes": 1003795,
+   "decodedSha256": "4c50324e2b2df51f4ef74fcf20053e8170614a9fe423d948dd34118add2ede07",
+   "charset": "utf-8",
+   "rows": 20592,
+   "level": {
+    "dguidPrefix": null,
+    "geoLevel": null,
+    "label": null
+   },
+   "firstPeriod": "2008",
+   "lastPeriod": "2023"
+  },
+  "2016S0506": {
+   "path": "data/ca/statcan/wds/11-10-0007/2016s0506-census-agglomeration-provincial-part.csv.gz",
+   "encoding": "gzip",
+   "bytes": 77339,
+   "sha256": "e8211ec09e4a6e3b4333ccf0e1dc63e8667dec23d4dd5623db50a3003f7758c6",
+   "decodedBytes": 576591,
+   "decodedSha256": "f2da716ce8f744aca1a0d1c5f30dfea67307dd7f800920ab56de11fe5cfb76a2",
+   "charset": "utf-8",
+   "rows": 10296,
+   "level": {
+    "dguidPrefix": "2016S0506",
+    "geoLevel": 506,
+    "label": "census-agglomeration-provincial-part"
+   },
+   "firstPeriod": "2008",
+   "lastPeriod": "2023"
+  },
+  "2006S0504": {
+   "path": "data/ca/statcan/wds/11-10-0007/2006s0504-census-agglomeration.csv.gz",
+   "encoding": "gzip",
+   "bytes": 5086,
+   "sha256": "1dc4eb949aa36762f1f61dcfc990be2a3b3637f19923240ad087a725c98318e8",
+   "decodedBytes": 46588,
+   "decodedSha256": "406786f478178de600a423bc984c5aab066bb17f88ac9dcddfac4b9470bcf145",
+   "charset": "utf-8",
+   "rows": 840,
+   "level": {
+    "dguidPrefix": "2006S0504",
+    "geoLevel": 504,
+    "label": "census-agglomeration"
+   },
+   "firstPeriod": "2008",
+   "lastPeriod": "2011"
+  },
+  "2011S0504": {
+   "path": "data/ca/statcan/wds/11-10-0007/2011s0504-census-agglomeration.csv.gz",
+   "encoding": "gzip",
+   "bytes": 17031,
+   "sha256": "6d23664f68a47e7ecba114645c95b882762f7cc4bdea0045afaa32a041239957",
+   "decodedBytes": 159104,
+   "decodedSha256": "2bc3c834fdb3b0b148773db03b88c3ec4414530ac53b75502142db7298cb188c",
+   "charset": "utf-8",
+   "rows": 2880,
+   "level": {
+    "dguidPrefix": "2011S0504",
+    "geoLevel": 504,
+    "label": "census-agglomeration"
+   },
+   "firstPeriod": "2008",
+   "lastPeriod": "2023"
+  },
+  "2021S0504": {
+   "path": "data/ca/statcan/wds/11-10-0007/2021s0504-census-agglomeration.csv.gz",
+   "encoding": "gzip",
+   "bytes": 8537,
+   "sha256": "0f5c4152b412f31dae156c2e0b16383245cc44eb94cf9ce3bbe80f57475ac280",
+   "decodedBytes": 74281,
+   "decodedSha256": "06ccd40b547a49a2d80c395764f54c194830bb58f109eb0842c21a7650c6531f",
+   "charset": "utf-8",
+   "rows": 1296,
+   "level": {
+    "dguidPrefix": "2021S0504",
+    "geoLevel": 504,
+    "label": "census-agglomeration"
+   },
+   "firstPeriod": "2021",
+   "lastPeriod": "2023"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 11-10-0007. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}

@@ -1,0 +1,1989 @@
+{
+ "table": "17-10-0150",
+ "productId": 17100150,
+ "title": "Population estimates, July 1, by economic region, 2021 boundaries",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2026-01-14T08:30",
+ "cubeStartDate": "2001-01-01",
+ "cubeEndDate": "2025-01-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710015001",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/17100150-eng.zip",
+ "archiveBytes": 9940530,
+ "archiveSha256": "01478daf0592c2287b540aa373669d99e76250fc4653dec80ccfdaf06d0d0b55",
+ "retrievedAt": "2026-11-23T18:21:03+00:00",
+ "rowsInSource": 776250,
+ "rowsKept": 310500,
+ "filter": "reference periods from 2016 onward",
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "249": "Persons",
+  "308": "Years"
+ },
+ "scalarFactors": {
+  "0": "units"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Canada",
+     "parentMemberId": null,
+     "classificationCode": "1124",
+     "geoLevel": 0,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Newfoundland and Labrador",
+     "parentMemberId": 1,
+     "classificationCode": "10",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Avalon Peninsula, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1010",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "South Coast-Burin Peninsula, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1020",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "West Coast-Northern Peninsula-Labrador, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1030",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Notre Dame-Central Bonavista Bay, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1040",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Prince Edward Island",
+     "parentMemberId": 1,
+     "classificationCode": "11",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Prince Edward Island, Prince Edward Island",
+     "parentMemberId": 7,
+     "classificationCode": "1110",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Nova Scotia",
+     "parentMemberId": 1,
+     "classificationCode": "12",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Cape Breton, Nova Scotia",
+     "parentMemberId": 9,
+     "classificationCode": "1210",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "North Shore, Nova Scotia",
+     "parentMemberId": 9,
+     "classificationCode": "1220",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Annapolis Valley, Nova Scotia",
+     "parentMemberId": 9,
+     "classificationCode": "1230",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Southern, Nova Scotia",
+     "parentMemberId": 9,
+     "classificationCode": "1240",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Halifax, Nova Scotia",
+     "parentMemberId": 9,
+     "classificationCode": "1250",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "New Brunswick",
+     "parentMemberId": 1,
+     "classificationCode": "13",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Campbellton-Miramichi, New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1310",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Moncton-Richibucto, New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1320",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Saint John-St. Stephen, New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1330",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Fredericton-Oromocto, New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1340",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Edmundston-Woodstock, New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1350",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "24",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Gaspésie-Îles-de-la-Madeleine, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2410",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "Bas-Saint-Laurent, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2415",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Capitale-Nationale, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2420",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "Chaudière-Appalaches, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2425",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Estrie, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2430",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Centre-du-Québec, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2433",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Montérégie, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2435",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Montréal, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2440",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Laval, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2445",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Lanaudière, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2450",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "32": {
+     "memberNameEn": "Laurentides, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2455",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "33": {
+     "memberNameEn": "Outaouais, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2460",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "34": {
+     "memberNameEn": "Abitibi-Témiscamingue, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2465",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "35": {
+     "memberNameEn": "Mauricie, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2470",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "36": {
+     "memberNameEn": "Saguenay-Lac-Saint-Jean, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2475",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "37": {
+     "memberNameEn": "Côte-Nord, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2480",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "38": {
+     "memberNameEn": "Nord-du-Québec, Quebec",
+     "parentMemberId": 21,
+     "classificationCode": "2490",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "39": {
+     "memberNameEn": "Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "35",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "40": {
+     "memberNameEn": "Ottawa, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3510",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "41": {
+     "memberNameEn": "Kingston-Pembroke, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3515",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "42": {
+     "memberNameEn": "Muskoka-Kawarthas, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3520",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "43": {
+     "memberNameEn": "Toronto, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3530",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "44": {
+     "memberNameEn": "Kitchener-Waterloo-Barrie, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3540",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "45": {
+     "memberNameEn": "Hamilton-Niagara Peninsula, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3550",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "46": {
+     "memberNameEn": "London, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3560",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "47": {
+     "memberNameEn": "Windsor-Sarnia, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3570",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "48": {
+     "memberNameEn": "Stratford-Bruce Peninsula, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3580",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "49": {
+     "memberNameEn": "Northeast, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3590",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "50": {
+     "memberNameEn": "Northwest, Ontario",
+     "parentMemberId": 39,
+     "classificationCode": "3595",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "51": {
+     "memberNameEn": "Manitoba",
+     "parentMemberId": 1,
+     "classificationCode": "46",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "52": {
+     "memberNameEn": "Southeast, Manitoba",
+     "parentMemberId": 51,
+     "classificationCode": "4610",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "53": {
+     "memberNameEn": "South Central, Manitoba",
+     "parentMemberId": 51,
+     "classificationCode": "4620",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "54": {
+     "memberNameEn": "Southwest, Manitoba",
+     "parentMemberId": 51,
+     "classificationCode": "4630",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "55": {
+     "memberNameEn": "North Central, Manitoba",
+     "parentMemberId": 51,
+     "classificationCode": "4640",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "56": {
+     "memberNameEn": "Winnipeg, Manitoba",
+     "parentMemberId": 51,
+     "classificationCode": "4650",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "57": {
+     "memberNameEn": "Interlake, Manitoba",
+     "parentMemberId": 51,
+     "classificationCode": "4660",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "58": {
+     "memberNameEn": "Parklands, Manitoba",
+     "parentMemberId": 51,
+     "classificationCode": "4670",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "59": {
+     "memberNameEn": "North, Manitoba",
+     "parentMemberId": 51,
+     "classificationCode": "4680",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "60": {
+     "memberNameEn": "Saskatchewan",
+     "parentMemberId": 1,
+     "classificationCode": "47",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "61": {
+     "memberNameEn": "Regina-Moose Mountain, Saskatchewan",
+     "parentMemberId": 60,
+     "classificationCode": "4710",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "62": {
+     "memberNameEn": "Swift Current-Moose Jaw, Saskatchewan",
+     "parentMemberId": 60,
+     "classificationCode": "4720",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "63": {
+     "memberNameEn": "Saskatoon-Biggar, Saskatchewan",
+     "parentMemberId": 60,
+     "classificationCode": "4730",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "64": {
+     "memberNameEn": "Yorkton-Melville, Saskatchewan",
+     "parentMemberId": 60,
+     "classificationCode": "4740",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "65": {
+     "memberNameEn": "Prince Albert, Saskatchewan",
+     "parentMemberId": 60,
+     "classificationCode": "4750",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "66": {
+     "memberNameEn": "Northern, Saskatchewan",
+     "parentMemberId": 60,
+     "classificationCode": "4760",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "67": {
+     "memberNameEn": "Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "48",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "68": {
+     "memberNameEn": "Lethbridge-Medicine Hat, Alberta",
+     "parentMemberId": 67,
+     "classificationCode": "4810",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "69": {
+     "memberNameEn": "Camrose-Drumheller, Alberta",
+     "parentMemberId": 67,
+     "classificationCode": "4820",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "70": {
+     "memberNameEn": "Calgary, Alberta",
+     "parentMemberId": 67,
+     "classificationCode": "4830",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "71": {
+     "memberNameEn": "Banff-Jasper-Rocky Mountain House, Alberta",
+     "parentMemberId": 67,
+     "classificationCode": "4840",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "72": {
+     "memberNameEn": "Red Deer, Alberta",
+     "parentMemberId": 67,
+     "classificationCode": "4850",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "73": {
+     "memberNameEn": "Edmonton, Alberta",
+     "parentMemberId": 67,
+     "classificationCode": "4860",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "74": {
+     "memberNameEn": "Athabasca-Grande Prairie-Peace River, Alberta",
+     "parentMemberId": 67,
+     "classificationCode": "4870",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "75": {
+     "memberNameEn": "Wood Buffalo-Cold Lake, Alberta",
+     "parentMemberId": 67,
+     "classificationCode": "4880",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "76": {
+     "memberNameEn": "British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "59",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "77": {
+     "memberNameEn": "Vancouver Island and Coast, British Columbia",
+     "parentMemberId": 76,
+     "classificationCode": "5910",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "78": {
+     "memberNameEn": "Lower Mainland-Southwest, British Columbia",
+     "parentMemberId": 76,
+     "classificationCode": "5920",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "79": {
+     "memberNameEn": "Thompson-Okanagan, British Columbia",
+     "parentMemberId": 76,
+     "classificationCode": "5930",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "80": {
+     "memberNameEn": "Kootenay, British Columbia",
+     "parentMemberId": 76,
+     "classificationCode": "5940",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "81": {
+     "memberNameEn": "Cariboo, British Columbia",
+     "parentMemberId": 76,
+     "classificationCode": "5950",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "82": {
+     "memberNameEn": "North Coast, British Columbia",
+     "parentMemberId": 76,
+     "classificationCode": "5960",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "83": {
+     "memberNameEn": "Nechako, British Columbia",
+     "parentMemberId": 76,
+     "classificationCode": "5970",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "84": {
+     "memberNameEn": "Northeast, British Columbia",
+     "parentMemberId": 76,
+     "classificationCode": "5980",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "85": {
+     "memberNameEn": "Yukon",
+     "parentMemberId": 1,
+     "classificationCode": "60",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "86": {
+     "memberNameEn": "Yukon, Yukon",
+     "parentMemberId": 85,
+     "classificationCode": "6010",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "87": {
+     "memberNameEn": "Northwest Territories",
+     "parentMemberId": 1,
+     "classificationCode": "61",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "88": {
+     "memberNameEn": "Northwest Territories, Northwest Territories",
+     "parentMemberId": 87,
+     "classificationCode": "6110",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "89": {
+     "memberNameEn": "Nunavut",
+     "parentMemberId": 1,
+     "classificationCode": "62",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "90": {
+     "memberNameEn": "Nunavut, Nunavut",
+     "parentMemberId": 89,
+     "classificationCode": "6210",
+     "geoLevel": 500,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 2,
+   "name": "Gender",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Total - gender",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Men+",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Women+",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 3,
+   "name": "Age group",
+   "hasUom": true,
+   "members": {
+    "1": {
+     "memberNameEn": "All ages",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "2": {
+     "memberNameEn": "0 to 4 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "3": {
+     "memberNameEn": "0 years",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "4": {
+     "memberNameEn": "1 year",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "5": {
+     "memberNameEn": "2 years",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "6": {
+     "memberNameEn": "3 years",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "7": {
+     "memberNameEn": "4 years",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "8": {
+     "memberNameEn": "5 to 9 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "9": {
+     "memberNameEn": "5 years",
+     "parentMemberId": 8,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "10": {
+     "memberNameEn": "6 years",
+     "parentMemberId": 8,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "11": {
+     "memberNameEn": "7 years",
+     "parentMemberId": 8,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "12": {
+     "memberNameEn": "8 years",
+     "parentMemberId": 8,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "13": {
+     "memberNameEn": "9 years",
+     "parentMemberId": 8,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "14": {
+     "memberNameEn": "10 to 14 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "15": {
+     "memberNameEn": "10 years",
+     "parentMemberId": 14,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "16": {
+     "memberNameEn": "11 years",
+     "parentMemberId": 14,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "17": {
+     "memberNameEn": "12 years",
+     "parentMemberId": 14,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "18": {
+     "memberNameEn": "13 years",
+     "parentMemberId": 14,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "19": {
+     "memberNameEn": "14 years",
+     "parentMemberId": 14,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "20": {
+     "memberNameEn": "15 to 19 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "21": {
+     "memberNameEn": "15 years",
+     "parentMemberId": 20,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "22": {
+     "memberNameEn": "16 years",
+     "parentMemberId": 20,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "23": {
+     "memberNameEn": "17 years",
+     "parentMemberId": 20,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "24": {
+     "memberNameEn": "18 years",
+     "parentMemberId": 20,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "25": {
+     "memberNameEn": "19 years",
+     "parentMemberId": 20,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "26": {
+     "memberNameEn": "20 to 24 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "27": {
+     "memberNameEn": "20 years",
+     "parentMemberId": 26,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "28": {
+     "memberNameEn": "21 years",
+     "parentMemberId": 26,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "29": {
+     "memberNameEn": "22 years",
+     "parentMemberId": 26,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "30": {
+     "memberNameEn": "23 years",
+     "parentMemberId": 26,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "31": {
+     "memberNameEn": "24 years",
+     "parentMemberId": 26,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "32": {
+     "memberNameEn": "25 to 29 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "33": {
+     "memberNameEn": "25 years",
+     "parentMemberId": 32,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "34": {
+     "memberNameEn": "26 years",
+     "parentMemberId": 32,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "35": {
+     "memberNameEn": "27 years",
+     "parentMemberId": 32,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "36": {
+     "memberNameEn": "28 years",
+     "parentMemberId": 32,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "37": {
+     "memberNameEn": "29 years",
+     "parentMemberId": 32,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "38": {
+     "memberNameEn": "30 to 34 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "39": {
+     "memberNameEn": "30 years",
+     "parentMemberId": 38,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "40": {
+     "memberNameEn": "31 years",
+     "parentMemberId": 38,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "41": {
+     "memberNameEn": "32 years",
+     "parentMemberId": 38,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "42": {
+     "memberNameEn": "33 years",
+     "parentMemberId": 38,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "43": {
+     "memberNameEn": "34 years",
+     "parentMemberId": 38,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "44": {
+     "memberNameEn": "35 to 39 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "45": {
+     "memberNameEn": "35 years",
+     "parentMemberId": 44,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "46": {
+     "memberNameEn": "36 years",
+     "parentMemberId": 44,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "47": {
+     "memberNameEn": "37 years",
+     "parentMemberId": 44,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "48": {
+     "memberNameEn": "38 years",
+     "parentMemberId": 44,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "49": {
+     "memberNameEn": "39 years",
+     "parentMemberId": 44,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "50": {
+     "memberNameEn": "40 to 44 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "51": {
+     "memberNameEn": "40 years",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "52": {
+     "memberNameEn": "41 years",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "53": {
+     "memberNameEn": "42 years",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "54": {
+     "memberNameEn": "43 years",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "55": {
+     "memberNameEn": "44 years",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "56": {
+     "memberNameEn": "45 to 49 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "57": {
+     "memberNameEn": "45 years",
+     "parentMemberId": 56,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "58": {
+     "memberNameEn": "46 years",
+     "parentMemberId": 56,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "59": {
+     "memberNameEn": "47 years",
+     "parentMemberId": 56,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "60": {
+     "memberNameEn": "48 years",
+     "parentMemberId": 56,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "61": {
+     "memberNameEn": "49 years",
+     "parentMemberId": 56,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "62": {
+     "memberNameEn": "50 to 54 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "63": {
+     "memberNameEn": "50 years",
+     "parentMemberId": 62,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "64": {
+     "memberNameEn": "51 years",
+     "parentMemberId": 62,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "65": {
+     "memberNameEn": "52 years",
+     "parentMemberId": 62,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "66": {
+     "memberNameEn": "53 years",
+     "parentMemberId": 62,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "67": {
+     "memberNameEn": "54 years",
+     "parentMemberId": 62,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "68": {
+     "memberNameEn": "55 to 59 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "69": {
+     "memberNameEn": "55 years",
+     "parentMemberId": 68,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "70": {
+     "memberNameEn": "56 years",
+     "parentMemberId": 68,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "71": {
+     "memberNameEn": "57 years",
+     "parentMemberId": 68,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "72": {
+     "memberNameEn": "58 years",
+     "parentMemberId": 68,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "73": {
+     "memberNameEn": "59 years",
+     "parentMemberId": 68,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "74": {
+     "memberNameEn": "60 to 64 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "75": {
+     "memberNameEn": "60 years",
+     "parentMemberId": 74,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "76": {
+     "memberNameEn": "61 years",
+     "parentMemberId": 74,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "77": {
+     "memberNameEn": "62 years",
+     "parentMemberId": 74,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "78": {
+     "memberNameEn": "63 years",
+     "parentMemberId": 74,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "79": {
+     "memberNameEn": "64 years",
+     "parentMemberId": 74,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "80": {
+     "memberNameEn": "65 to 69 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "81": {
+     "memberNameEn": "65 years",
+     "parentMemberId": 80,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "82": {
+     "memberNameEn": "66 years",
+     "parentMemberId": 80,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "83": {
+     "memberNameEn": "67 years",
+     "parentMemberId": 80,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "84": {
+     "memberNameEn": "68 years",
+     "parentMemberId": 80,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "85": {
+     "memberNameEn": "69 years",
+     "parentMemberId": 80,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "86": {
+     "memberNameEn": "70 to 74 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "87": {
+     "memberNameEn": "70 years",
+     "parentMemberId": 86,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "88": {
+     "memberNameEn": "71 years",
+     "parentMemberId": 86,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "89": {
+     "memberNameEn": "72 years",
+     "parentMemberId": 86,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "90": {
+     "memberNameEn": "73 years",
+     "parentMemberId": 86,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "91": {
+     "memberNameEn": "74 years",
+     "parentMemberId": 86,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "92": {
+     "memberNameEn": "75 to 79 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "93": {
+     "memberNameEn": "75 years",
+     "parentMemberId": 92,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "94": {
+     "memberNameEn": "76 years",
+     "parentMemberId": 92,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "95": {
+     "memberNameEn": "77 years",
+     "parentMemberId": 92,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "96": {
+     "memberNameEn": "78 years",
+     "parentMemberId": 92,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "97": {
+     "memberNameEn": "79 years",
+     "parentMemberId": 92,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "98": {
+     "memberNameEn": "80 to 84 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "99": {
+     "memberNameEn": "80 years",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "100": {
+     "memberNameEn": "81 years",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "101": {
+     "memberNameEn": "82 years",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "102": {
+     "memberNameEn": "83 years",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "103": {
+     "memberNameEn": "84 years",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "104": {
+     "memberNameEn": "85 to 89 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "105": {
+     "memberNameEn": "85 years",
+     "parentMemberId": 104,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "106": {
+     "memberNameEn": "86 years",
+     "parentMemberId": 104,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "107": {
+     "memberNameEn": "87 years",
+     "parentMemberId": 104,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "108": {
+     "memberNameEn": "88 years",
+     "parentMemberId": 104,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "109": {
+     "memberNameEn": "89 years",
+     "parentMemberId": 104,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "110": {
+     "memberNameEn": "90 years and older",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "111": {
+     "memberNameEn": "0 to 14 years",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "112": {
+     "memberNameEn": "15 to 64 years",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "113": {
+     "memberNameEn": "65 years and older",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 249
+    },
+    "114": {
+     "memberNameEn": "Median age",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 308
+    },
+    "115": {
+     "memberNameEn": "Average age",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 308
+    }
+   }
+  }
+ ],
+ "files": {
+  "2021A0000": {
+   "path": "data/ca/statcan/wds/17-10-0150/2021a0000-canada.csv.gz",
+   "encoding": "gzip",
+   "bytes": 24561,
+   "sha256": "0a7299ca41906a2c8fe3b295da6e54ada4c70ea9a09f8faa9a4f199c9147a1cc",
+   "decodedBytes": 197202,
+   "decodedSha256": "886b60897bb730e9c449d8401e044901b6f9d27fa3abf3bdda1a241c71b6d1df",
+   "charset": "utf-8",
+   "rows": 3450,
+   "level": {
+    "dguidPrefix": "2021A0000",
+    "geoLevel": 0,
+    "label": "canada"
+   },
+   "firstPeriod": "2016",
+   "lastPeriod": "2025"
+  },
+  "2021A0002": {
+   "path": "data/ca/statcan/wds/17-10-0150/2021a0002-province-territory.csv.gz",
+   "encoding": "gzip",
+   "bytes": 374057,
+   "sha256": "0a7fe7708902b6e4e017aa92462c37ad47230aaa7be7f02c5b9c984feee3dbfe",
+   "decodedBytes": 2426845,
+   "decodedSha256": "754740197e0f22acf35cb73e445c4bb193b4bcfd0b753620f475efc443aa9df5",
+   "charset": "utf-8",
+   "rows": 44850,
+   "level": {
+    "dguidPrefix": "2021A0002",
+    "geoLevel": 2,
+    "label": "province-territory"
+   },
+   "firstPeriod": "2016",
+   "lastPeriod": "2025"
+  },
+  "2021S0500": {
+   "path": "data/ca/statcan/wds/17-10-0150/2021s0500-economic-region.csv.gz",
+   "encoding": "gzip",
+   "bytes": 2105600,
+   "sha256": "b4f032f9ffdf90c109f264ebe3c1f70660be2eac571893425af5a558417ba717",
+   "decodedBytes": 14638864,
+   "decodedSha256": "fa3294bf0eb36b997e2774915909d94db093804bae353f93aa28ed107ae543fe",
+   "charset": "utf-8",
+   "rows": 262200,
+   "level": {
+    "dguidPrefix": "2021S0500",
+    "geoLevel": 500,
+    "label": "economic-region"
+   },
+   "firstPeriod": "2016",
+   "lastPeriod": "2025"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 17-10-0150. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}

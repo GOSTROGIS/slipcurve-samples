@@ -1,0 +1,470 @@
+{
+ "table": "34-10-0131",
+ "productId": 34100131,
+ "title": "Canada Mortgage and Housing Corporation, vacancy rates, row and apartment structures of three units and over, privately initiated in census agglomerations of 50,000 and over, weighted average",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2025-12-17T08:30",
+ "cubeStartDate": "1992-01-01",
+ "cubeEndDate": "2025-01-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013101",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/34100131-eng.zip",
+ "archiveBytes": 8894,
+ "archiveSha256": "9cd4d2b813d79b6c5720b32ae2f072065f6eba32e6e65de11c54efcef39af79f",
+ "retrievedAt": "2026-11-23T18:21:40+00:00",
+ "rowsInSource": 1002,
+ "rowsKept": 1002,
+ "filter": null,
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "257": "Rate"
+ },
+ "scalarFactors": {
+  "0": "units"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": true,
+   "members": {
+    "1": {
+     "memberNameEn": "All census agglomerations 50,000 and over",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "2": {
+     "memberNameEn": "Abbotsford-Mission, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "932",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "3": {
+     "memberNameEn": "Barrie, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "568",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "4": {
+     "memberNameEn": "Belleville, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "522",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "5": {
+     "memberNameEn": "Brantford, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "543",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "6": {
+     "memberNameEn": "Cape Breton, Nova Scotia (terminated with 1997/10)",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "7": {
+     "memberNameEn": "Cape Breton, Nova Scotia",
+     "parentMemberId": 1,
+     "classificationCode": "225",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "8": {
+     "memberNameEn": "Charlottetown, Prince Edward Island",
+     "parentMemberId": 1,
+     "classificationCode": "105",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "9": {
+     "memberNameEn": "Chatham-Kent, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "556",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "10": {
+     "memberNameEn": "Chilliwack, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "930",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "11": {
+     "memberNameEn": "Cornwall, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "501",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "12": {
+     "memberNameEn": "Courtenay, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "943",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "13": {
+     "memberNameEn": "Drummondville, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "447",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "14": {
+     "memberNameEn": "Fredericton, New Brunswick",
+     "parentMemberId": 1,
+     "classificationCode": "320",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "15": {
+     "memberNameEn": "Granby, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "450",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "38": {
+     "memberNameEn": "Grande Prairie, Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "850",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "16": {
+     "memberNameEn": "Guelph, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "550",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "17": {
+     "memberNameEn": "Kamloops, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "925",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "36": {
+     "memberNameEn": "Kawartha Lakes, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "530",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "18": {
+     "memberNameEn": "Kelowna, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "915",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "19": {
+     "memberNameEn": "Kingston, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "521",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "20": {
+     "memberNameEn": "Lethbridge, Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "810",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "21": {
+     "memberNameEn": "Medicine Hat, Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "805",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "22": {
+     "memberNameEn": "Moncton, New Brunswick",
+     "parentMemberId": 1,
+     "classificationCode": "305",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "23": {
+     "memberNameEn": "Nanaimo, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "938",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "37": {
+     "memberNameEn": "Norfolk, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "547",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "24": {
+     "memberNameEn": "North Bay, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "575",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "25": {
+     "memberNameEn": "Peterborough, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "529",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "26": {
+     "memberNameEn": "Prince George, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "970",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "27": {
+     "memberNameEn": "Red Deer, Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "830",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "35": {
+     "memberNameEn": "Rimouski, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "404",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "28": {
+     "memberNameEn": "Saint-Hyacinthe, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "452",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "29": {
+     "memberNameEn": "Saint-Jean-sur-Richelieu, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "459",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "30": {
+     "memberNameEn": "Saint-Jérôme, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "2475017",
+     "geoLevel": 5,
+     "vintage": 2011,
+     "terminated": 1,
+     "memberUomCode": 257
+    },
+    "31": {
+     "memberNameEn": "Sarnia, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "562",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "32": {
+     "memberNameEn": "Sault Ste. Marie, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "590",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "33": {
+     "memberNameEn": "Shawinigan, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "444",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "34": {
+     "memberNameEn": "Vernon, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "918",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    },
+    "39": {
+     "memberNameEn": "Wood Buffalo, Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "860",
+     "geoLevel": 504,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": 257
+    }
+   }
+  }
+ ],
+ "files": {
+  "no-dguid": {
+   "path": "data/ca/statcan/wds/34-10-0131/no-dguid.csv.gz",
+   "encoding": "gzip",
+   "bytes": 327,
+   "sha256": "10fc85dc3fffc58579602c5742e7a251ae97df9f51d4ece6569725c0df5bc48d",
+   "decodedBytes": 1419,
+   "decodedSha256": "01992fa05b11663ef8af78a6e66a0efec8e255c4bbbce2dda0e6c88107fbc31f",
+   "charset": "utf-8",
+   "rows": 40,
+   "level": {
+    "dguidPrefix": null,
+    "geoLevel": null,
+    "label": null
+   },
+   "firstPeriod": "1992",
+   "lastPeriod": "2025"
+  },
+  "2011S0503": {
+   "path": "data/ca/statcan/wds/34-10-0131/2011s0503-census-metropolitan-area.csv.gz",
+   "encoding": "gzip",
+   "bytes": 771,
+   "sha256": "60524a40e38454d878bcef13657d04ef11e7959b7185d9819482fea01a579587",
+   "decodedBytes": 5206,
+   "decodedSha256": "4f5c9a4418fecb1023d46eefb40b474995a649a7b0767b6d711c0aa04e11e0e6",
+   "charset": "utf-8",
+   "rows": 110,
+   "level": {
+    "dguidPrefix": "2011S0503",
+    "geoLevel": 503,
+    "label": "census-metropolitan-area"
+   },
+   "firstPeriod": "1992",
+   "lastPeriod": "2006"
+  },
+  "2011S0504": {
+   "path": "data/ca/statcan/wds/34-10-0131/2011s0504-census-agglomeration.csv.gz",
+   "encoding": "gzip",
+   "bytes": 5047,
+   "sha256": "41123f0bc94b68efc0e3f771d12db5f09c5d5e519555c04aa3db95ce455a2949",
+   "decodedBytes": 38991,
+   "decodedSha256": "7a425ee2d526f2f97fe4755e93595c4986c27dd496842e335ae573072010d15d",
+   "charset": "utf-8",
+   "rows": 846,
+   "level": {
+    "dguidPrefix": "2011S0504",
+    "geoLevel": 504,
+    "label": "census-agglomeration"
+   },
+   "firstPeriod": "1992",
+   "lastPeriod": "2025"
+  },
+  "2011A0005": {
+   "path": "data/ca/statcan/wds/34-10-0131/2011a0005-census-subdivision.csv.gz",
+   "encoding": "gzip",
+   "bytes": 175,
+   "sha256": "e86d3f9f450aaee3d2362a43ff688f833514d090e37499c4d7309586cf07e31d",
+   "decodedBytes": 397,
+   "decodedSha256": "aa783f23562107265a8c535c6b6053dfd971cb0f349d0e24d0b9f7e91238a4d9",
+   "charset": "utf-8",
+   "rows": 6,
+   "level": {
+    "dguidPrefix": "2011A0005",
+    "geoLevel": 5,
+    "label": "census-subdivision"
+   },
+   "firstPeriod": "1992",
+   "lastPeriod": "1997"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 34-10-0131. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}

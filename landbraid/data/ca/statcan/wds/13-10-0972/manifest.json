@@ -1,0 +1,1597 @@
+{
+ "table": "13-10-0972",
+ "productId": 13100972,
+ "title": "Health characteristics, two-year period estimates",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2026-05-06T08:30",
+ "cubeStartDate": "2015-01-01",
+ "cubeEndDate": "2023-01-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310097201",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/13100972-eng.zip",
+ "archiveBytes": 28345293,
+ "archiveSha256": "8c95f788fc498baef19beda343fc545ded18c264487ffd17056820a7cde595a7",
+ "retrievedAt": "2026-11-23T18:22:26+00:00",
+ "rowsInSource": 2042150,
+ "rowsKept": 816860,
+ "filter": "reference periods from 2021 onward",
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "223": "Number",
+  "239": "Percent"
+ },
+ "scalarFactors": {
+  "0": "units"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Canada",
+     "parentMemberId": null,
+     "classificationCode": "11124",
+     "geoLevel": 0,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Newfoundland and Labrador",
+     "parentMemberId": 1,
+     "classificationCode": "10",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Eastern Urban Zone, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1020",
+     "geoLevel": 7,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Eastern Rural Zone, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1021",
+     "geoLevel": 7,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Central Zone, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1022",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Western Zone, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1023",
+     "geoLevel": 7,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Labrador-Grenfell Zone, Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "1024",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Prince Edward Island",
+     "parentMemberId": 1,
+     "classificationCode": "11",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Prince Edward Island",
+     "parentMemberId": 8,
+     "classificationCode": "1100",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Nova Scotia",
+     "parentMemberId": 1,
+     "classificationCode": "12",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Zone 1 - Western, Nova Scotia",
+     "parentMemberId": 10,
+     "classificationCode": "1201",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Zone 2 - Northern, Nova Scotia",
+     "parentMemberId": 10,
+     "classificationCode": "1202",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Zone 3 - Eastern, Nova Scotia",
+     "parentMemberId": 10,
+     "classificationCode": "1203",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Zone 4 - Central, Nova Scotia",
+     "parentMemberId": 10,
+     "classificationCode": "1204",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "New Brunswick",
+     "parentMemberId": 1,
+     "classificationCode": "13",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Zone 1 (Moncton area), New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1301",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Zone 2 (Saint John area), New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1302",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Zone 3 (Fredericton area), New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1303",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Zone 4 (Edmundston area), New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1304",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Zone 5 (Campbellton area), New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1305",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "Zone 6 (Bathurst area), New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1306",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Zone 7 (Miramichi area), New Brunswick",
+     "parentMemberId": 15,
+     "classificationCode": "1307",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "24",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Région du Bas-Saint-Laurent, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2401",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "Région du Saguenay - Lac-Saint-Jean, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2402",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Région de la Capitale-Nationale, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2403",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Région de la Mauricie et du Centre-du-Québec, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2404",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Région de l'Estrie, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2405",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Région de Montréal, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2406",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Région de l'Outaouais, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2407",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Région de l'Abitibi-Témiscamingue, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2408",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "32": {
+     "memberNameEn": "Région de la Côte-Nord, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2409",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "33": {
+     "memberNameEn": "Région du Nord-du-Québec, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2410",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "34": {
+     "memberNameEn": "Région de la Gaspésie - Îles-de-la-Madeleine, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2411",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "35": {
+     "memberNameEn": "Région de la Chaudière-Appalaches, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2412",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "36": {
+     "memberNameEn": "Région de Laval, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2413",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "37": {
+     "memberNameEn": "Région de Lanaudière, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2414",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "38": {
+     "memberNameEn": "Région des Laurentides, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2415",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "39": {
+     "memberNameEn": "Région de la Montérégie, Quebec",
+     "parentMemberId": 23,
+     "classificationCode": "2416",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "40": {
+     "memberNameEn": "Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "35",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "41": {
+     "memberNameEn": "District of Algoma Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3526",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "42": {
+     "memberNameEn": "Brant County Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3527",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "43": {
+     "memberNameEn": "Durham Regional Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3530",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "44": {
+     "memberNameEn": "Grey Bruce Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3533",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "45": {
+     "memberNameEn": "Haldimand-Norfolk Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3534",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "46": {
+     "memberNameEn": "Haliburton, Kawartha, Pine Ridge District Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3535",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "47": {
+     "memberNameEn": "Halton Regional Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3536",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "48": {
+     "memberNameEn": "City of Hamilton Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3537",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "49": {
+     "memberNameEn": "Hastings and Prince Edward Counties Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3538",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "50": {
+     "memberNameEn": "Chatham-Kent Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3540",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "51": {
+     "memberNameEn": "Kingston, Frontenac and Lennox and Addington Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3541",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "52": {
+     "memberNameEn": "Lambton Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3542",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "53": {
+     "memberNameEn": "Leeds, Grenville and Lanark District Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3543",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "54": {
+     "memberNameEn": "Middlesex-London Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3544",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "55": {
+     "memberNameEn": "Niagara Regional Area Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3546",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "56": {
+     "memberNameEn": "North Bay Parry Sound District Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3547",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "57": {
+     "memberNameEn": "Northwestern Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3549",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "58": {
+     "memberNameEn": "Huron Perth Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3550",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "59": {
+     "memberNameEn": "City of Ottawa Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3551",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "60": {
+     "memberNameEn": "Peel Regional Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3553",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "61": {
+     "memberNameEn": "Peterborough County-City Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3555",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "62": {
+     "memberNameEn": "Porcupine Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3556",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "63": {
+     "memberNameEn": "Renfrew County and District Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3557",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "64": {
+     "memberNameEn": "Eastern Ontario Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3558",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "65": {
+     "memberNameEn": "Simcoe Muskoka District Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3560",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "66": {
+     "memberNameEn": "Sudbury and District Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3561",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "67": {
+     "memberNameEn": "Thunder Bay District Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3562",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "68": {
+     "memberNameEn": "Timiskaming Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3563",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "69": {
+     "memberNameEn": "Waterloo Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3565",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "70": {
+     "memberNameEn": "Wellington-Dufferin-Guelph Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3566",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "71": {
+     "memberNameEn": "Windsor-Essex County Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3568",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "72": {
+     "memberNameEn": "York Regional Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3570",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "73": {
+     "memberNameEn": "Oxford Elgin St. Thomas Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3575",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "74": {
+     "memberNameEn": "City of Toronto Health Unit, Ontario",
+     "parentMemberId": 40,
+     "classificationCode": "3595",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "75": {
+     "memberNameEn": "Manitoba",
+     "parentMemberId": 1,
+     "classificationCode": "46",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "76": {
+     "memberNameEn": "Winnipeg-Churchill Health Region, Manitoba",
+     "parentMemberId": 75,
+     "classificationCode": "4601",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "77": {
+     "memberNameEn": "Prairie Mountain Health Region, Manitoba",
+     "parentMemberId": 75,
+     "classificationCode": "4602",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "78": {
+     "memberNameEn": "Interlake-Eastern Health Region, Manitoba",
+     "parentMemberId": 75,
+     "classificationCode": "4603",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "79": {
+     "memberNameEn": "Northern Health Region, Manitoba",
+     "parentMemberId": 75,
+     "classificationCode": "4604",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "80": {
+     "memberNameEn": "Southern Health Region, Manitoba",
+     "parentMemberId": 75,
+     "classificationCode": "4605",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "81": {
+     "memberNameEn": "Saskatchewan",
+     "parentMemberId": 1,
+     "classificationCode": "47",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "82": {
+     "memberNameEn": "Far North, Saskatchewan",
+     "parentMemberId": 81,
+     "classificationCode": "4721",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "83": {
+     "memberNameEn": "North Central West, Saskatchewan",
+     "parentMemberId": 81,
+     "classificationCode": "4722",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "84": {
+     "memberNameEn": "North Central East, Saskatchewan",
+     "parentMemberId": 81,
+     "classificationCode": "4723",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "85": {
+     "memberNameEn": "Saskatoon, Saskatchewan",
+     "parentMemberId": 81,
+     "classificationCode": "4724",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "86": {
+     "memberNameEn": "South West, Saskatchewan",
+     "parentMemberId": 81,
+     "classificationCode": "4725",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "87": {
+     "memberNameEn": "South East, Saskatchewan",
+     "parentMemberId": 81,
+     "classificationCode": "4726",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "88": {
+     "memberNameEn": "Regina, Saskatchewan",
+     "parentMemberId": 81,
+     "classificationCode": "4727",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "89": {
+     "memberNameEn": "Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "48",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "90": {
+     "memberNameEn": "South Zone, Alberta",
+     "parentMemberId": 89,
+     "classificationCode": "4831",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "91": {
+     "memberNameEn": "Calgary Zone, Alberta",
+     "parentMemberId": 89,
+     "classificationCode": "4832",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "92": {
+     "memberNameEn": "Central Zone, Alberta",
+     "parentMemberId": 89,
+     "classificationCode": "4833",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "93": {
+     "memberNameEn": "Edmonton Zone, Alberta",
+     "parentMemberId": 89,
+     "classificationCode": "4834",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "94": {
+     "memberNameEn": "North Zone, Alberta",
+     "parentMemberId": 89,
+     "classificationCode": "4835",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "95": {
+     "memberNameEn": "British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "59",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "96": {
+     "memberNameEn": "East Kootenay Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5911",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "97": {
+     "memberNameEn": "Kootenay-Boundary Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5912",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "98": {
+     "memberNameEn": "Okanagan Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5913",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "99": {
+     "memberNameEn": "Thompson/Cariboo Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5914",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "100": {
+     "memberNameEn": "Fraser East Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5921",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "101": {
+     "memberNameEn": "Fraser North Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5922",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "102": {
+     "memberNameEn": "Fraser South Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5923",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "103": {
+     "memberNameEn": "Richmond Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5931",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "104": {
+     "memberNameEn": "Vancouver Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5932",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "105": {
+     "memberNameEn": "North Shore/Coast Garibaldi Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5933",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "106": {
+     "memberNameEn": "South Vancouver Island Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5941",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "107": {
+     "memberNameEn": "Central Vancouver Island Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5942",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "108": {
+     "memberNameEn": "North Vancouver Island Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5943",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "109": {
+     "memberNameEn": "Northwest Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5951",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "110": {
+     "memberNameEn": "Northern Interior Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5952",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "111": {
+     "memberNameEn": "Northeast Health Service Delivery Area, British Columbia",
+     "parentMemberId": 95,
+     "classificationCode": "5953",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "112": {
+     "memberNameEn": "Yukon",
+     "parentMemberId": 1,
+     "classificationCode": "60",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "113": {
+     "memberNameEn": "Yukon",
+     "parentMemberId": 112,
+     "classificationCode": "6001",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "114": {
+     "memberNameEn": "Northwest Territories",
+     "parentMemberId": 1,
+     "classificationCode": "61",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "115": {
+     "memberNameEn": "Northwest Territories",
+     "parentMemberId": 114,
+     "classificationCode": "6101",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "116": {
+     "memberNameEn": "Nunavut",
+     "parentMemberId": 1,
+     "classificationCode": "62",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "117": {
+     "memberNameEn": "Nunavut",
+     "parentMemberId": 116,
+     "classificationCode": "6201",
+     "geoLevel": 7,
+     "vintage": 2023,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 2,
+   "name": "Age group",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Total, 18 years and over",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "18 to 34 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "35 to 49 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "50 to 64 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "65 years and over",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 3,
+   "name": "Sex",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Both sexes",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Males",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Females",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 4,
+   "name": "Indicators",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Perceived health, very good or excellent",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Perceived health, fair or poor",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Perceived mental health, very good or excellent",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Perceived mental health, fair or poor",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Perceived life stress, most days quite a bit or extremely stressful",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Body mass index, adjusted self-reported, overweight",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Body mass index, adjusted self-reported, obese",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Arthritis",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Diabetes",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Asthma",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Chronic obstructive pulmonary disease (COPD; 35 years and over)",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "High blood pressure",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Mood disorder",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Anxiety disorder",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Current smoker, daily or occasional",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Current smoker, daily",
+     "parentMemberId": 13,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Cannabis use, past 12 months",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Cannabis frequency of use in the past 12 months, daily or almost daily",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Ever used e-cigarette or vaping device",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Used e-cigarette or vaping device, past 30 days",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Heavy drinking",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Breast milk feeding initiation",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "Exclusive breastfeeding, at least 6 months",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Fruit and vegetable consumption, 5 times or more per day",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "Sense of belonging to local community, somewhat strong or very strong",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Life satisfaction, satisfied or very satisfied",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "Influenza immunization in the past 12 months",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 5,
+   "name": "Characteristics",
+   "hasUom": true,
+   "members": {
+    "1": {
+     "memberNameEn": "Number of persons",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    },
+    "2": {
+     "memberNameEn": "Low 95% confidence interval, number of persons",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    },
+    "3": {
+     "memberNameEn": "High 95% confidence interval, number of persons",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    },
+    "4": {
+     "memberNameEn": "Percent",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "5": {
+     "memberNameEn": "Low 95% confidence interval, percent",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "6": {
+     "memberNameEn": "High 95% confidence interval, percent",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "7": {
+     "memberNameEn": "Statistically different from the Canada rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    },
+    "8": {
+     "memberNameEn": "Statistically different from the provincial rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    },
+    "9": {
+     "memberNameEn": "Statistically different from previous reference period",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    }
+   }
+  }
+ ],
+ "files": {
+  "2021A0000": {
+   "path": "data/ca/statcan/wds/13-10-0972/2021a0000-canada.csv.gz",
+   "encoding": "gzip",
+   "bytes": 40051,
+   "sha256": "9d94dc57c8b1f09041f63f1371da6358d07f31d6cead5a996d6adc0212aaa525",
+   "decodedBytes": 357916,
+   "decodedSha256": "2cd8a8c89fd0b5ac3f5cd9a10e3bc9be6d344f67424932b39d2f93789f95c0af",
+   "charset": "utf-8",
+   "rows": 5530,
+   "level": {
+    "dguidPrefix": "2021A0000",
+    "geoLevel": 0,
+    "label": "canada"
+   },
+   "firstPeriod": "2021/2022",
+   "lastPeriod": "2023/2024"
+  },
+  "2021A0002": {
+   "path": "data/ca/statcan/wds/13-10-0972/2021a0002-province-territory.csv.gz",
+   "encoding": "gzip",
+   "bytes": 539202,
+   "sha256": "1be80950a551ac3a469f330d54765969cc12d5cc9aa314285d3a39c62c706e24",
+   "decodedBytes": 5077485,
+   "decodedSha256": "d7079206ad7fbb177694dde535a7790d48a0fdf91401b66d9e117fbe4198a45d",
+   "charset": "utf-8",
+   "rows": 82160,
+   "level": {
+    "dguidPrefix": "2021A0002",
+    "geoLevel": 2,
+    "label": "province-territory"
+   },
+   "firstPeriod": "2021/2022",
+   "lastPeriod": "2023/2024"
+  },
+  "no-dguid": {
+   "path": "data/ca/statcan/wds/13-10-0972/no-dguid.csv.gz",
+   "encoding": "gzip",
+   "bytes": 118572,
+   "sha256": "6cfed0c3da5cad388307ab63336c6477b79e83c65b50782b03dd2ff7df5398e5",
+   "decodedBytes": 1232536,
+   "decodedSha256": "cfedbab923b6eb981d33d36c6aafb8b013c2aec81d74927c9ac110ef2ffc9cf5",
+   "charset": "utf-8",
+   "rows": 21330,
+   "level": {
+    "dguidPrefix": null,
+    "geoLevel": null,
+    "label": null
+   },
+   "firstPeriod": "2021/2022",
+   "lastPeriod": "2023/2024"
+  },
+  "2023A0007": {
+   "path": "data/ca/statcan/wds/13-10-0972/2023a0007-health-region.csv.gz",
+   "encoding": "gzip",
+   "bytes": 4197390,
+   "sha256": "f55ac7ae281756c9a6fff24fe7af0b80a66a1e034cd1c827e606039bdcb34049",
+   "decodedBytes": 44631526,
+   "decodedSha256": "2e42f9af29f2577225b1c22202022dbd9b77769c6408048c40f27a4e2c05c5a4",
+   "charset": "utf-8",
+   "rows": 707840,
+   "level": {
+    "dguidPrefix": "2023A0007",
+    "geoLevel": 7,
+    "label": "health-region"
+   },
+   "firstPeriod": "2021/2022",
+   "lastPeriod": "2023/2024"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 13-10-0972. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}

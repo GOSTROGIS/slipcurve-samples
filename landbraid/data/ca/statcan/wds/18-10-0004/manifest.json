@@ -1,0 +1,3671 @@
+{
+ "table": "18-10-0004",
+ "productId": 18100004,
+ "title": "Consumer Price Index, monthly, not seasonally adjusted",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2026-11-16T08:30",
+ "cubeStartDate": "1914-01-01",
+ "cubeEndDate": "2026-10-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/18100004-eng.zip",
+ "archiveBytes": 15365135,
+ "archiveSha256": "b54a2f1575a0e9f8f69b990453f22ebae6231444fcfd5f7f390103afdb41b144",
+ "retrievedAt": "2026-11-23T18:21:56+00:00",
+ "rowsInSource": 1156923,
+ "rowsKept": 288309,
+ "filter": "reference periods from 2015 onward",
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "17": "2002=100",
+  "25": "2013=100",
+  "16": "200212=100",
+  "22": "201104=100",
+  "19": "200704=100",
+  "7": "1992=100",
+  "402": "2017=100",
+  "388": "201812=100",
+  "427": "202204=100",
+  "438": "202304=100",
+  "452": "202404=100"
+ },
+ "scalarFactors": {
+  "0": "units"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": false,
+   "members": {
+    "2": {
+     "memberNameEn": "Canada",
+     "parentMemberId": null,
+     "classificationCode": "11124",
+     "geoLevel": 0,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Newfoundland and Labrador",
+     "parentMemberId": 2,
+     "classificationCode": "10",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "St. John's, Newfoundland and Labrador",
+     "parentMemberId": 3,
+     "classificationCode": "001",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Prince Edward Island",
+     "parentMemberId": 2,
+     "classificationCode": "11",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Charlottetown and Summerside, Prince Edward Island",
+     "parentMemberId": 5,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Nova Scotia",
+     "parentMemberId": 2,
+     "classificationCode": "12",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Halifax, Nova Scotia",
+     "parentMemberId": 7,
+     "classificationCode": "205",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "New Brunswick",
+     "parentMemberId": 2,
+     "classificationCode": "13",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Saint John, New Brunswick",
+     "parentMemberId": 9,
+     "classificationCode": "310",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Quebec",
+     "parentMemberId": 2,
+     "classificationCode": "24",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Québec, Quebec",
+     "parentMemberId": 11,
+     "classificationCode": "421",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Montréal, Quebec",
+     "parentMemberId": 11,
+     "classificationCode": "462",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Ontario",
+     "parentMemberId": 2,
+     "classificationCode": "35",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+     "parentMemberId": 14,
+     "classificationCode": "35505",
+     "geoLevel": 505,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Toronto, Ontario",
+     "parentMemberId": 14,
+     "classificationCode": "535",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Thunder Bay, Ontario",
+     "parentMemberId": 14,
+     "classificationCode": "595",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Manitoba",
+     "parentMemberId": 2,
+     "classificationCode": "46",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Winnipeg, Manitoba",
+     "parentMemberId": 18,
+     "classificationCode": "602",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Saskatchewan",
+     "parentMemberId": 2,
+     "classificationCode": "47",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "Regina, Saskatchewan",
+     "parentMemberId": 20,
+     "classificationCode": "705",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Saskatoon, Saskatchewan",
+     "parentMemberId": 20,
+     "classificationCode": "725",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "Alberta",
+     "parentMemberId": 2,
+     "classificationCode": "48",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Edmonton, Alberta",
+     "parentMemberId": 23,
+     "classificationCode": "835",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "Calgary, Alberta",
+     "parentMemberId": 23,
+     "classificationCode": "825",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "British Columbia",
+     "parentMemberId": 2,
+     "classificationCode": "59",
+     "geoLevel": 2,
+     "vintage": 2016,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Vancouver, British Columbia",
+     "parentMemberId": 26,
+     "classificationCode": "933",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Victoria, British Columbia",
+     "parentMemberId": 26,
+     "classificationCode": "935",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Whitehorse, Yukon",
+     "parentMemberId": 2,
+     "classificationCode": "6001009",
+     "geoLevel": 5,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Yellowknife, Northwest Territories",
+     "parentMemberId": 2,
+     "classificationCode": "6106023",
+     "geoLevel": 5,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Iqaluit, Nunavut",
+     "parentMemberId": 2,
+     "classificationCode": "6204003",
+     "geoLevel": 5,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 2,
+   "name": "Products and product groups",
+   "hasUom": true,
+   "members": {
+    "2": {
+     "memberNameEn": "All-items",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "3": {
+     "memberNameEn": "Food",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "4": {
+     "memberNameEn": "Food purchased from stores",
+     "parentMemberId": 3,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "5": {
+     "memberNameEn": "Meat",
+     "parentMemberId": 4,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "6": {
+     "memberNameEn": "Fresh or frozen meat (excluding poultry)",
+     "parentMemberId": 5,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "7": {
+     "memberNameEn": "Fresh or frozen beef",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "382": {
+     "memberNameEn": "Fresh or frozen beef hip cuts (202404=100)",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "383": {
+     "memberNameEn": "Fresh or frozen beef loin cuts (202404=100)",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "384": {
+     "memberNameEn": "Fresh or frozen beef rib cuts (202404=100)",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "385": {
+     "memberNameEn": "Fresh or frozen beef chuck cuts (202404=100)",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "386": {
+     "memberNameEn": "Fresh stewing beef (202404=100)",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "387": {
+     "memberNameEn": "Fresh or frozen ground beef (202404=100)",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "388": {
+     "memberNameEn": "Other fresh or frozen beef (202404=100)",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "8": {
+     "memberNameEn": "Fresh or frozen pork",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "389": {
+     "memberNameEn": "Fresh or frozen pork loin cuts (202404=100)",
+     "parentMemberId": 8,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "390": {
+     "memberNameEn": "Fresh or frozen pork shoulder cuts (202404=100)",
+     "parentMemberId": 8,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "391": {
+     "memberNameEn": "Other fresh or frozen pork (202404=100)",
+     "parentMemberId": 8,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "9": {
+     "memberNameEn": "Other fresh or frozen meat (excluding poultry)",
+     "parentMemberId": 6,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "10": {
+     "memberNameEn": "Fresh or frozen poultry",
+     "parentMemberId": 5,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "11": {
+     "memberNameEn": "Fresh or frozen chicken",
+     "parentMemberId": 10,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "392": {
+     "memberNameEn": "Fresh or frozen chicken breasts (202404=100)",
+     "parentMemberId": 11,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "393": {
+     "memberNameEn": "Fresh or frozen chicken thighs (202404=100)",
+     "parentMemberId": 11,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "394": {
+     "memberNameEn": "Fresh or frozen chicken drumsticks (202404=100)",
+     "parentMemberId": 11,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "395": {
+     "memberNameEn": "Fresh or frozen whole chicken (202404=100)",
+     "parentMemberId": 11,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "396": {
+     "memberNameEn": "Other fresh or frozen chicken (202404=100)",
+     "parentMemberId": 11,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 452
+    },
+    "12": {
+     "memberNameEn": "Other fresh or frozen poultry",
+     "parentMemberId": 10,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "13": {
+     "memberNameEn": "Processed meat",
+     "parentMemberId": 5,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "14": {
+     "memberNameEn": "Ham and bacon",
+     "parentMemberId": 13,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "316": {
+     "memberNameEn": "Bacon (2013=100)",
+     "parentMemberId": 14,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "317": {
+     "memberNameEn": "Ham excluding deli ham (2013=100)",
+     "parentMemberId": 14,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "15": {
+     "memberNameEn": "Other processed meat",
+     "parentMemberId": 13,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "16": {
+     "memberNameEn": "Fish, seafood and other marine products",
+     "parentMemberId": 4,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "17": {
+     "memberNameEn": "Fish",
+     "parentMemberId": 16,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "18": {
+     "memberNameEn": "Fresh or frozen fish (including portions and fish sticks)",
+     "parentMemberId": 17,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "19": {
+     "memberNameEn": "Canned and other preserved fish",
+     "parentMemberId": 17,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "318": {
+     "memberNameEn": "Canned salmon (2013=100)",
+     "parentMemberId": 19,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "319": {
+     "memberNameEn": "Canned tuna (2013=100)",
+     "parentMemberId": 19,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "20": {
+     "memberNameEn": "Seafood and other marine products",
+     "parentMemberId": 16,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "320": {
+     "memberNameEn": "Shrimps and prawns (2013=100)",
+     "parentMemberId": 20,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "321": {
+     "memberNameEn": "Other shellfish (2013=100)",
+     "parentMemberId": 20,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "21": {
+     "memberNameEn": "Dairy products and eggs",
+     "parentMemberId": 4,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "22": {
+     "memberNameEn": "Dairy products",
+     "parentMemberId": 21,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "23": {
+     "memberNameEn": "Fresh milk",
+     "parentMemberId": 22,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "322": {
+     "memberNameEn": "Whole milk (2013=100)",
+     "parentMemberId": 23,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "323": {
+     "memberNameEn": "Low-fat milk (2013=100)",
+     "parentMemberId": 23,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "24": {
+     "memberNameEn": "Butter",
+     "parentMemberId": 22,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "25": {
+     "memberNameEn": "Cheese",
+     "parentMemberId": 22,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "324": {
+     "memberNameEn": "Cheddar cheese (2013=100)",
+     "parentMemberId": 25,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "325": {
+     "memberNameEn": "Processed cheese (2013=100)",
+     "parentMemberId": 25,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "326": {
+     "memberNameEn": "Unripened or fresh cheese (2013=100)",
+     "parentMemberId": 25,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "327": {
+     "memberNameEn": "Mozzarella cheese (2013=100)",
+     "parentMemberId": 25,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "26": {
+     "memberNameEn": "Ice cream and related products",
+     "parentMemberId": 22,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "27": {
+     "memberNameEn": "Other dairy products",
+     "parentMemberId": 22,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "28": {
+     "memberNameEn": "Eggs",
+     "parentMemberId": 21,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "29": {
+     "memberNameEn": "Bakery and cereal products (excluding baby food)",
+     "parentMemberId": 4,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "30": {
+     "memberNameEn": "Bakery products",
+     "parentMemberId": 29,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "31": {
+     "memberNameEn": "Bread, rolls and buns",
+     "parentMemberId": 30,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "32": {
+     "memberNameEn": "Cookies and crackers",
+     "parentMemberId": 30,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "328": {
+     "memberNameEn": "Crackers and crisp breads (2013=100)",
+     "parentMemberId": 32,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "329": {
+     "memberNameEn": "Cookies and sweet biscuits (2013=100)",
+     "parentMemberId": 32,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "33": {
+     "memberNameEn": "Other bakery products",
+     "parentMemberId": 30,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "34": {
+     "memberNameEn": "Cereal products (excluding baby food)",
+     "parentMemberId": 29,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "35": {
+     "memberNameEn": "Rice and rice-based mixes",
+     "parentMemberId": 34,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "36": {
+     "memberNameEn": "Breakfast cereal and other cereal products (excluding baby food)",
+     "parentMemberId": 34,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "37": {
+     "memberNameEn": "Pasta products",
+     "parentMemberId": 34,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "330": {
+     "memberNameEn": "Dry or fresh pasta (2013=100)",
+     "parentMemberId": 37,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "331": {
+     "memberNameEn": "Pasta mixes (2013=100)",
+     "parentMemberId": 37,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "38": {
+     "memberNameEn": "Flour and flour-based mixes",
+     "parentMemberId": 34,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "39": {
+     "memberNameEn": "Fruit, fruit preparations and nuts",
+     "parentMemberId": 4,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "40": {
+     "memberNameEn": "Fresh fruit",
+     "parentMemberId": 39,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "41": {
+     "memberNameEn": "Apples",
+     "parentMemberId": 40,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "42": {
+     "memberNameEn": "Oranges",
+     "parentMemberId": 40,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "43": {
+     "memberNameEn": "Bananas",
+     "parentMemberId": 40,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "373": {
+     "memberNameEn": "Citrus (excluding oranges) (202304=100)",
+     "parentMemberId": 40,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "374": {
+     "memberNameEn": "Grapes (202304=100)",
+     "parentMemberId": 40,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "375": {
+     "memberNameEn": "Berries (including cherries) (202304=100)",
+     "parentMemberId": 40,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "44": {
+     "memberNameEn": "Other fresh fruit",
+     "parentMemberId": 40,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "45": {
+     "memberNameEn": "Preserved fruit and fruit preparations",
+     "parentMemberId": 39,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "46": {
+     "memberNameEn": "Fruit juices",
+     "parentMemberId": 45,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "47": {
+     "memberNameEn": "Other preserved fruit and fruit preparations",
+     "parentMemberId": 45,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "332": {
+     "memberNameEn": "Canned fruit (2013=100)",
+     "parentMemberId": 47,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "333": {
+     "memberNameEn": "Jam, jelly and other preserves (2013=100)",
+     "parentMemberId": 47,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "334": {
+     "memberNameEn": "Dried and dehydrated fruit (2013=100)",
+     "parentMemberId": 47,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "335": {
+     "memberNameEn": "Frozen fruit (2013=100)",
+     "parentMemberId": 47,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "48": {
+     "memberNameEn": "Nuts and seeds",
+     "parentMemberId": 39,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "49": {
+     "memberNameEn": "Vegetables and vegetable preparations",
+     "parentMemberId": 4,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "50": {
+     "memberNameEn": "Fresh vegetables",
+     "parentMemberId": 49,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "51": {
+     "memberNameEn": "Potatoes",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "52": {
+     "memberNameEn": "Tomatoes",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "53": {
+     "memberNameEn": "Lettuce",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "376": {
+     "memberNameEn": "Carrots (202304=100)",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "377": {
+     "memberNameEn": "Onions (202304=100)",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "378": {
+     "memberNameEn": "Peppers (202304=100)",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "379": {
+     "memberNameEn": "Cucumber (202304=100)",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "380": {
+     "memberNameEn": "Mushrooms (202304=100)",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "54": {
+     "memberNameEn": "Other fresh vegetables",
+     "parentMemberId": 50,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "55": {
+     "memberNameEn": "Preserved vegetables and vegetable preparations",
+     "parentMemberId": 49,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "56": {
+     "memberNameEn": "Frozen and dried vegetables",
+     "parentMemberId": 55,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "57": {
+     "memberNameEn": "Canned vegetables and other vegetable preparations",
+     "parentMemberId": 55,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "58": {
+     "memberNameEn": "Other food products and non-alcoholic beverages",
+     "parentMemberId": 4,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "59": {
+     "memberNameEn": "Sugar and confectionery",
+     "parentMemberId": 58,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "60": {
+     "memberNameEn": "Sugar and syrup",
+     "parentMemberId": 59,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "61": {
+     "memberNameEn": "Confectionery",
+     "parentMemberId": 59,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "62": {
+     "memberNameEn": "Edible fats and oils",
+     "parentMemberId": 58,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "63": {
+     "memberNameEn": "Margarine",
+     "parentMemberId": 62,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "64": {
+     "memberNameEn": "Other edible fats and oils",
+     "parentMemberId": 62,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "65": {
+     "memberNameEn": "Coffee and tea",
+     "parentMemberId": 58,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "66": {
+     "memberNameEn": "Coffee",
+     "parentMemberId": 65,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "336": {
+     "memberNameEn": "Roasted or ground coffee (2013=100)",
+     "parentMemberId": 66,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "337": {
+     "memberNameEn": "Instant and other coffee (2013=100)",
+     "parentMemberId": 66,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "67": {
+     "memberNameEn": "Tea",
+     "parentMemberId": 65,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "68": {
+     "memberNameEn": "Condiments, spices and vinegars",
+     "parentMemberId": 58,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "338": {
+     "memberNameEn": "Fermented or pickled vegetables (2013=100)",
+     "parentMemberId": 68,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "339": {
+     "memberNameEn": "Sauces, condiments and dips (2013=100)",
+     "parentMemberId": 68,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "340": {
+     "memberNameEn": "Herbs, spices and seasonings (2013=100)",
+     "parentMemberId": 68,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "69": {
+     "memberNameEn": "Other food preparations",
+     "parentMemberId": 58,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "70": {
+     "memberNameEn": "Soup",
+     "parentMemberId": 69,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "71": {
+     "memberNameEn": "Baby foods",
+     "parentMemberId": 69,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "341": {
+     "memberNameEn": "Canned infant or junior foods (2013=100)",
+     "parentMemberId": 71,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "342": {
+     "memberNameEn": "Infant formula (2013=100)",
+     "parentMemberId": 71,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "72": {
+     "memberNameEn": "Frozen food preparations",
+     "parentMemberId": 69,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "73": {
+     "memberNameEn": "All other food preparations",
+     "parentMemberId": 69,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "343": {
+     "memberNameEn": "Nut butter (2013=100)",
+     "parentMemberId": 73,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "344": {
+     "memberNameEn": "Potato chips and other snack products n.e.c. (2013=100)",
+     "parentMemberId": 73,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "345": {
+     "memberNameEn": "All other miscellaneous food preparations (2013=100)",
+     "parentMemberId": 73,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "74": {
+     "memberNameEn": "Non-alcoholic beverages",
+     "parentMemberId": 58,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "75": {
+     "memberNameEn": "Food purchased from restaurants",
+     "parentMemberId": 3,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "76": {
+     "memberNameEn": "Food purchased from table-service restaurants",
+     "parentMemberId": 75,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "77": {
+     "memberNameEn": "Food purchased from fast food and take-out restaurants",
+     "parentMemberId": 75,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "78": {
+     "memberNameEn": "Food purchased from cafeterias and other restaurants",
+     "parentMemberId": 75,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "79": {
+     "memberNameEn": "Shelter",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "80": {
+     "memberNameEn": "Rented accommodation",
+     "parentMemberId": 79,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "81": {
+     "memberNameEn": "Rent",
+     "parentMemberId": 80,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "82": {
+     "memberNameEn": "Tenants' insurance premiums",
+     "parentMemberId": 80,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "83": {
+     "memberNameEn": "Tenants' maintenance, repairs and other expenses",
+     "parentMemberId": 80,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "84": {
+     "memberNameEn": "Owned accommodation",
+     "parentMemberId": 79,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "85": {
+     "memberNameEn": "Mortgage interest cost",
+     "parentMemberId": 84,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "86": {
+     "memberNameEn": "Homeowners' replacement cost",
+     "parentMemberId": 84,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "87": {
+     "memberNameEn": "Property taxes and other special charges",
+     "parentMemberId": 84,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "88": {
+     "memberNameEn": "Homeowners' home and mortgage insurance",
+     "parentMemberId": 84,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "89": {
+     "memberNameEn": "Homeowners' maintenance and repairs",
+     "parentMemberId": 84,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "90": {
+     "memberNameEn": "Other owned accommodation expenses",
+     "parentMemberId": 84,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "91": {
+     "memberNameEn": "Water, fuel and electricity",
+     "parentMemberId": 79,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "92": {
+     "memberNameEn": "Electricity",
+     "parentMemberId": 91,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "93": {
+     "memberNameEn": "Water",
+     "parentMemberId": 91,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "94": {
+     "memberNameEn": "Natural gas",
+     "parentMemberId": 91,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "95": {
+     "memberNameEn": "Fuel oil and other fuels",
+     "parentMemberId": 91,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "96": {
+     "memberNameEn": "Household operations, furnishings and equipment",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "97": {
+     "memberNameEn": "Household operations",
+     "parentMemberId": 96,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "98": {
+     "memberNameEn": "Communications",
+     "parentMemberId": 97,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "99": {
+     "memberNameEn": "Telephone services",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "368": {
+     "memberNameEn": "Cellular services (2017=100)",
+     "parentMemberId": 99,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 402
+    },
+    "381": {
+     "memberNameEn": "Cellular services (202304=100)",
+     "parentMemberId": 99,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 438
+    },
+    "100": {
+     "memberNameEn": "Postal and other communications services",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "297": {
+     "memberNameEn": "Internet access services (200212=100)",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 16
+    },
+    "313": {
+     "memberNameEn": "Telephone equipment (201104=100)",
+     "parentMemberId": 98,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 22
+    },
+    "101": {
+     "memberNameEn": "Child care and housekeeping services",
+     "parentMemberId": 97,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "102": {
+     "memberNameEn": "Child care services",
+     "parentMemberId": 101,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "103": {
+     "memberNameEn": "Housekeeping services",
+     "parentMemberId": 101,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "104": {
+     "memberNameEn": "Household cleaning products",
+     "parentMemberId": 97,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "105": {
+     "memberNameEn": "Detergents and soaps (other than personal care)",
+     "parentMemberId": 104,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "346": {
+     "memberNameEn": "Laundry detergents and soaps (2013=100)",
+     "parentMemberId": 105,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "347": {
+     "memberNameEn": "Detergents and rinse agents for dish washing (2013=100)",
+     "parentMemberId": 105,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "106": {
+     "memberNameEn": "Other household cleaning products",
+     "parentMemberId": 104,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "348": {
+     "memberNameEn": "Household cleaning and polishing products (2013=100)",
+     "parentMemberId": 106,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "349": {
+     "memberNameEn": "Bleach and other household chemical products (2013=100)",
+     "parentMemberId": 106,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "350": {
+     "memberNameEn": "Fabric softener (2013=100)",
+     "parentMemberId": 106,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "107": {
+     "memberNameEn": "Paper, plastic and aluminum foil supplies",
+     "parentMemberId": 97,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "108": {
+     "memberNameEn": "Paper supplies",
+     "parentMemberId": 107,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "351": {
+     "memberNameEn": "Household paper supplies (2013=100)",
+     "parentMemberId": 108,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "352": {
+     "memberNameEn": "Stationery (2013=100)",
+     "parentMemberId": 108,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "109": {
+     "memberNameEn": "Plastic and aluminum foil supplies",
+     "parentMemberId": 107,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "353": {
+     "memberNameEn": "Plastic supplies (2013=100)",
+     "parentMemberId": 109,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "354": {
+     "memberNameEn": "Foil supplies (2013=100)",
+     "parentMemberId": 109,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "110": {
+     "memberNameEn": "Other household goods and services",
+     "parentMemberId": 97,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "111": {
+     "memberNameEn": "Pet food and supplies",
+     "parentMemberId": 110,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "112": {
+     "memberNameEn": "Seeds, plants and cut flowers",
+     "parentMemberId": 110,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "113": {
+     "memberNameEn": "Other horticultural goods",
+     "parentMemberId": 110,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "114": {
+     "memberNameEn": "Other household supplies",
+     "parentMemberId": 110,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "115": {
+     "memberNameEn": "Other household services",
+     "parentMemberId": 110,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "298": {
+     "memberNameEn": "Financial services (200212=100)",
+     "parentMemberId": 110,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 16
+    },
+    "116": {
+     "memberNameEn": "Household furnishings and equipment",
+     "parentMemberId": 96,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "117": {
+     "memberNameEn": "Furniture and household textiles",
+     "parentMemberId": 116,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "118": {
+     "memberNameEn": "Furniture",
+     "parentMemberId": 117,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "119": {
+     "memberNameEn": "Upholstered furniture",
+     "parentMemberId": 118,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "120": {
+     "memberNameEn": "Wooden furniture",
+     "parentMemberId": 118,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "121": {
+     "memberNameEn": "Other furniture",
+     "parentMemberId": 118,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "122": {
+     "memberNameEn": "Household textiles",
+     "parentMemberId": 117,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "123": {
+     "memberNameEn": "Window coverings",
+     "parentMemberId": 122,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "124": {
+     "memberNameEn": "Bedding and other household textiles",
+     "parentMemberId": 122,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "125": {
+     "memberNameEn": "Area rugs and mats",
+     "parentMemberId": 122,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "126": {
+     "memberNameEn": "Household equipment",
+     "parentMemberId": 116,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "127": {
+     "memberNameEn": "Household appliances",
+     "parentMemberId": 126,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "128": {
+     "memberNameEn": "Cooking appliances",
+     "parentMemberId": 127,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "129": {
+     "memberNameEn": "Refrigerators and freezers",
+     "parentMemberId": 127,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "130": {
+     "memberNameEn": "Laundry and dishwashing appliances",
+     "parentMemberId": 127,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "131": {
+     "memberNameEn": "Other household appliances",
+     "parentMemberId": 127,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "132": {
+     "memberNameEn": "Non-electric kitchen utensils, tableware and cookware",
+     "parentMemberId": 126,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "135": {
+     "memberNameEn": "Tools and other household equipment",
+     "parentMemberId": 126,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "136": {
+     "memberNameEn": "Household tools (including lawn, garden and snow removal equipment)",
+     "parentMemberId": 135,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "137": {
+     "memberNameEn": "Other household equipment",
+     "parentMemberId": 135,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "138": {
+     "memberNameEn": "Services related to household furnishings and equipment",
+     "parentMemberId": 116,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "139": {
+     "memberNameEn": "Clothing and footwear",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "140": {
+     "memberNameEn": "Clothing",
+     "parentMemberId": 139,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "141": {
+     "memberNameEn": "Women's clothing",
+     "parentMemberId": 140,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "148": {
+     "memberNameEn": "Men's clothing",
+     "parentMemberId": 140,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "155": {
+     "memberNameEn": "Children's clothing",
+     "parentMemberId": 140,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "161": {
+     "memberNameEn": "Footwear",
+     "parentMemberId": 139,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "162": {
+     "memberNameEn": "Women's footwear (excluding athletic)",
+     "parentMemberId": 161,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "163": {
+     "memberNameEn": "Men's footwear (excluding athletic)",
+     "parentMemberId": 161,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "164": {
+     "memberNameEn": "Children's footwear (excluding athletic)",
+     "parentMemberId": 161,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "165": {
+     "memberNameEn": "Athletic footwear",
+     "parentMemberId": 161,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "166": {
+     "memberNameEn": "Clothing accessories, watches and jewellery",
+     "parentMemberId": 139,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "167": {
+     "memberNameEn": "Leather clothing accessories",
+     "parentMemberId": 166,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "170": {
+     "memberNameEn": "Other clothing accessories",
+     "parentMemberId": 166,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "369": {
+     "memberNameEn": "Clothing accessories (2013=100)",
+     "parentMemberId": 166,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 25
+    },
+    "168": {
+     "memberNameEn": "Watches",
+     "parentMemberId": 166,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "169": {
+     "memberNameEn": "Jewellery",
+     "parentMemberId": 166,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "171": {
+     "memberNameEn": "Clothing material, notions and services",
+     "parentMemberId": 139,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "172": {
+     "memberNameEn": "Clothing material and notions",
+     "parentMemberId": 171,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "173": {
+     "memberNameEn": "Laundry services",
+     "parentMemberId": 171,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "174": {
+     "memberNameEn": "Dry cleaning services",
+     "parentMemberId": 171,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "175": {
+     "memberNameEn": "Other clothing services",
+     "parentMemberId": 171,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "176": {
+     "memberNameEn": "Transportation",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "177": {
+     "memberNameEn": "Private transportation",
+     "parentMemberId": 176,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "178": {
+     "memberNameEn": "Purchase, leasing and rental of passenger vehicles",
+     "parentMemberId": 177,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "179": {
+     "memberNameEn": "Purchase and leasing of passenger vehicles",
+     "parentMemberId": 178,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "180": {
+     "memberNameEn": "Purchase of passenger vehicles",
+     "parentMemberId": 179,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "358": {
+     "memberNameEn": "Purchase of automobiles (2013=100)",
+     "parentMemberId": 180,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "359": {
+     "memberNameEn": "Purchase of trucks, vans and sport utility vehicles (2013=100)",
+     "parentMemberId": 180,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "371": {
+     "memberNameEn": "Purchase of new passenger vehicles (202204=100)",
+     "parentMemberId": 180,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 427
+    },
+    "372": {
+     "memberNameEn": "Purchase of used passenger vehicles (202204=100)",
+     "parentMemberId": 180,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 427
+    },
+    "181": {
+     "memberNameEn": "Leasing of passenger vehicles",
+     "parentMemberId": 179,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "182": {
+     "memberNameEn": "Rental of passenger vehicles",
+     "parentMemberId": 178,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "183": {
+     "memberNameEn": "Operation of passenger vehicles",
+     "parentMemberId": 177,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "184": {
+     "memberNameEn": "Gasoline",
+     "parentMemberId": 183,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "185": {
+     "memberNameEn": "Passenger vehicle parts, maintenance and repairs",
+     "parentMemberId": 183,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "186": {
+     "memberNameEn": "Passenger vehicle parts, accessories and supplies",
+     "parentMemberId": 185,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "187": {
+     "memberNameEn": "Passenger vehicle maintenance and repair services",
+     "parentMemberId": 185,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "188": {
+     "memberNameEn": "Other passenger vehicle operating expenses",
+     "parentMemberId": 183,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "189": {
+     "memberNameEn": "Passenger vehicle insurance premiums",
+     "parentMemberId": 188,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "190": {
+     "memberNameEn": "Passenger vehicle registration fees",
+     "parentMemberId": 188,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "191": {
+     "memberNameEn": "Drivers' licences",
+     "parentMemberId": 188,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "192": {
+     "memberNameEn": "Parking fees",
+     "parentMemberId": 188,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "193": {
+     "memberNameEn": "All other passenger vehicle operating expenses",
+     "parentMemberId": 188,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "194": {
+     "memberNameEn": "Public transportation",
+     "parentMemberId": 176,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "195": {
+     "memberNameEn": "Local and commuter transportation",
+     "parentMemberId": 194,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "196": {
+     "memberNameEn": "City bus and subway transportation",
+     "parentMemberId": 195,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "197": {
+     "memberNameEn": "Taxi and other local and commuter transportation services",
+     "parentMemberId": 195,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "198": {
+     "memberNameEn": "Inter-city transportation",
+     "parentMemberId": 194,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "199": {
+     "memberNameEn": "Air transportation",
+     "parentMemberId": 198,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "200": {
+     "memberNameEn": "Rail, highway bus and other inter-city transportation",
+     "parentMemberId": 198,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "201": {
+     "memberNameEn": "Health and personal care",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "202": {
+     "memberNameEn": "Health care",
+     "parentMemberId": 201,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "310": {
+     "memberNameEn": "Health care goods",
+     "parentMemberId": 202,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "204": {
+     "memberNameEn": "Medicinal and pharmaceutical products",
+     "parentMemberId": 310,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "205": {
+     "memberNameEn": "Prescribed medicines (excluding medicinal cannabis)",
+     "parentMemberId": 204,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "366": {
+     "memberNameEn": "Medicinal cannabis (201812=100)",
+     "parentMemberId": 204,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 388
+    },
+    "206": {
+     "memberNameEn": "Non-prescribed medicines",
+     "parentMemberId": 204,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "209": {
+     "memberNameEn": "Eye care goods",
+     "parentMemberId": 310,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "360": {
+     "memberNameEn": "Prescription eyeglasses (2013=100)",
+     "parentMemberId": 209,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "361": {
+     "memberNameEn": "Contact lenses (2013=100)",
+     "parentMemberId": 209,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "362": {
+     "memberNameEn": "Other eye care goods (2013=100)",
+     "parentMemberId": 209,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "207": {
+     "memberNameEn": "Other health care goods",
+     "parentMemberId": 310,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "311": {
+     "memberNameEn": "Health care services",
+     "parentMemberId": 202,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "301": {
+     "memberNameEn": "Eye care services (200704=100)",
+     "parentMemberId": 311,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 19
+    },
+    "210": {
+     "memberNameEn": "Dental care services",
+     "parentMemberId": 311,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "211": {
+     "memberNameEn": "Other health care services",
+     "parentMemberId": 311,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "212": {
+     "memberNameEn": "Personal care",
+     "parentMemberId": 201,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "213": {
+     "memberNameEn": "Personal care supplies and equipment",
+     "parentMemberId": 212,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "214": {
+     "memberNameEn": "Personal soap",
+     "parentMemberId": 213,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "215": {
+     "memberNameEn": "Toiletry items and cosmetics",
+     "parentMemberId": 213,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "363": {
+     "memberNameEn": "Creams, lotions and cosmetics (2013=100)",
+     "parentMemberId": 215,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "364": {
+     "memberNameEn": "Perfume and cologne (2013=100)",
+     "parentMemberId": 215,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "365": {
+     "memberNameEn": "Hair preparations and other toilet preparations (2013=100)",
+     "parentMemberId": 215,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 25
+    },
+    "216": {
+     "memberNameEn": "Oral-hygiene products",
+     "parentMemberId": 213,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "217": {
+     "memberNameEn": "Other personal care supplies and equipment",
+     "parentMemberId": 213,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "218": {
+     "memberNameEn": "Personal care services",
+     "parentMemberId": 212,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "219": {
+     "memberNameEn": "Recreation, education and reading",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "220": {
+     "memberNameEn": "Recreation",
+     "parentMemberId": 219,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "221": {
+     "memberNameEn": "Recreational equipment and services (excluding recreational vehicles)",
+     "parentMemberId": 220,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "222": {
+     "memberNameEn": "Sporting and exercise equipment",
+     "parentMemberId": 221,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "304": {
+     "memberNameEn": "Toys, games (excluding video games) and hobby supplies",
+     "parentMemberId": 221,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "224": {
+     "memberNameEn": "Digital computing equipment and devices",
+     "parentMemberId": 221,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "314": {
+     "memberNameEn": "Computer equipment, software and supplies (201104=100)",
+     "parentMemberId": 224,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 22
+    },
+    "315": {
+     "memberNameEn": "Multipurpose digital devices (201104=100)",
+     "parentMemberId": 224,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 22
+    },
+    "305": {
+     "memberNameEn": "Photographic equipment and supplies",
+     "parentMemberId": 221,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "227": {
+     "memberNameEn": "Other recreational equipment",
+     "parentMemberId": 221,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "306": {
+     "memberNameEn": "Recreational services",
+     "parentMemberId": 221,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "228": {
+     "memberNameEn": "Purchase and operation of recreational vehicles",
+     "parentMemberId": 220,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "229": {
+     "memberNameEn": "Purchase of recreational vehicles and outboard motors",
+     "parentMemberId": 228,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "230": {
+     "memberNameEn": "Operation of recreational vehicles",
+     "parentMemberId": 228,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "231": {
+     "memberNameEn": "Fuel, parts and accessories for recreational vehicles",
+     "parentMemberId": 230,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "232": {
+     "memberNameEn": "Insurance, licences and other services for recreational vehicles",
+     "parentMemberId": 230,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "233": {
+     "memberNameEn": "Home entertainment equipment, parts and services",
+     "parentMemberId": 220,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "234": {
+     "memberNameEn": "Audio equipment",
+     "parentMemberId": 233,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "236": {
+     "memberNameEn": "Video equipment",
+     "parentMemberId": 233,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "307": {
+     "memberNameEn": "Rental of digital media",
+     "parentMemberId": 233,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "308": {
+     "memberNameEn": "Purchase of digital media",
+     "parentMemberId": 233,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "239": {
+     "memberNameEn": "Other home entertainment equipment, parts and services",
+     "parentMemberId": 233,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "240": {
+     "memberNameEn": "Travel services",
+     "parentMemberId": 220,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "241": {
+     "memberNameEn": "Traveller accommodation",
+     "parentMemberId": 240,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "242": {
+     "memberNameEn": "Travel tours",
+     "parentMemberId": 240,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "243": {
+     "memberNameEn": "Other cultural and recreational services",
+     "parentMemberId": 220,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "244": {
+     "memberNameEn": "Spectator entertainment (excluding video and audio subscription services)",
+     "parentMemberId": 243,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "245": {
+     "memberNameEn": "Video and audio subscription services",
+     "parentMemberId": 243,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "246": {
+     "memberNameEn": "Use of recreational facilities and services",
+     "parentMemberId": 243,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "247": {
+     "memberNameEn": "Education and reading",
+     "parentMemberId": 219,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "248": {
+     "memberNameEn": "Education",
+     "parentMemberId": 247,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "249": {
+     "memberNameEn": "Tuition fees",
+     "parentMemberId": 248,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "250": {
+     "memberNameEn": "School textbooks and supplies",
+     "parentMemberId": 248,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "251": {
+     "memberNameEn": "Other lessons, courses and education services",
+     "parentMemberId": 248,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "252": {
+     "memberNameEn": "Reading material (excluding textbooks)",
+     "parentMemberId": 247,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "253": {
+     "memberNameEn": "Newspapers",
+     "parentMemberId": 252,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "254": {
+     "memberNameEn": "Magazines and periodicals",
+     "parentMemberId": 252,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "255": {
+     "memberNameEn": "Books and reading material (excluding textbooks)",
+     "parentMemberId": 252,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "256": {
+     "memberNameEn": "Alcoholic beverages, tobacco products and recreational cannabis",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "257": {
+     "memberNameEn": "Alcoholic beverages",
+     "parentMemberId": 256,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "258": {
+     "memberNameEn": "Alcoholic beverages served in licensed establishments",
+     "parentMemberId": 257,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "259": {
+     "memberNameEn": "Beer served in licensed establishments",
+     "parentMemberId": 258,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "260": {
+     "memberNameEn": "Wine served in licensed establishments",
+     "parentMemberId": 258,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "261": {
+     "memberNameEn": "Liquor served in licensed establishments",
+     "parentMemberId": 258,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "262": {
+     "memberNameEn": "Alcoholic beverages purchased from stores",
+     "parentMemberId": 257,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "263": {
+     "memberNameEn": "Beer purchased from stores",
+     "parentMemberId": 262,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "264": {
+     "memberNameEn": "Wine purchased from stores",
+     "parentMemberId": 262,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "265": {
+     "memberNameEn": "Liquor purchased from stores",
+     "parentMemberId": 262,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "266": {
+     "memberNameEn": "Tobacco products and smokers' supplies",
+     "parentMemberId": 256,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "267": {
+     "memberNameEn": "Cigarettes",
+     "parentMemberId": 266,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "268": {
+     "memberNameEn": "Other tobacco products and smokers' supplies",
+     "parentMemberId": 266,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "367": {
+     "memberNameEn": "Recreational cannabis (201812=100)",
+     "parentMemberId": 256,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 388
+    },
+    "309": {
+     "memberNameEn": "All-items (1992=100)",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 7
+    },
+    "284": {
+     "memberNameEn": "All-items excluding food",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "285": {
+     "memberNameEn": "All-items excluding food and energy",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "289": {
+     "memberNameEn": "All-items excluding mortgage interest cost",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "290": {
+     "memberNameEn": "All-items excluding alcoholic beverages, tobacco products and smokers' supplies and recreational cannabis",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "291": {
+     "memberNameEn": "All-items excluding alcoholic beverages and recreational cannabis",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "292": {
+     "memberNameEn": "All-items excluding tobacco products and smokers' supplies and recreational cannabis",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "293": {
+     "memberNameEn": "All-items excluding shelter",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "287": {
+     "memberNameEn": "All-items excluding energy",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "302": {
+     "memberNameEn": "All-items excluding gasoline",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "303": {
+     "memberNameEn": "All-items excluding shelter, insurance and financial services",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "312": {
+     "memberNameEn": "Private transportation excluding gasoline",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "286": {
+     "memberNameEn": "Food and energy",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "294": {
+     "memberNameEn": "Fresh fruit and vegetables",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "288": {
+     "memberNameEn": "Energy",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "271": {
+     "memberNameEn": "Housing (1986 definition)",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "272": {
+     "memberNameEn": "Shelter (1986 definition)",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "273": {
+     "memberNameEn": "Goods and services",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "274": {
+     "memberNameEn": "Goods",
+     "parentMemberId": 273,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "275": {
+     "memberNameEn": "Durable goods",
+     "parentMemberId": 274,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "276": {
+     "memberNameEn": "Semi-durable goods",
+     "parentMemberId": 274,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "277": {
+     "memberNameEn": "Non-durable goods",
+     "parentMemberId": 274,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "278": {
+     "memberNameEn": "Non-durable goods excluding food purchased from stores",
+     "parentMemberId": 277,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "279": {
+     "memberNameEn": "Non-durable goods excluding food purchased from stores and energy",
+     "parentMemberId": 277,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "280": {
+     "memberNameEn": "Goods excluding food purchased from stores",
+     "parentMemberId": 274,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "281": {
+     "memberNameEn": "Goods excluding food purchased from stores and energy",
+     "parentMemberId": 274,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "282": {
+     "memberNameEn": "Services",
+     "parentMemberId": 273,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 17
+    },
+    "283": {
+     "memberNameEn": "Services excluding shelter services",
+     "parentMemberId": 282,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": 17
+    },
+    "370": {
+     "memberNameEn": "Digital economy services (201812=100)",
+     "parentMemberId": 282,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 388
+    }
+   }
+  }
+ ],
+ "files": {
+  "2016A0000": {
+   "path": "data/ca/statcan/wds/18-10-0004/2016a0000-canada.csv.gz",
+   "encoding": "gzip",
+   "bytes": 228575,
+   "sha256": "6aa203f1d1b5883f4ec395609b104ce9b17142054e1d2d749578f876243543f4",
+   "decodedBytes": 2536790,
+   "decodedSha256": "d9ef4fb3c4328984c0a8072911912ba13d221851f90c5d38ea0b4f817be67b07",
+   "charset": "utf-8",
+   "rows": 45477,
+   "level": {
+    "dguidPrefix": "2016A0000",
+    "geoLevel": 0,
+    "label": "canada"
+   },
+   "firstPeriod": "2015-01",
+   "lastPeriod": "2026-10"
+  },
+  "2016A0002": {
+   "path": "data/ca/statcan/wds/18-10-0004/2016a0002-province-territory.csv.gz",
+   "encoding": "gzip",
+   "bytes": 1537946,
+   "sha256": "eb1abf603ab932657d5848e77e1db2723ce86f870082a73b35c6c59e4678bdc8",
+   "decodedBytes": 10341759,
+   "decodedSha256": "76cf9ead1591f7206c91e8e8a0622c746343ab67dde85d10d427c9e0fde33918",
+   "charset": "utf-8",
+   "rows": 194748,
+   "level": {
+    "dguidPrefix": "2016A0002",
+    "geoLevel": 2,
+    "label": "province-territory"
+   },
+   "firstPeriod": "2015-01",
+   "lastPeriod": "2026-10"
+  },
+  "2011S0503": {
+   "path": "data/ca/statcan/wds/18-10-0004/2011s0503-census-metropolitan-area.csv.gz",
+   "encoding": "gzip",
+   "bytes": 54367,
+   "sha256": "62fbd52efaa7527c34df22c9aaa13d81a32ecf829117fa4c3cc4c2c947892771",
+   "decodedBytes": 570293,
+   "decodedSha256": "0a9a567edd51693e99dd51c53bc65ada3aa787ff7abcd91fd6d0a2d4000f5df5",
+   "charset": "utf-8",
+   "rows": 10612,
+   "level": {
+    "dguidPrefix": "2011S0503",
+    "geoLevel": 503,
+    "label": "census-metropolitan-area"
+   },
+   "firstPeriod": "2015-01",
+   "lastPeriod": "2026-10"
+  },
+  "no-dguid": {
+   "path": "data/ca/statcan/wds/18-10-0004/no-dguid.csv.gz",
+   "encoding": "gzip",
+   "bytes": 3533,
+   "sha256": "d51746dfef2aa9b6052312c0a0d3f60f80246b389263366d23007eea49732316",
+   "decodedBytes": 31075,
+   "decodedSha256": "3a38ca5041670a129457540beb0462ca670e3ecb4974f8e10a9e7e2afd32fddb",
+   "charset": "utf-8",
+   "rows": 758,
+   "level": {
+    "dguidPrefix": null,
+    "geoLevel": null,
+    "label": null
+   },
+   "firstPeriod": "2015-01",
+   "lastPeriod": "2026-10"
+  },
+  "2011S0505": {
+   "path": "data/ca/statcan/wds/18-10-0004/2011s0505-census-metropolitan-area-provincial-part.csv.gz",
+   "encoding": "gzip",
+   "bytes": 3674,
+   "sha256": "5e5b813b4a8de9f41f4798973083863c7efefa8e083bf2018bd8532bceb77834",
+   "decodedBytes": 42445,
+   "decodedSha256": "b8629d1954411d8bee61221df0bcb0f59e05b9d9911d8baec83a952a69e229b1",
+   "charset": "utf-8",
+   "rows": 758,
+   "level": {
+    "dguidPrefix": "2011S0505",
+    "geoLevel": 505,
+    "label": "census-metropolitan-area-provincial-part"
+   },
+   "firstPeriod": "2015-01",
+   "lastPeriod": "2026-10"
+  },
+  "2011A0005": {
+   "path": "data/ca/statcan/wds/18-10-0004/2011a0005-census-subdivision.csv.gz",
+   "encoding": "gzip",
+   "bytes": 174935,
+   "sha256": "738eabc6d5fcd778fa6516877fa674e643b976a7e20d38117c19e1392c613ebf",
+   "decodedBytes": 2103254,
+   "decodedSha256": "ad6dec892863cf9f54c167a821b8ed1e8433b47a8a1f9b4f1c20b954ea9e26fd",
+   "charset": "utf-8",
+   "rows": 35956,
+   "level": {
+    "dguidPrefix": "2011A0005",
+    "geoLevel": 5,
+    "label": "census-subdivision"
+   },
+   "firstPeriod": "2015-01",
+   "lastPeriod": "2026-10"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 18-10-0004. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}

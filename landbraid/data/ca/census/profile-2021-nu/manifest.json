@@ -1,0 +1,144 @@
+{
+ "id": "ca-census2021-csd-profile-tables-nu",
+ "retrievedAt": "2026-10-27T15:13:18+00:00",
+ "subdivisions": 31,
+ "characteristics": 2631,
+ "files": {
+  "topic-01-population-and-dwelling-counts.csv.gz": {
+   "description": "Population and dwelling counts: 7 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 996,
+   "sha256": "ef2f97e189fdd96be05b3c5c50f1fb516dfb2a6c53cfb0e8bc612b4583544a2e"
+  },
+  "topic-02-age.csv.gz": {
+   "description": "Age: 33 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 1628,
+   "sha256": "d9ef5febb008b45e5ca29db1744a26ff9d36db99d0ffed3ba54bea82ec5215ee"
+  },
+  "topic-04-type-of-dwelling.csv.gz": {
+   "description": "Type of dwelling: 17 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 1048,
+   "sha256": "5d1628b33b07bc2a82583ff60d3743fe08dd3863325231540acbc7ef9ec9ff85"
+  },
+  "topic-05-families-households-and-marital-status.csv.gz": {
+   "description": "Families, households and marital status: 53 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 2296,
+   "sha256": "273b08c8c9aaa743e60cef60e0f562da4ae6f45aff2d3ef5b78a934da366e415"
+  },
+  "topic-07-income.csv.gz": {
+   "description": "Income: 272 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 9949,
+   "sha256": "484bf9bfed28ca9fff5132378f2fe1ac142e52181f48920f621dd5d798946a27"
+  },
+  "topic-08-language.csv.gz": {
+   "description": "Language: 1019 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 6115,
+   "sha256": "016f6c918c1af148c3ca5adf8419b8bfa8aaec3e626ef00cae91493b502a1a90"
+  },
+  "topic-09-indigenous-peoples.csv.gz": {
+   "description": "Indigenous peoples: 34 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 1413,
+   "sha256": "1a3274564637f1ca5a2a907e8eaba50c57a5b36d690ba0b3490e6502a24f79fc"
+  },
+  "topic-10-housing.csv.gz": {
+   "description": "Housing: 86 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 3247,
+   "sha256": "f43f9e205fc70942b9327262ce73a226de227f2acbafb98dcedb683d425a243d"
+  },
+  "topic-11-immigration-place-of-birth-and-citizenship.csv.gz": {
+   "description": "Immigration, place of birth and citizenship: 161 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 1855,
+   "sha256": "d4d224df2aa648e4a6fc924c7ef4191552af02f9ef7ac378df7ef6d8b1625394"
+  },
+  "topic-12-ethnocultural-and-religious-diversity.csv.gz": {
+   "description": "Ethnocultural and religious diversity: 291 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 2632,
+   "sha256": "689bf4d390d6e6677eb2f6be0ec95b3936db48fdf63dc7398acb3c1628a785d2"
+  },
+  "topic-13-mobility-and-migration.csv.gz": {
+   "description": "Mobility and migration: 18 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 1136,
+   "sha256": "afa14ae0e3d2902468eaea0258ef3422112a04bf8c9b15049d52b1687bf0998e"
+  },
+  "topic-14-education.csv.gz": {
+   "description": "Education: 231 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 3662,
+   "sha256": "dcd90587eaf1fb841735b14ec19631e88b384862c0b6323484f004a8b0167ec5"
+  },
+  "topic-15-labour.csv.gz": {
+   "description": "Labour: 59 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 2345,
+   "sha256": "7eb73bc5d03e2351ee0cf0b0acfdeb6798287fe6678ecaca424e6f9aee4e59b9"
+  },
+  "topic-16-language-of-work.csv.gz": {
+   "description": "Language of work: 311 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 2192,
+   "sha256": "1ed7292427d83ff99a4141f5ed346bbb6d9a6101fc489ca010ab7bef7cc47ad7"
+  },
+  "topic-17-commuting.csv.gz": {
+   "description": "Commuting: 31 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 1410,
+   "sha256": "1ee39803207256358b3c23920c6237555a05ff041d43b89880ff43e6c51c927d"
+  },
+  "topic-18-instruction-in-the-official-minority-language.csv.gz": {
+   "description": "Instruction in the official minority language: 8 characteristics (columns are characteristic codes) for every census subdivision",
+   "rows": 31,
+   "byteSize": 761,
+   "sha256": "4d69827b032ed3cb104d2cc7e8372555acb2998a89e57ec1a65adea8038178ef"
+  },
+  "characteristics.csv.gz": {
+   "description": "Characteristic code, parent code, topic, footnote number and Statistics Canada label",
+   "rows": 2631,
+   "byteSize": 27926,
+   "sha256": "1947f650e6dfdddde89fc8ab7a1866e4729ee0fd3a3e660d08ab33ea96538b4f"
+  },
+  "footnotes.csv.gz": {
+   "description": "Census Profile footnotes referenced by characteristics",
+   "rows": 204,
+   "byteSize": 17067,
+   "sha256": "4a77fc77c8834a44c7c0858b3286be3a9c920daf27344cb16e66e37429c2b2f6"
+  },
+  "flags.csv.gz": {
+   "description": "Published symbol for each value, same layout as the topic tables (columns are characteristic codes, 16545 flagged values). Meanings are in manifest.json flagMeanings",
+   "rows": 31,
+   "byteSize": 6682,
+   "sha256": "42bb7161835d61fd27e69bd542237a615fb660fead3c4342b40916813fc6d869"
+  }
+ },
+ "values": "OBS_VALUE text exactly as published for total gender counts. Empty cells are unavailable or suppressed values; flags.csv.gz gives the published symbol.",
+ "flagMeanings": {
+  "1": "(..) not available for a specific reference period",
+  "2": "(...) not applicable",
+  "3": "(E) use with caution",
+  "4": "(F) too unreliable to be published",
+  "5": "(r) \trevised",
+  "6": "(x) suppressed to meet the confidentiality requirements of the Statistics Act",
+  "7": "(rE) Revised. Use with caution.",
+  "O": "Missing value"
+ },
+ "notRepublished": {
+  "reason": "Kept out to bound repository size; available from the same API.",
+  "genderSplits": "https://api.statcan.gc.ca/census-recensement/profile/sdmx/rest/data/STC_CP,DF_CSD/A5.{DGUID}.2+3..1?format=csv",
+  "rates": "https://api.statcan.gc.ca/census-recensement/profile/sdmx/rest/data/STC_CP,DF_CSD/A5.{DGUID}.1..4?format=csv",
+  "confidenceIntervals": "CI_LOW and CI_HIGH columns of the profile query"
+ },
+ "sources": {
+  "profile": "https://api.statcan.gc.ca/census-recensement/profile/sdmx/rest/data/STC_CP,DF_CSD/A5.{DGUID}.1..1?format=csv",
+  "structure": "https://api.statcan.gc.ca/census-recensement/profile/sdmx/rest/dataflow/STC_CP/DF_CSD/latest?references=all",
+  "licence": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+ }
+}

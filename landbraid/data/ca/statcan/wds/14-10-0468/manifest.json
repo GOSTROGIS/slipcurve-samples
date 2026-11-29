@@ -1,0 +1,1224 @@
+{
+ "table": "14-10-0468",
+ "productId": 14100468,
+ "title": "Employment characteristics by census metropolitan area, annual",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2026-01-09T08:30",
+ "cubeStartDate": "2011-01-01",
+ "cubeEndDate": "2025-01-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410046801",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/14100468-eng.zip",
+ "archiveBytes": 668450,
+ "archiveSha256": "20b7a73e401b527fa328023745c0a506863c4835c6bda25d0be801a7db97c14b",
+ "retrievedAt": "2026-11-23T18:21:33+00:00",
+ "rowsInSource": 52245,
+ "rowsKept": 52245,
+ "filter": null,
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "428": "Persons in thousands"
+ },
+ "scalarFactors": {
+  "0": "units"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "St. John's, Newfoundland and Labrador",
+     "parentMemberId": null,
+     "classificationCode": "001",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Halifax, Nova Scotia",
+     "parentMemberId": null,
+     "classificationCode": "205",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Moncton, New Brunswick",
+     "parentMemberId": null,
+     "classificationCode": "305",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Saint John, New Brunswick",
+     "parentMemberId": null,
+     "classificationCode": "310",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Fredericton, New Brunswick",
+     "parentMemberId": null,
+     "classificationCode": "320",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Saguenay, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "408",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Québec, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "421",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Sherbrooke, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "433",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Trois-Rivières, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "442",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Drummondville, Québec ",
+     "parentMemberId": null,
+     "classificationCode": "447",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Montréal, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "462",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario/Quebec",
+     "parentMemberId": null,
+     "classificationCode": "505",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Ottawa-Gatineau, Quebec part, Ontario/Quebec",
+     "parentMemberId": 12,
+     "classificationCode": "24505",
+     "geoLevel": 505,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+     "parentMemberId": 12,
+     "classificationCode": "35505",
+     "geoLevel": 505,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Kingston, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "521",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Belleville - Quinte West, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "522",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Peterborough, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "529",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Oshawa, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "532",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Toronto, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "535",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Hamilton, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "537",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "St. Catharines-Niagara, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "539",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Kitchener-Cambridge-Waterloo, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "541",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "Brantford, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "543",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Guelph, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "550",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "London, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "555",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Windsor, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "559",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Barrie, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "568",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Greater Sudbury, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "580",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Thunder Bay, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "595",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Winnipeg, Manitoba",
+     "parentMemberId": null,
+     "classificationCode": "602",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Regina, Saskatchewan",
+     "parentMemberId": null,
+     "classificationCode": "705",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "32": {
+     "memberNameEn": "Saskatoon, Saskatchewan",
+     "parentMemberId": null,
+     "classificationCode": "725",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "33": {
+     "memberNameEn": "Lethbridge, Alberta",
+     "parentMemberId": null,
+     "classificationCode": "810",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "34": {
+     "memberNameEn": "Calgary, Alberta",
+     "parentMemberId": null,
+     "classificationCode": "825",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "35": {
+     "memberNameEn": "Red Deer, Alberta ",
+     "parentMemberId": null,
+     "classificationCode": "830",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "36": {
+     "memberNameEn": "Edmonton, Alberta",
+     "parentMemberId": null,
+     "classificationCode": "835",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "37": {
+     "memberNameEn": "Kelowna, British Columbia",
+     "parentMemberId": null,
+     "classificationCode": "915",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "38": {
+     "memberNameEn": "Kamloops, British Columbia ",
+     "parentMemberId": null,
+     "classificationCode": "925",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "39": {
+     "memberNameEn": "Chilliwack, British Columbia ",
+     "parentMemberId": null,
+     "classificationCode": "930",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "40": {
+     "memberNameEn": "Abbotsford-Mission, British Columbia",
+     "parentMemberId": null,
+     "classificationCode": "932",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "41": {
+     "memberNameEn": "Vancouver, British Columbia",
+     "parentMemberId": null,
+     "classificationCode": "933",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "42": {
+     "memberNameEn": "Victoria, British Columbia",
+     "parentMemberId": null,
+     "classificationCode": "935",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "43": {
+     "memberNameEn": "Nanaimo, British Columbia ",
+     "parentMemberId": null,
+     "classificationCode": "938",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 2,
+   "name": "Employment characteristics",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Total employed",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Goods-producing sector",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Agriculture",
+     "parentMemberId": 2,
+     "classificationCode": "111-112, 1100, 1151-1152",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Forestry, fishing, mining, quarrying, oil and gas",
+     "parentMemberId": 2,
+     "classificationCode": "21, 113-114, 1153, 2100",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Utilities",
+     "parentMemberId": 2,
+     "classificationCode": "22",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Construction",
+     "parentMemberId": 2,
+     "classificationCode": "23",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Manufacturing",
+     "parentMemberId": 2,
+     "classificationCode": "31-33",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Services-producing sector",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Wholesale and retail trade",
+     "parentMemberId": 8,
+     "classificationCode": "41, 44-45",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Transportation and warehousing",
+     "parentMemberId": 8,
+     "classificationCode": "48-49",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Finance, insurance, real estate, rental and leasing",
+     "parentMemberId": 8,
+     "classificationCode": "52-53",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Professional, scientific and technical services",
+     "parentMemberId": 8,
+     "classificationCode": "54",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Business, building and other support services",
+     "parentMemberId": 8,
+     "classificationCode": "55-56",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Educational services",
+     "parentMemberId": 8,
+     "classificationCode": "61",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Health care and social assistance",
+     "parentMemberId": 8,
+     "classificationCode": "62",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Information, culture and recreation",
+     "parentMemberId": 8,
+     "classificationCode": "51, 71",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Accommodation and food services",
+     "parentMemberId": 8,
+     "classificationCode": "72",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Other services (except public administration)",
+     "parentMemberId": 8,
+     "classificationCode": "81",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Public administration",
+     "parentMemberId": 8,
+     "classificationCode": "91",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Management occupations",
+     "parentMemberId": 1,
+     "classificationCode": "00, 10, 20, 30, 40, 50, 60, 70, 80, 90",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "Legislative and senior management occupations",
+     "parentMemberId": 20,
+     "classificationCode": "00",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Specialized middle management occupations",
+     "parentMemberId": 20,
+     "classificationCode": "10, 20, 30, 40, 50",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "Middle management occupations in retail and wholesale trade and customer services",
+     "parentMemberId": 20,
+     "classificationCode": "60",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Middle management occupations in trades, transportation, production and utilities",
+     "parentMemberId": 20,
+     "classificationCode": "70, 80, 90",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "Business, finance and administration occupations, except management",
+     "parentMemberId": 1,
+     "classificationCode": "11-14",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Professional occupations in finance and business",
+     "parentMemberId": 25,
+     "classificationCode": "11",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Professional occupations in finance",
+     "parentMemberId": 26,
+     "classificationCode": "111",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Professional occupations in business",
+     "parentMemberId": 26,
+     "classificationCode": "112",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Administrative and financial supervisors and specialized administrative occupations",
+     "parentMemberId": 25,
+     "classificationCode": "12",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Administrative occupations and transportation logistics occupations",
+     "parentMemberId": 25,
+     "classificationCode": "13",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Administrative and financial support and supply chain logistics occupations",
+     "parentMemberId": 25,
+     "classificationCode": "14",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "32": {
+     "memberNameEn": "Natural and applied sciences and related occupations, except management",
+     "parentMemberId": 1,
+     "classificationCode": "21-22",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "33": {
+     "memberNameEn": "Professional occupations in natural and applied sciences",
+     "parentMemberId": 32,
+     "classificationCode": "21",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "34": {
+     "memberNameEn": "Professional occupations in natural sciences",
+     "parentMemberId": 33,
+     "classificationCode": "211",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "35": {
+     "memberNameEn": "Professional occupations in applied sciences (except engineering)",
+     "parentMemberId": 33,
+     "classificationCode": "212",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "36": {
+     "memberNameEn": "Professional occupations in engineering",
+     "parentMemberId": 33,
+     "classificationCode": "213",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "37": {
+     "memberNameEn": "Technical occupations related to natural and applied sciences",
+     "parentMemberId": 32,
+     "classificationCode": "22",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "38": {
+     "memberNameEn": "Health occupations, except management",
+     "parentMemberId": 1,
+     "classificationCode": "31-33",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "39": {
+     "memberNameEn": "Professional occupations in health",
+     "parentMemberId": 38,
+     "classificationCode": "31",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "40": {
+     "memberNameEn": "Health treating and consultation services professionals",
+     "parentMemberId": 39,
+     "classificationCode": "311",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "41": {
+     "memberNameEn": "Therapy and assessment professionals",
+     "parentMemberId": 39,
+     "classificationCode": "312",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "42": {
+     "memberNameEn": "Nursing and allied health professionals",
+     "parentMemberId": 39,
+     "classificationCode": "313",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "43": {
+     "memberNameEn": "Technical occupations in health",
+     "parentMemberId": 38,
+     "classificationCode": "32",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "44": {
+     "memberNameEn": "Assisting occupations in support of health services",
+     "parentMemberId": 38,
+     "classificationCode": "33",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "45": {
+     "memberNameEn": "Occupations in education, law and social, community and government services, except management",
+     "parentMemberId": 1,
+     "classificationCode": "41-45",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "46": {
+     "memberNameEn": "Professional occupations in law, education, social, community and government services",
+     "parentMemberId": 45,
+     "classificationCode": "41",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "47": {
+     "memberNameEn": "Professional occupations in law",
+     "parentMemberId": 46,
+     "classificationCode": "411",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "48": {
+     "memberNameEn": "Professional occupations in education services",
+     "parentMemberId": 46,
+     "classificationCode": "412",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "49": {
+     "memberNameEn": "Professional occupations in social and community services",
+     "parentMemberId": 46,
+     "classificationCode": "413",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "50": {
+     "memberNameEn": "Professional occupations in government services",
+     "parentMemberId": 46,
+     "classificationCode": "414",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "51": {
+     "memberNameEn": "Front-line public protection services and paraprofessional occupations in legal, social, community, education services",
+     "parentMemberId": 45,
+     "classificationCode": "42",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "52": {
+     "memberNameEn": "Occupations in front-line public protection services",
+     "parentMemberId": 51,
+     "classificationCode": "421",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "53": {
+     "memberNameEn": "Paraprofessional occupations in legal, social, community and education services",
+     "parentMemberId": 51,
+     "classificationCode": "422",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "54": {
+     "memberNameEn": "Assisting occupations in education and in legal and public protection",
+     "parentMemberId": 45,
+     "classificationCode": "43",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "55": {
+     "memberNameEn": "Care providers and public protection support occupations and student monitors, crossing guards and related occupations",
+     "parentMemberId": 45,
+     "classificationCode": "44-45",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "56": {
+     "memberNameEn": "Occupations in art, culture, recreation and sport, except management",
+     "parentMemberId": 1,
+     "classificationCode": "51-55",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "57": {
+     "memberNameEn": "Professional occupations in art and culture",
+     "parentMemberId": 56,
+     "classificationCode": "51",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "58": {
+     "memberNameEn": "Technical occupations in art, culture and sport",
+     "parentMemberId": 56,
+     "classificationCode": "52",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "59": {
+     "memberNameEn": "Occupations in art, culture and sport",
+     "parentMemberId": 56,
+     "classificationCode": "53",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "60": {
+     "memberNameEn": "Support occupations in art, culture and sport",
+     "parentMemberId": 56,
+     "classificationCode": "54-55",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "61": {
+     "memberNameEn": "Sales and service occupations, except management",
+     "parentMemberId": 1,
+     "classificationCode": "62-65",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "62": {
+     "memberNameEn": "Retail sales and service supervisors and specialized occupations in sales and services",
+     "parentMemberId": 61,
+     "classificationCode": "62",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "63": {
+     "memberNameEn": "Occupations in sales and services",
+     "parentMemberId": 61,
+     "classificationCode": "63",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "64": {
+     "memberNameEn": "Sales and service representatives and other customer and personal services occupations",
+     "parentMemberId": 61,
+     "classificationCode": "64",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "65": {
+     "memberNameEn": "Sales and service support occupations",
+     "parentMemberId": 61,
+     "classificationCode": "65",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "66": {
+     "memberNameEn": "Trades, transport and equipment operators and related occupations, except management",
+     "parentMemberId": 1,
+     "classificationCode": "72-75",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "67": {
+     "memberNameEn": "Technical trades and transportation officers and controllers",
+     "parentMemberId": 66,
+     "classificationCode": "72",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "68": {
+     "memberNameEn": "General trades",
+     "parentMemberId": 66,
+     "classificationCode": "73",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "69": {
+     "memberNameEn": "Mail and message distribution, other transport equipment operators and related maintenance workers",
+     "parentMemberId": 66,
+     "classificationCode": "74",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "70": {
+     "memberNameEn": "Helpers and labourers and other transport drivers, operators and labourers",
+     "parentMemberId": 66,
+     "classificationCode": "75",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "71": {
+     "memberNameEn": "Natural resources, agriculture and related production occupations, except management",
+     "parentMemberId": 1,
+     "classificationCode": "82-85",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "72": {
+     "memberNameEn": "Supervisors and occupations in natural resources, agriculture and related production",
+     "parentMemberId": 71,
+     "classificationCode": "82-83",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "73": {
+     "memberNameEn": "Workers and labourers in natural resources, agriculture and related production",
+     "parentMemberId": 71,
+     "classificationCode": "84-85",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "74": {
+     "memberNameEn": "Occupations in manufacturing and utilities, except management",
+     "parentMemberId": 1,
+     "classificationCode": "92-95",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "75": {
+     "memberNameEn": "Supervisors, central control and process operators in processing, manufacturing and utilities and aircraft assemblers and inspectors",
+     "parentMemberId": 74,
+     "classificationCode": "92-93",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "76": {
+     "memberNameEn": "Machine operators, assemblers and inspectors in processing, manufacturing and printing",
+     "parentMemberId": 74,
+     "classificationCode": "94",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "77": {
+     "memberNameEn": "Labourers in processing, manufacturing and utilities",
+     "parentMemberId": 74,
+     "classificationCode": "95",
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "78": {
+     "memberNameEn": "Employees",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "79": {
+     "memberNameEn": "Public sector employees",
+     "parentMemberId": 78,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "80": {
+     "memberNameEn": "Private sector employees",
+     "parentMemberId": 78,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "81": {
+     "memberNameEn": "Self-employed",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 3,
+   "name": "Statistics",
+   "hasUom": true,
+   "members": {
+    "1": {
+     "memberNameEn": "Estimate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 428
+    }
+   }
+  }
+ ],
+ "files": {
+  "2021S0503": {
+   "path": "data/ca/statcan/wds/14-10-0468/2021s0503-census-metropolitan-area.csv.gz",
+   "encoding": "gzip",
+   "bytes": 343278,
+   "sha256": "1698a1bcdf8de53cf18d594b7f9336131f61b6ceb8bb023dfb66a13a48cc33ba",
+   "decodedBytes": 2671779,
+   "decodedSha256": "2ec9d5060f0fc254d509dddfd5ec99c3d586736c337a04129e2f14bf24843c8b",
+   "charset": "utf-8",
+   "rows": 49815,
+   "level": {
+    "dguidPrefix": "2021S0503",
+    "geoLevel": 503,
+    "label": "census-metropolitan-area"
+   },
+   "firstPeriod": "2011",
+   "lastPeriod": "2025"
+  },
+  "2021S0505": {
+   "path": "data/ca/statcan/wds/14-10-0468/2021s0505-census-metropolitan-area-provincial-part.csv.gz",
+   "encoding": "gzip",
+   "bytes": 12280,
+   "sha256": "adfb453b583c060592cd9f4a41cff58fa5211171aa79034b425200bab2db5e7e",
+   "decodedBytes": 136597,
+   "decodedSha256": "439c06826ec686ebf3668a5b951e838247b9651315244e128eb1265193527e99",
+   "charset": "utf-8",
+   "rows": 2430,
+   "level": {
+    "dguidPrefix": "2021S0505",
+    "geoLevel": 505,
+    "label": "census-metropolitan-area-provincial-part"
+   },
+   "firstPeriod": "2011",
+   "lastPeriod": "2025"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 14-10-0468. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}

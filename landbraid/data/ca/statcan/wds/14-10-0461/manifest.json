@@ -1,0 +1,692 @@
+{
+ "table": "14-10-0461",
+ "productId": 14100461,
+ "title": "Labour force characteristics by census metropolitan area, annual",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2026-01-09T08:30",
+ "cubeStartDate": "2011-01-01",
+ "cubeEndDate": "2025-01-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410046101",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/14100461-eng.zip",
+ "archiveBytes": 2156423,
+ "archiveSha256": "67db20afca80c67600bf3234c40a4b37b1f77647c9bb8a47b58791207b411932",
+ "retrievedAt": "2026-11-23T18:21:31+00:00",
+ "rowsInSource": 174150,
+ "rowsKept": 174150,
+ "filter": null,
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "428": "Persons in thousands",
+  "239": "Percent"
+ },
+ "scalarFactors": {
+  "0": "units"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "St. John's, Newfoundland and Labrador",
+     "parentMemberId": null,
+     "classificationCode": "001",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Halifax, Nova Scotia",
+     "parentMemberId": null,
+     "classificationCode": "205",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Moncton, New Brunswick",
+     "parentMemberId": null,
+     "classificationCode": "305",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Saint John, New Brunswick",
+     "parentMemberId": null,
+     "classificationCode": "310",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Fredericton, New Brunswick",
+     "parentMemberId": null,
+     "classificationCode": "320",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Saguenay, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "408",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Québec, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "421",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Sherbrooke, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "433",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Trois-Rivières, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "442",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Drummondville, Québec ",
+     "parentMemberId": null,
+     "classificationCode": "447",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Montréal, Quebec",
+     "parentMemberId": null,
+     "classificationCode": "462",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario/Quebec",
+     "parentMemberId": null,
+     "classificationCode": "505",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Ottawa-Gatineau, Quebec part, Ontario/Quebec",
+     "parentMemberId": 12,
+     "classificationCode": "24505",
+     "geoLevel": 505,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+     "parentMemberId": 12,
+     "classificationCode": "35505",
+     "geoLevel": 505,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Kingston, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "521",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Belleville - Quinte West, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "522",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Peterborough, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "529",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Oshawa, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "532",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Toronto, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "535",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Hamilton, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "537",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "St. Catharines-Niagara, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "539",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Kitchener-Cambridge-Waterloo, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "541",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "Brantford, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "543",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Guelph, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "550",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "London, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "555",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Windsor, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "559",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Barrie, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "568",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Greater Sudbury, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "580",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Thunder Bay, Ontario",
+     "parentMemberId": null,
+     "classificationCode": "595",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Winnipeg, Manitoba",
+     "parentMemberId": null,
+     "classificationCode": "602",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Regina, Saskatchewan",
+     "parentMemberId": null,
+     "classificationCode": "705",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "32": {
+     "memberNameEn": "Saskatoon, Saskatchewan",
+     "parentMemberId": null,
+     "classificationCode": "725",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "33": {
+     "memberNameEn": "Lethbridge, Alberta",
+     "parentMemberId": null,
+     "classificationCode": "810",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "34": {
+     "memberNameEn": "Calgary, Alberta",
+     "parentMemberId": null,
+     "classificationCode": "825",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "35": {
+     "memberNameEn": "Red Deer, Alberta ",
+     "parentMemberId": null,
+     "classificationCode": "830",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "36": {
+     "memberNameEn": "Edmonton, Alberta",
+     "parentMemberId": null,
+     "classificationCode": "835",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "37": {
+     "memberNameEn": "Kelowna, British Columbia",
+     "parentMemberId": null,
+     "classificationCode": "915",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "38": {
+     "memberNameEn": "Kamloops, British Columbia ",
+     "parentMemberId": null,
+     "classificationCode": "925",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "39": {
+     "memberNameEn": "Chilliwack, British Columbia ",
+     "parentMemberId": null,
+     "classificationCode": "930",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "40": {
+     "memberNameEn": "Abbotsford-Mission, British Columbia",
+     "parentMemberId": null,
+     "classificationCode": "932",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "41": {
+     "memberNameEn": "Vancouver, British Columbia",
+     "parentMemberId": null,
+     "classificationCode": "933",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "42": {
+     "memberNameEn": "Victoria, British Columbia",
+     "parentMemberId": null,
+     "classificationCode": "935",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "43": {
+     "memberNameEn": "Nanaimo, British Columbia ",
+     "parentMemberId": null,
+     "classificationCode": "938",
+     "geoLevel": 503,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 2,
+   "name": "Labour force characteristics",
+   "hasUom": true,
+   "members": {
+    "1": {
+     "memberNameEn": "Population",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 428
+    },
+    "2": {
+     "memberNameEn": "Labour force",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 428
+    },
+    "3": {
+     "memberNameEn": "Employment",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 428
+    },
+    "4": {
+     "memberNameEn": "Full-time employment",
+     "parentMemberId": 3,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 428
+    },
+    "5": {
+     "memberNameEn": "Part-time employment",
+     "parentMemberId": 3,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 428
+    },
+    "6": {
+     "memberNameEn": "Unemployment",
+     "parentMemberId": 2,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 428
+    },
+    "7": {
+     "memberNameEn": "Not in labour force",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 428
+    },
+    "8": {
+     "memberNameEn": "Unemployment rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "9": {
+     "memberNameEn": "Participation rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "10": {
+     "memberNameEn": "Employment rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    }
+   }
+  },
+  {
+   "position": 3,
+   "name": "Gender",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Total - Gender",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Men+",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Women+",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 4,
+   "name": "Age group",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "15 years and over",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "15 to 24 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "25 years and over",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "25 to 44 years",
+     "parentMemberId": 3,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "45 years and over",
+     "parentMemberId": 3,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "25 to 54 years",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "55 years and over",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "55 to 64 years",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "65 years and over",
+     "parentMemberId": 7,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  }
+ ],
+ "files": {
+  "2021S0503": {
+   "path": "data/ca/statcan/wds/14-10-0461/2021s0503-census-metropolitan-area.csv.gz",
+   "encoding": "gzip",
+   "bytes": 1176180,
+   "sha256": "38469630b9b0f1d0eb2b2598499b696bac1bb8e03b05c2140e4702ccab832cf3",
+   "decodedBytes": 9202013,
+   "decodedSha256": "19364bbc4f7bf5ff8156f3e3f111f442cd1667449bd407c45d021cf5e11a03a5",
+   "charset": "utf-8",
+   "rows": 166050,
+   "level": {
+    "dguidPrefix": "2021S0503",
+    "geoLevel": 503,
+    "label": "census-metropolitan-area"
+   },
+   "firstPeriod": "2011",
+   "lastPeriod": "2025"
+  },
+  "2021S0505": {
+   "path": "data/ca/statcan/wds/14-10-0461/2021s0505-census-metropolitan-area-provincial-part.csv.gz",
+   "encoding": "gzip",
+   "bytes": 43049,
+   "sha256": "0e069f86e67f0f4a4bf4b9feb37269922b3bab07b565da9ae4a7ed04b3074acf",
+   "decodedBytes": 469073,
+   "decodedSha256": "56cf41be0bf3a769acd95d85e3e33b2c71e78e042477170ce2271a54db9c8e7f",
+   "charset": "utf-8",
+   "rows": 8100,
+   "level": {
+    "dguidPrefix": "2021S0505",
+    "geoLevel": 505,
+    "label": "census-metropolitan-area-provincial-part"
+   },
+   "firstPeriod": "2011",
+   "lastPeriod": "2025"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 14-10-0461. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}

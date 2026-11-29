@@ -1,0 +1,521 @@
+{
+ "table": "34-10-0134",
+ "productId": 34100134,
+ "title": "Canada Mortgage and Housing Corporation, housing starts, under construction and completions in selected census metropolitan areas, annual",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2026-01-21T08:30",
+ "cubeStartDate": "1961-01-01",
+ "cubeEndDate": "2025-01-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013401",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/34100134-eng.zip",
+ "archiveBytes": 407521,
+ "archiveSha256": "b72f17d6d9f419cd5881500e60e9f7399f1a50c06aa88ef3e629705ac2b8b95f",
+ "retrievedAt": "2026-11-23T18:21:41+00:00",
+ "rowsInSource": 30941,
+ "rowsKept": 30941,
+ "filter": null,
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "300": "Units"
+ },
+ "scalarFactors": {
+  "0": "units"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Census metropolitan areas",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Abbotsford-Mission, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "932",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "32": {
+     "memberNameEn": "Barrie, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "568",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "33": {
+     "memberNameEn": "Brantford, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "543",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Calgary, Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "825",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Edmonton, Alberta",
+     "parentMemberId": 1,
+     "classificationCode": "835",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Greater Sudbury, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "580",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "34": {
+     "memberNameEn": "Guelph, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "550",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Halifax, Nova Scotia",
+     "parentMemberId": 1,
+     "classificationCode": "205",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Hamilton, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "537",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "35": {
+     "memberNameEn": "Kelowna, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "915",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Kingston, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "521",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "Kitchener-Cambridge-Waterloo, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "541",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "London, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "555",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "36": {
+     "memberNameEn": "Moncton, New Brunswick",
+     "parentMemberId": 1,
+     "classificationCode": "305",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Montréal, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "462",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Montréal excluding Saint-Jérôme, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 1,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Oshawa, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "532",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario/Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "505",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario part, Ontario/Quebec",
+     "parentMemberId": 12,
+     "classificationCode": "35505",
+     "geoLevel": 505,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Ottawa-Gatineau, Quebec part, Ontario/Quebec",
+     "parentMemberId": 12,
+     "classificationCode": "24505",
+     "geoLevel": 505,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "37": {
+     "memberNameEn": "Peterborough, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "529",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Québec, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "421",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Regina, Saskatchewan",
+     "parentMemberId": 1,
+     "classificationCode": "705",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "St. Catharines-Niagara, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "539",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "St. John's, Newfoundland and Labrador",
+     "parentMemberId": 1,
+     "classificationCode": "001",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Saguenay, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "408",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Saint John, New Brunswick",
+     "parentMemberId": 1,
+     "classificationCode": "310",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Saskatoon, Saskatchewan",
+     "parentMemberId": 1,
+     "classificationCode": "725",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "Sherbrooke, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "433",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "Thunder Bay, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "595",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Toronto, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "535",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "Trois-Rivières, Quebec",
+     "parentMemberId": 1,
+     "classificationCode": "442",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Vancouver, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "933",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Victoria, British Columbia",
+     "parentMemberId": 1,
+     "classificationCode": "935",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Windsor, Ontario",
+     "parentMemberId": 1,
+     "classificationCode": "559",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Winnipeg, Manitoba",
+     "parentMemberId": 1,
+     "classificationCode": "602",
+     "geoLevel": 503,
+     "vintage": 2011,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 2,
+   "name": "Housing estimates",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Housing starts",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Housing under construction",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "Housing completions",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 3,
+   "name": "Type of unit",
+   "hasUom": true,
+   "members": {
+    "1": {
+     "memberNameEn": "Total units",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 300
+    },
+    "2": {
+     "memberNameEn": "Single-detached units",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 300
+    },
+    "3": {
+     "memberNameEn": "Semi-detached units",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 300
+    },
+    "4": {
+     "memberNameEn": "Row units",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 300
+    },
+    "5": {
+     "memberNameEn": "Apartment and other unit types",
+     "parentMemberId": 1,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 300
+    }
+   }
+  }
+ ],
+ "files": {
+  "no-dguid": {
+   "path": "data/ca/statcan/wds/34-10-0134/no-dguid.csv.gz",
+   "encoding": "gzip",
+   "bytes": 9127,
+   "sha256": "6ef123b74eedd3e045525a16c32243b8374c9255fef4a64fef67f0fe3c7e31db",
+   "decodedBytes": 59775,
+   "decodedSha256": "8362cd659abab25c8b6204f6f0724467a95ab383ba0b8c9c687dd0f0eb8b1c8a",
+   "charset": "utf-8",
+   "rows": 1480,
+   "level": {
+    "dguidPrefix": null,
+    "geoLevel": null,
+    "label": null
+   },
+   "firstPeriod": "1961",
+   "lastPeriod": "2025"
+  },
+  "2011S0503": {
+   "path": "data/ca/statcan/wds/34-10-0134/2011s0503-census-metropolitan-area.csv.gz",
+   "encoding": "gzip",
+   "bytes": 159140,
+   "sha256": "09c498c01311a5cc6648ffadfd71c94d7680c30094d513df81954340a4feeb99",
+   "decodedBytes": 1400792,
+   "decodedSha256": "0a9e05bc798d6dd01e5fdbdd516b4a31bc83268fd56d6e150cb8b38929c8d6e5",
+   "charset": "utf-8",
+   "rows": 27601,
+   "level": {
+    "dguidPrefix": "2011S0503",
+    "geoLevel": 503,
+    "label": "census-metropolitan-area"
+   },
+   "firstPeriod": "1961",
+   "lastPeriod": "2025"
+  },
+  "2011S0505": {
+   "path": "data/ca/statcan/wds/34-10-0134/2011s0505-census-metropolitan-area-provincial-part.csv.gz",
+   "encoding": "gzip",
+   "bytes": 10314,
+   "sha256": "49fb7fc0cbe6ade6ee117c53bb6526fa383ee84bc86fdcd9ed6bb7c328221058",
+   "decodedBytes": 99215,
+   "decodedSha256": "1a67628bbe578f3389387662d7a2236df1e9c5e1e619982f95dcb08cd4dc3ab9",
+   "charset": "utf-8",
+   "rows": 1860,
+   "level": {
+    "dguidPrefix": "2011S0505",
+    "geoLevel": 505,
+    "label": "census-metropolitan-area-provincial-part"
+   },
+   "firstPeriod": "1962",
+   "lastPeriod": "2025"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 34-10-0134. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}

@@ -1,0 +1,777 @@
+{
+ "table": "35-10-0026",
+ "productId": 35100026,
+ "title": "Crime severity index and weighted clearance rates, Canada, provinces, territories and Census Metropolitan Areas",
+ "status": "CURRENT - a cube available to the public and that is current",
+ "releaseTime": "2026-07-22T08:30",
+ "cubeStartDate": "1998-01-01",
+ "cubeEndDate": "2025-01-01",
+ "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601",
+ "download": "https://www150.statcan.gc.ca/n1/tbl/csv/35100026-eng.zip",
+ "archiveBytes": 334111,
+ "archiveSha256": "f156f446e793ddafdaa0982c0f005d027d79355956bb92631b3dfee00f33020d",
+ "retrievedAt": "2026-11-23T18:22:07+00:00",
+ "rowsInSource": 23916,
+ "rowsKept": 23916,
+ "filter": null,
+ "columns": [
+  "DGUID",
+  "REF_DATE",
+  "COORDINATE",
+  "VECTOR",
+  "VALUE",
+  "STATUS",
+  "SYMBOL",
+  "TERMINATED",
+  "DECIMALS",
+  "UOM_ID",
+  "SCALAR_ID"
+ ],
+ "coordinate": "COORDINATE lists one member id per dimension, in dimension position order (see dimensions).",
+ "units": {
+  "160": "Index",
+  "223": "Number",
+  "239": "Percent"
+ },
+ "scalarFactors": {
+  "0": "units"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "hasUom": false,
+   "members": {
+    "1": {
+     "memberNameEn": "Canada",
+     "parentMemberId": null,
+     "classificationCode": "11124",
+     "geoLevel": 0,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "2": {
+     "memberNameEn": "Newfoundland and Labrador [10]",
+     "parentMemberId": 1,
+     "classificationCode": "10",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "3": {
+     "memberNameEn": "St. John's, Newfoundland and Labrador [10001]",
+     "parentMemberId": 2,
+     "classificationCode": "10001",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "4": {
+     "memberNameEn": "Prince Edward Island [11]",
+     "parentMemberId": 1,
+     "classificationCode": "11",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "5": {
+     "memberNameEn": "Nova Scotia [12]",
+     "parentMemberId": 1,
+     "classificationCode": "12",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "6": {
+     "memberNameEn": "Halifax, Nova Scotia [12205]",
+     "parentMemberId": 5,
+     "classificationCode": "12205",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "7": {
+     "memberNameEn": "New Brunswick [13]",
+     "parentMemberId": 1,
+     "classificationCode": "13",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "43": {
+     "memberNameEn": "Moncton, New Brunswick [13305]",
+     "parentMemberId": 7,
+     "classificationCode": "13305",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "8": {
+     "memberNameEn": "Saint John, New Brunswick [13310]",
+     "parentMemberId": 7,
+     "classificationCode": "13310",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "51": {
+     "memberNameEn": "Fredericton, New Brunswick [13320]",
+     "parentMemberId": 7,
+     "classificationCode": "13320",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "9": {
+     "memberNameEn": "Quebec [24]",
+     "parentMemberId": 1,
+     "classificationCode": "24",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "10": {
+     "memberNameEn": "Saguenay, Quebec [24408]",
+     "parentMemberId": 9,
+     "classificationCode": "24408",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "11": {
+     "memberNameEn": "Québec, Quebec [24421]",
+     "parentMemberId": 9,
+     "classificationCode": "24421",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "12": {
+     "memberNameEn": "Sherbrooke, Quebec [24433]",
+     "parentMemberId": 9,
+     "classificationCode": "24433",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "13": {
+     "memberNameEn": "Trois-Rivières, Quebec [24442]",
+     "parentMemberId": 9,
+     "classificationCode": "24442",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "52": {
+     "memberNameEn": "Drummondville, Quebec [24447]",
+     "parentMemberId": 9,
+     "classificationCode": "24447",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "14": {
+     "memberNameEn": "Montréal, Quebec [24462]",
+     "parentMemberId": 9,
+     "classificationCode": "24462",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "15": {
+     "memberNameEn": "Ottawa-Gatineau, Quebec part [24505]",
+     "parentMemberId": 9,
+     "classificationCode": "24505",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "16": {
+     "memberNameEn": "Ontario [35]",
+     "parentMemberId": 1,
+     "classificationCode": "35",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "17": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario/Quebec [24505/35505]",
+     "parentMemberId": 16,
+     "classificationCode": "505",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "18": {
+     "memberNameEn": "Ottawa-Gatineau, Ontario part [35505]",
+     "parentMemberId": 16,
+     "classificationCode": "35505",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "27": {
+     "memberNameEn": "Kingston, Ontario [35521]",
+     "parentMemberId": 16,
+     "classificationCode": "35521",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "49": {
+     "memberNameEn": "Belleville-Quinte West, Ontario [35522]",
+     "parentMemberId": 16,
+     "classificationCode": "35522",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "44": {
+     "memberNameEn": "Peterborough, Ontario [35529]",
+     "parentMemberId": 16,
+     "classificationCode": "35529",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "19": {
+     "memberNameEn": "Toronto, Ontario [35535]",
+     "parentMemberId": 16,
+     "classificationCode": "35535",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "20": {
+     "memberNameEn": "Hamilton, Ontario [35537]",
+     "parentMemberId": 16,
+     "classificationCode": "35537",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "21": {
+     "memberNameEn": "St.Catharines-Niagara, Ontario [35539]",
+     "parentMemberId": 16,
+     "classificationCode": "35539",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "22": {
+     "memberNameEn": "Kitchener-Cambridge-Waterloo, Ontario [35541]",
+     "parentMemberId": 16,
+     "classificationCode": "35541",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "45": {
+     "memberNameEn": "Brantford, Ontario [35543]",
+     "parentMemberId": 16,
+     "classificationCode": "35543",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "46": {
+     "memberNameEn": "Guelph, Ontario [35550]",
+     "parentMemberId": 16,
+     "classificationCode": "35550",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "23": {
+     "memberNameEn": "London, Ontario [35555]",
+     "parentMemberId": 16,
+     "classificationCode": "35555",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "24": {
+     "memberNameEn": "Windsor, Ontario [35559]",
+     "parentMemberId": 16,
+     "classificationCode": "35559",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "47": {
+     "memberNameEn": "Barrie, Ontario [35568]",
+     "parentMemberId": 16,
+     "classificationCode": "35568",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "25": {
+     "memberNameEn": "Greater Sudbury, Ontario [35580]",
+     "parentMemberId": 16,
+     "classificationCode": "35580",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "26": {
+     "memberNameEn": "Thunder Bay, Ontario [35595]",
+     "parentMemberId": 16,
+     "classificationCode": "35595",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "28": {
+     "memberNameEn": "Manitoba [46]",
+     "parentMemberId": 1,
+     "classificationCode": "46",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "29": {
+     "memberNameEn": "Winnipeg, Manitoba [46602]",
+     "parentMemberId": 28,
+     "classificationCode": "46602",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "30": {
+     "memberNameEn": "Saskatchewan [47]",
+     "parentMemberId": 1,
+     "classificationCode": "47",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "31": {
+     "memberNameEn": "Regina, Saskatchewan [47705]",
+     "parentMemberId": 30,
+     "classificationCode": "47705",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "32": {
+     "memberNameEn": "Saskatoon, Saskatchewan [47725]",
+     "parentMemberId": 30,
+     "classificationCode": "47725",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "33": {
+     "memberNameEn": "Alberta [48]",
+     "parentMemberId": 1,
+     "classificationCode": "48",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "50": {
+     "memberNameEn": "Lethbridge, Alberta [48810]",
+     "parentMemberId": 33,
+     "classificationCode": "48810",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "34": {
+     "memberNameEn": "Calgary, Alberta [48825]",
+     "parentMemberId": 33,
+     "classificationCode": "48825",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "53": {
+     "memberNameEn": "Red Deer, Alberta [48830]",
+     "parentMemberId": 33,
+     "classificationCode": "48830",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "35": {
+     "memberNameEn": "Edmonton, Alberta [48835]",
+     "parentMemberId": 33,
+     "classificationCode": "48835",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "36": {
+     "memberNameEn": "British Columbia [59]",
+     "parentMemberId": 1,
+     "classificationCode": "59",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "48": {
+     "memberNameEn": "Kelowna, British Columbia [59915]",
+     "parentMemberId": 36,
+     "classificationCode": "59915",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "54": {
+     "memberNameEn": "Kamloops, British Columbia [59925]",
+     "parentMemberId": 36,
+     "classificationCode": "59925",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "55": {
+     "memberNameEn": "Chilliwack, British Columbia [59930]",
+     "parentMemberId": 36,
+     "classificationCode": "59930",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "39": {
+     "memberNameEn": "Abbotsford-Mission, British Columbia [59932]",
+     "parentMemberId": 36,
+     "classificationCode": "59932",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "37": {
+     "memberNameEn": "Vancouver, British Columbia [59933]",
+     "parentMemberId": 36,
+     "classificationCode": "59933",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "38": {
+     "memberNameEn": "Victoria, British Columbia [59935]",
+     "parentMemberId": 36,
+     "classificationCode": "59935",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "56": {
+     "memberNameEn": "Nanaimo, British Columbia [59938]",
+     "parentMemberId": 36,
+     "classificationCode": "59938",
+     "geoLevel": 35,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "40": {
+     "memberNameEn": "Yukon [60]",
+     "parentMemberId": 1,
+     "classificationCode": "60",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "41": {
+     "memberNameEn": "Northwest Territories [61]",
+     "parentMemberId": 1,
+     "classificationCode": "61",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    },
+    "42": {
+     "memberNameEn": "Nunavut [62]",
+     "parentMemberId": 1,
+     "classificationCode": "62",
+     "geoLevel": 2,
+     "vintage": 2021,
+     "terminated": 0,
+     "memberUomCode": null
+    }
+   }
+  },
+  {
+   "position": 2,
+   "name": "Statistics",
+   "hasUom": true,
+   "members": {
+    "1": {
+     "memberNameEn": "Crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 160
+    },
+    "2": {
+     "memberNameEn": "Percent change in crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "3": {
+     "memberNameEn": "Violent crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 160
+    },
+    "4": {
+     "memberNameEn": "Percent change in violent crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "5": {
+     "memberNameEn": "Non-violent crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 160
+    },
+    "6": {
+     "memberNameEn": "Percent change in non-violent crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "7": {
+     "memberNameEn": "Youth crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 160
+    },
+    "8": {
+     "memberNameEn": "Percent change in youth crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "9": {
+     "memberNameEn": "Youth violent crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 160
+    },
+    "10": {
+     "memberNameEn": "Percent change in youth violent crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "11": {
+     "memberNameEn": "Youth non-violent crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 160
+    },
+    "12": {
+     "memberNameEn": "Percent change in youth non-violent crime severity index",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "13": {
+     "memberNameEn": "Weighted clearance rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    },
+    "14": {
+     "memberNameEn": "Percent change in weighted clearance rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "15": {
+     "memberNameEn": "Violent weighted clearance rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    },
+    "16": {
+     "memberNameEn": "Percent change in violent weighted clearance rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    },
+    "17": {
+     "memberNameEn": "Non-violent weighted clearance rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 223
+    },
+    "18": {
+     "memberNameEn": "Percent change in non-violent weighted clearance rate",
+     "parentMemberId": null,
+     "classificationCode": null,
+     "geoLevel": null,
+     "vintage": null,
+     "terminated": 0,
+     "memberUomCode": 239
+    }
+   }
+  }
+ ],
+ "files": {
+  "2021A0000": {
+   "path": "data/ca/statcan/wds/35-10-0026/2021a0000-canada.csv.gz",
+   "encoding": "gzip",
+   "bytes": 3270,
+   "sha256": "5d2d04030677999014400b431d5774bbedc8a8ecd156da9ac8bcffb3552b8de7",
+   "decodedBytes": 26076,
+   "decodedSha256": "e2822b0167d65cbb0269f617ad9690784caa249f5247d2e47f58237939b705f7",
+   "charset": "utf-8",
+   "rows": 496,
+   "level": {
+    "dguidPrefix": "2021A0000",
+    "geoLevel": 0,
+    "label": "canada"
+   },
+   "firstPeriod": "1998",
+   "lastPeriod": "2025"
+  },
+  "2021A0002": {
+   "path": "data/ca/statcan/wds/35-10-0026/2021a0002-province-territory.csv.gz",
+   "encoding": "gzip",
+   "bytes": 46045,
+   "sha256": "5cb807f969af92e50bb4a89dfdbeac834c08d527b2609d4964667151748739c5",
+   "decodedBytes": 322771,
+   "decodedSha256": "634a67b3ce8caec1d14a64c2aaacd69961ee5bf0446400908ac1dfa69dd7cd0e",
+   "charset": "utf-8",
+   "rows": 6430,
+   "level": {
+    "dguidPrefix": "2021A0002",
+    "geoLevel": 2,
+    "label": "province-territory"
+   },
+   "firstPeriod": "1998",
+   "lastPeriod": "2025"
+  },
+  "2021A0035": {
+   "path": "data/ca/statcan/wds/35-10-0026/2021a0035.csv.gz",
+   "encoding": "gzip",
+   "bytes": 127895,
+   "sha256": "058eadcb9c2699a394f79e722da4049d1f92ed2feeacde8fa0a35ae4eeb53125",
+   "decodedBytes": 893881,
+   "decodedSha256": "901733e80a3e77e4088d263a4695c12ac893bae6896c9dc78d80aba30cc7e494",
+   "charset": "utf-8",
+   "rows": 16990,
+   "level": {
+    "dguidPrefix": "2021A0035",
+    "geoLevel": 35,
+    "label": null
+   },
+   "firstPeriod": "1998",
+   "lastPeriod": "2025"
+  }
+ },
+ "licence": "Statistics Canada Open Licence",
+ "licenceUrl": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+ "attribution": "Source: Statistics Canada, table 35-10-0026. Adapted from Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product."
+}
