@@ -1,0 +1,87 @@
+{
+ "schemaVersion": 1,
+ "slug": "us-wa-seattle",
+ "checkedAt": "2026-11-23T18:31:30+00:00",
+ "generator": "scripts/contractors/build-service-areas.py",
+ "source": {
+  "publisher": "Seattle Department of Construction and Inspections",
+  "title": "Building Permits",
+  "url": "https://data.seattle.gov/d/76t5-zqzr",
+  "api": "https://data.seattle.gov/resource/76t5-zqzr.json",
+  "sourceUpdatedAt": "2026-11-23T02:14:32+00:00",
+  "portalLicence": "Public Domain",
+  "where": "issueddate between '2024-11-01T00:00:00' and '2026-10-31T23:59:59' and contractorcompanyname is not null",
+  "select": "permitnum,issueddate,permittypemapped,contractorcompanyname,originalzip,latitude,longitude"
+ },
+ "registry": {
+  "domain": "data.wa.gov",
+  "dataset": "m8qx-ubtq",
+  "title": "L&I Contractor License Data - General"
+ },
+ "registryMatches": {
+  "unique": 158,
+  "none": 225,
+  "ambiguous": 6,
+  "single active": 13
+ },
+ "window": {
+  "field": "issueddate",
+  "start": "2024-11-01",
+  "end": "2026-10-31"
+ },
+ "counts": {
+  "permitsRead": 1064,
+  "permitsWithSite": 1060,
+  "permitsWithContractor": 1064,
+  "permitsWithoutSite": 4,
+  "contractors": 402,
+  "contractorsWithPublishedLocation": 0,
+  "contractorsWithDistanceSummary": 39
+ },
+ "method": "Permits grouped by contractor key. Distances are great-circle km from the reference point to each distinct work site (coordinates rounded to 5 decimals). Percentiles use linear interpolation. Reference is the published licence location when matched, otherwise the mean of the contractor work sites, only for three or more distinct sites. Hull is the convex hull of distinct sites (area in a local equirectangular projection). Areas served count permits by the publisher area field.",
+ "columns": [
+  "contractor_key",
+  "match_method",
+  "contractor_name",
+  "name_variants",
+  "licence_number",
+  "licence_registry",
+  "licence_status",
+  "published_address",
+  "latitude",
+  "longitude",
+  "location_basis",
+  "permits",
+  "distinct_sites",
+  "first_issued",
+  "last_issued",
+  "distance_basis",
+  "reference_lat",
+  "reference_lon",
+  "median_km",
+  "p90_km",
+  "max_km",
+  "bbox_west",
+  "bbox_south",
+  "bbox_east",
+  "bbox_north",
+  "hull_area_km2",
+  "hull_wkt",
+  "area_field",
+  "areas_served_count",
+  "areas_served_top",
+  "work_types_top",
+  "source_dataset",
+  "window_start",
+  "window_end"
+ ],
+ "file": {
+  "path": "data/contractors/us-wa-seattle/service-areas.csv.gz",
+  "encoding": "gzip",
+  "charset": "utf-8",
+  "bytes": 25842,
+  "sha256": "10edd88a92bc888af62008d6a3d97e17e7d3e7fedd6c0681479098fca53b291f",
+  "decodedBytes": 127728,
+  "decodedSha256": "fa3d287371dde113ca0552c9ad58602875d1766a503efcfc5fc720766c56c3fe"
+ }
+}

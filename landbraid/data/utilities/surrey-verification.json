@@ -1,0 +1,1570 @@
+{
+  "checkedAt": "2026-10-25T16:47:44.110214Z",
+  "licenseUrl": "https://opendata-surrey.hub.arcgis.com/pages/55089a19491a4fe59a41e059fd8af708",
+  "licensePublisherApi": "https://www.arcgis.com/sharing/rest/content/items/55089a19491a4fe59a41e059fd8af708/data?f=json",
+  "sources": [
+    {
+      "id": "bc-surrey-water-mains-live",
+      "endpoint": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0",
+      "checkedAt": "2026-10-25T16:47:44.110214Z",
+      "sourceUpdatedAt": "2026-10-01T19:13:19.901000Z",
+      "publisherItemId": "299f2ce317ff47548505e89fbacde3ae",
+      "publisherOwner": "SurreyGIS",
+      "sourceFeatureCount": 30952,
+      "uniqueInventoryCount": 30952,
+      "allPublishedFields": [
+        "OBJECTID",
+        "MAIN_TYPE2",
+        "FACILITYID",
+        "MAIN_SIZE",
+        "MATERIAL",
+        "PRESSURE_ZONE",
+        "RESTRAINED",
+        "STATUS",
+        "PROJECT_NO",
+        "YR",
+        "OWNER",
+        "LOCATION",
+        "COMMENTS",
+        "GIS_ENTRY_STAGE",
+        "CRE_BY",
+        "SEISMIC_PROTECTION",
+        "MAINTENANCE_RESPONSIBILITY",
+        "OPERATIONAL_RESPONSIBILITY",
+        "SEISMIC",
+        "CASING_PIPE",
+        "PIPE_CROSSING",
+        "DEAD_END",
+        "SHAPE__Length"
+      ],
+      "geometryType": "esriGeometryPolyline",
+      "sampleGeometryTypes": [
+        "LineString",
+        "MultiLineString"
+      ],
+      "validatedViewport": [
+        -122.854,
+        49.18,
+        -122.842,
+        49.188
+      ],
+      "validatedFeatureCount": 217,
+      "allSelectedIdsAndFieldsRetained": true,
+      "fullInventoryStableAfterCapture": true,
+      "sourceRevisionStable": true,
+      "responsibilityFields": [
+        "OWNER",
+        "MAINTENANCE_RESPONSIBILITY",
+        "OPERATIONAL_RESPONSIBILITY"
+      ],
+      "sampleResponsibilityValues": {
+        "OWNER": [
+          "Surrey"
+        ],
+        "MAINTENANCE_RESPONSIBILITY": [
+          "Engineering",
+          "None"
+        ],
+        "OPERATIONAL_RESPONSIBILITY": [
+          "Engineering",
+          "None"
+        ]
+      },
+      "bounds": [
+        -122.92306347539727,
+        49.001890343829956,
+        -122.67872164540096,
+        49.219750555946376
+      ],
+      "metadataReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0?f=json",
+        "bytes": 13474,
+        "sha256": "523c13722b635ce9adfa2466d27ef3479e9e78c82eaa63f229c4e9c0818eb667",
+        "cors": "*"
+      },
+      "itemReceipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/299f2ce317ff47548505e89fbacde3ae?f=json",
+        "bytes": 2500,
+        "sha256": "0a6221cc42bf221325a8f1b99be2e1ff695afdf9a4d7b02e8d477068276fc10d",
+        "cors": "https://gostrogis.github.io"
+      },
+      "countReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+        "bytes": 15,
+        "sha256": "9eab533d5308dfdabb29c54ba7843f236767073e461475991110f92b261b0fe1",
+        "cors": "*"
+      },
+      "inventoryReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+        "bytes": 174652,
+        "sha256": "fb539fba6e8277bb9bf12e843d217c54bfdcff53a1c236b825047bfe9220c909",
+        "cors": "*"
+      },
+      "viewportInventoryReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-122.854%2C49.18%2C-122.842%2C49.188&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+        "bytes": 1270,
+        "sha256": "6b141a965339944e251103afadadfcd320b206a65a36863c2b458a0b7a9eeb2a",
+        "cors": "*"
+      },
+      "geometryReceipts": [
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=22977%2C16368%2C5571%2C5030%2C7168%2C30872%2C7692%2C7889%2C30534%2C4852%2C19265%2C24632%2C20032%2C23352%2C11178%2C4735%2C3896%2C24683%2C7569%2C12638%2C146%2C16033%2C24308%2C4031%2C24686%2C10531%2C5196%2C25688%2C5127%2C4858%2C20733%2C5081%2C19608%2C6169%2C30073%2C11095%2C2041%2C1795%2C22502%2C27142%2C22542%2C29824%2C1907%2C27397%2C7666%2C13039%2C5024%2C19574%2C13823%2C5316%2C10626%2C18853%2C10031%2C22148%2C3725%2C23104%2C24309%2C9361%2C5199%2C4890%2C17625%2C6905%2C23244%2C19603%2C27372%2C5846%2C14929%2C7695%2C20359%2C22543%2C5417%2C29819%2C15212%2C6038%2C1973%2C7667%2C6044%2C15596%2C28431%2C13377%2C13134%2C7034%2C12736%2C1590%2C780%2C16248%2C5025%2C30904%2C23648%2C26304%2C7564%2C24260%2C17236%2C15908%2C17628%2C6313%2C13214%2C10692%2C30320%2C26456&outFields=OBJECTID%2CMAIN_TYPE2%2CFACILITYID%2CMAIN_SIZE%2CMATERIAL%2CPRESSURE_ZONE%2CRESTRAINED%2CSTATUS%2CPROJECT_NO%2CYR%2COWNER%2CLOCATION%2CCOMMENTS%2CGIS_ENTRY_STAGE%2CCRE_BY%2CSEISMIC_PROTECTION%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSEISMIC%2CCASING_PIPE%2CPIPE_CROSSING%2CDEAD_END%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 82966,
+          "sha256": "562853406eb982f182de3823c60dbb4b32bd4fde047f7ef1080781ee197f5ff2",
+          "cors": "*"
+        },
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=153%2C30057%2C28491%2C11179%2C21950%2C24627%2C24678%2C23353%2C27730%2C24684%2C12639%2C147%2C12854%2C26800%2C23102%2C11002%2C5080%2C26794%2C25489%2C27579%2C18456%2C12528%2C20640%2C23142%2C12914%2C24058%2C16017%2C27453%2C28492%2C13879%2C24685%2C13232%2C8755%2C5558%2C19034%2C4791%2C9036%2C23007%2C4367%2C5641%2C24310%2C5572%2C16810%2C4931%2C11034%2C9362%2C17234%2C10015%2C4991%2C3663%2C22698%2C7696%2C26076%2C23208%2C12794%2C7172%2C19315%2C5841%2C24682%2C7570%2C6929%2C11363%2C28432%2C26119%2C14168%2C12637%2C13178%2C8658%2C6837%2C25821%2C7780%2C21179%2C28172%2C23002%2C18354%2C16811%2C827%2C25750%2C22902%2C5095%2C5922%2C30270%2C25401%2C30107%2C26549%2C14169%2C12105%2C4468%2C22682%2C13416%2C20057%2C20363%2C11358%2C17409%2C23523%2C13118%2C6311%2C18236%2C2496%2C8341&outFields=OBJECTID%2CMAIN_TYPE2%2CFACILITYID%2CMAIN_SIZE%2CMATERIAL%2CPRESSURE_ZONE%2CRESTRAINED%2CSTATUS%2CPROJECT_NO%2CYR%2COWNER%2CLOCATION%2CCOMMENTS%2CGIS_ENTRY_STAGE%2CCRE_BY%2CSEISMIC_PROTECTION%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSEISMIC%2CCASING_PIPE%2CPIPE_CROSSING%2CDEAD_END%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 82110,
+          "sha256": "14c03f1651b5f5f4614244749ba13132fc09f3c64488a1669110bf358fe3758d",
+          "cors": "*"
+        },
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=30390%2C15832%2C24843%2C18749%2C8593%2C26354%2C13880%2C11057%2C28238%2C23649%2C11355%2C15597%2C10628%2C6835%2C6592%2C19576%2C4869&outFields=OBJECTID%2CMAIN_TYPE2%2CFACILITYID%2CMAIN_SIZE%2CMATERIAL%2CPRESSURE_ZONE%2CRESTRAINED%2CSTATUS%2CPROJECT_NO%2CYR%2COWNER%2CLOCATION%2CCOMMENTS%2CGIS_ENTRY_STAGE%2CCRE_BY%2CSEISMIC_PROTECTION%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSEISMIC%2CCASING_PIPE%2CPIPE_CROSSING%2CDEAD_END%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 12186,
+          "sha256": "b6a855764452e99e2962efe8798b430a66195ecebb860705a6eaa58ba1774476",
+          "cors": "*"
+        }
+      ],
+      "extentReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+        "bytes": 171,
+        "sha256": "cc6041d5fe44ccbe6abae86a7132f0cdbd0211a826dc4f55f5b2830ec1a67291",
+        "cors": "*"
+      },
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": "",
+          "required": true
+        },
+        {
+          "name": "MAIN_TYPE2",
+          "type": "esriFieldTypeString",
+          "alias": "MAIN_TYPE2",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "FACILITYID",
+          "type": "esriFieldTypeString",
+          "alias": "FACILITYID",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAIN_SIZE",
+          "type": "esriFieldTypeInteger",
+          "alias": "MAIN_SIZE",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MATERIAL",
+          "type": "esriFieldTypeString",
+          "alias": "MATERIAL",
+          "sqlType": "sqlTypeOther",
+          "length": 35,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "PRESSURE_ZONE",
+          "type": "esriFieldTypeString",
+          "alias": "PRESSURE_ZONE",
+          "sqlType": "sqlTypeOther",
+          "length": 5,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "RESTRAINED",
+          "type": "esriFieldTypeString",
+          "alias": "RESTRAINED",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "STATUS",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "PROJECT_NO",
+          "type": "esriFieldTypeString",
+          "alias": "PROJECT_NO",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "YR",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "YR",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "OWNER",
+          "type": "esriFieldTypeString",
+          "alias": "OWNER",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "LOCATION",
+          "type": "esriFieldTypeString",
+          "alias": "LOCATION",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "COMMENTS",
+          "type": "esriFieldTypeString",
+          "alias": "COMMENTS",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "GIS_ENTRY_STAGE",
+          "type": "esriFieldTypeString",
+          "alias": "GIS_ENTRY_STAGE",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "CRE_BY",
+          "type": "esriFieldTypeString",
+          "alias": "CRE_BY",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SEISMIC_PROTECTION",
+          "type": "esriFieldTypeString",
+          "alias": "SEISMIC_PROTECTION",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAINTENANCE_RESPONSIBILITY",
+          "type": "esriFieldTypeString",
+          "alias": "MAINTENANCE_RESPONSIBILITY",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "OPERATIONAL_RESPONSIBILITY",
+          "type": "esriFieldTypeString",
+          "alias": "OPERATIONAL_RESPONSIBILITY",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SEISMIC",
+          "type": "esriFieldTypeString",
+          "alias": "SEISMIC",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "CASING_PIPE",
+          "type": "esriFieldTypeString",
+          "alias": "CASING_PIPE",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "PIPE_CROSSING",
+          "type": "esriFieldTypeString",
+          "alias": "PIPE_CROSSING",
+          "sqlType": "sqlTypeOther",
+          "length": 40,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "DEAD_END",
+          "type": "esriFieldTypeString",
+          "alias": "DEAD_END",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SHAPE__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "productionLoaderCheck": {
+        "checkedAt": "2026-10-25T16:48:53.357Z",
+        "scope": "Complete selected viewport",
+        "featureCount": 217,
+        "missingGeometry": 0,
+        "requests": 7,
+        "totalBytes": 206750,
+        "maxResponseBytes": 83840,
+        "allRequestedAttributes": true,
+        "closedPolygonRings": false
+      }
+    },
+    {
+      "id": "bc-surrey-sanitary-mains-live",
+      "endpoint": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0",
+      "checkedAt": "2026-10-25T16:47:44.110214Z",
+      "sourceUpdatedAt": "2026-10-01T18:12:26.774000Z",
+      "publisherItemId": "1fcb20e92b574a1997f8fbba0da81eca",
+      "publisherOwner": "SurreyGIS",
+      "sourceFeatureCount": 34577,
+      "uniqueInventoryCount": 34577,
+      "allPublishedFields": [
+        "OBJECTID",
+        "MAIN_TYPE2",
+        "CLASSIFICATION",
+        "FACILITYID",
+        "LEGACYID",
+        "MAIN_SIZE",
+        "MAIN_SIZE_2",
+        "CALC_LENGTH",
+        "MATERIAL",
+        "RELINED_MATERIAL",
+        "UP_ELEVATION",
+        "DOWN_ELEVATION",
+        "SLOPE",
+        "STATUS",
+        "OPERATING_STATUS",
+        "PROJECT_NO",
+        "YR",
+        "OWNER",
+        "UP_NODE",
+        "DOWN_NODE",
+        "LOCATION",
+        "GIS_ENTRY_STAGE",
+        "MAINTENANCE_RESPONSIBILITY",
+        "OPERATIONAL_RESPONSIBILITY",
+        "SHAPE__Length"
+      ],
+      "geometryType": "esriGeometryPolyline",
+      "sampleGeometryTypes": [
+        "LineString"
+      ],
+      "validatedViewport": [
+        -122.854,
+        49.18,
+        -122.842,
+        49.188
+      ],
+      "validatedFeatureCount": 224,
+      "allSelectedIdsAndFieldsRetained": true,
+      "fullInventoryStableAfterCapture": true,
+      "sourceRevisionStable": true,
+      "responsibilityFields": [
+        "OWNER",
+        "MAINTENANCE_RESPONSIBILITY",
+        "OPERATIONAL_RESPONSIBILITY"
+      ],
+      "sampleResponsibilityValues": {
+        "OWNER": [
+          "Private",
+          "Surrey"
+        ],
+        "MAINTENANCE_RESPONSIBILITY": [
+          "Engineering",
+          "None"
+        ],
+        "OPERATIONAL_RESPONSIBILITY": [
+          "Engineering",
+          "None"
+        ]
+      },
+      "bounds": [
+        -122.92719726480408,
+        49.001965627952806,
+        -122.6763299544154,
+        49.215161477212234
+      ],
+      "metadataReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0?f=json",
+        "bytes": 13842,
+        "sha256": "60698dd1aeebf1d1201dd38339fa86fcc971aac90822d9a0b00d5d8bb3837de7",
+        "cors": "*"
+      },
+      "itemReceipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/1fcb20e92b574a1997f8fbba0da81eca?f=json",
+        "bytes": 2728,
+        "sha256": "77b44316fb6cada1155e7bc29326f9f03de1b51e55a306b0f45983ee49b3cc45",
+        "cors": "https://gostrogis.github.io"
+      },
+      "countReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+        "bytes": 15,
+        "sha256": "35a65973c3abfa77e0f00b3326679f5430530481d18971065e134a2705abf97e",
+        "cors": "*"
+      },
+      "inventoryReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+        "bytes": 196402,
+        "sha256": "80f029d3f5106f2555c86c3c16debb36c44e35b7efe02b541805d538925a234d",
+        "cors": "*"
+      },
+      "viewportInventoryReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-122.854%2C49.18%2C-122.842%2C49.188&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+        "bytes": 1366,
+        "sha256": "71eba10a5da86a5b85342a8fcc4de0bf896ba5160689c1f9ee3c5b1419f1b26b",
+        "cors": "*"
+      },
+      "geometryReceipts": [
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=33557%2C34436%2C17713%2C24426%2C13829%2C16740%2C23624%2C30314%2C33657%2C22511%2C23676%2C27222%2C34401%2C24420%2C18366%2C32761%2C33757%2C7414%2C34513%2C21947%2C30434%2C27431%2C32598%2C21386%2C33600%2C23664%2C34284%2C29607%2C34032%2C30428%2C18781%2C19754%2C19760%2C32827%2C14281%2C33660%2C23922%2C2926%2C33571%2C24122%2C29232%2C21091%2C3873%2C7858%2C23175%2C3538%2C29604%2C18598%2C23996%2C34324%2C24145%2C3544%2C19774%2C33248%2C9344%2C14585%2C18189%2C20133%2C26393%2C18922%2C15673%2C33701%2C29235%2C21515%2C32876%2C19655%2C20244%2C32736%2C24418%2C20333%2C29533%2C24123%2C34233%2C1103%2C3545%2C6181%2C14814%2C18601%2C21286%2C12693%2C28288%2C33586%2C33598%2C34325%2C29997%2C24146%2C26728%2C24120%2C23636%2C2826%2C17877%2C32633%2C33569%2C19766%2C14860%2C28591%2C27432%2C34073%2C30741%2C21893&outFields=OBJECTID%2CMAIN_TYPE2%2CCLASSIFICATION%2CFACILITYID%2CLEGACYID%2CMAIN_SIZE%2CMAIN_SIZE_2%2CCALC_LENGTH%2CMATERIAL%2CRELINED_MATERIAL%2CUP_ELEVATION%2CDOWN_ELEVATION%2CSLOPE%2CSTATUS%2COPERATING_STATUS%2CPROJECT_NO%2CYR%2COWNER%2CUP_NODE%2CDOWN_NODE%2CLOCATION%2CGIS_ENTRY_STAGE%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 81234,
+          "sha256": "df3a11cf14f59b309927373932eac0673f58800d7941a83dcb6865f749f81f06",
+          "cors": "*"
+        },
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=22277%2C14854%2C23929%2C30427%2C13756%2C15748%2C16744%2C23451%2C33607%2C25781%2C8323%2C24825%2C20686%2C33670%2C3113%2C3268%2C30364%2C32634%2C14288%2C13246%2C22758%2C28592%2C30630%2C20010%2C23176%2C3053%2C21894%2C33696%2C23362%2C34231%2C20420%2C33558%2C32771%2C34437%2C23623%2C25661%2C33965%2C23723%2C25260%2C20334%2C12170%2C18324%2C32877%2C21665%2C24533%2C8217%2C24745%2C33756%2C19764%2C21997%2C3789%2C33587%2C33693%2C33289%2C32946%2C32897%2C6929%2C26754%2C30049%2C33605%2C33699%2C29809%2C33774%2C21110%2C13831%2C18431%2C32935%2C24113%2C18325%2C17675%2C23724%2C32185%2C9858%2C24073%2C24319%2C32732%2C6174%2C26729%2C23632%2C8218%2C19765%2C17844%2C31810%2C22490%2C29603%2C7465%2C34074%2C23993%2C18597%2C24585%2C13373%2C7379%2C20014%2C30050%2C14183%2C33656%2C30528%2C34512%2C34406%2C32886&outFields=OBJECTID%2CMAIN_TYPE2%2CCLASSIFICATION%2CFACILITYID%2CLEGACYID%2CMAIN_SIZE%2CMAIN_SIZE_2%2CCALC_LENGTH%2CMATERIAL%2CRELINED_MATERIAL%2CUP_ELEVATION%2CDOWN_ELEVATION%2CSLOPE%2CSTATUS%2COPERATING_STATUS%2CPROJECT_NO%2CYR%2COWNER%2CUP_NODE%2CDOWN_NODE%2CLOCATION%2CGIS_ENTRY_STAGE%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 81768,
+          "sha256": "88570c3184f3cb6b89025e5c36c6f434b1d0488f06be58f9511dadb85c76313f",
+          "cors": "*"
+        },
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=5083%2C23675%2C33662%2C33811%2C21568%2C16745%2C11730%2C14289%2C19862%2C17206%2C34352%2C11206%2C19768%2C33711%2C33450%2C13462%2C21946%2C14813%2C33599%2C17269%2C33585%2C34326%2C24147%2C34232&outFields=OBJECTID%2CMAIN_TYPE2%2CCLASSIFICATION%2CFACILITYID%2CLEGACYID%2CMAIN_SIZE%2CMAIN_SIZE_2%2CCALC_LENGTH%2CMATERIAL%2CRELINED_MATERIAL%2CUP_ELEVATION%2CDOWN_ELEVATION%2CSLOPE%2CSTATUS%2COPERATING_STATUS%2CPROJECT_NO%2CYR%2COWNER%2CUP_NODE%2CDOWN_NODE%2CLOCATION%2CGIS_ENTRY_STAGE%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 19602,
+          "sha256": "d850ab77366d52e3b3fdc397fd64ad1ecc114b9fcbd27387c221bb827fa11573",
+          "cors": "*"
+        }
+      ],
+      "extentReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Sanitary%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+        "bytes": 171,
+        "sha256": "65daa97c1016bc8231d55501e0f7dd1818adf0738448fc4f0dc3c45949e1340a",
+        "cors": "*"
+      },
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": "",
+          "required": true
+        },
+        {
+          "name": "MAIN_TYPE2",
+          "type": "esriFieldTypeString",
+          "alias": "MAIN_TYPE2",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "CLASSIFICATION",
+          "type": "esriFieldTypeString",
+          "alias": "CLASSIFICATION",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "FACILITYID",
+          "type": "esriFieldTypeString",
+          "alias": "FACILITYID",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "LEGACYID",
+          "type": "esriFieldTypeString",
+          "alias": "LEGACYID",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAIN_SIZE",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "MAIN_SIZE",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAIN_SIZE_2",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "MAIN_SIZE_2",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "CALC_LENGTH",
+          "type": "esriFieldTypeDouble",
+          "alias": "CALC_LENGTH",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MATERIAL",
+          "type": "esriFieldTypeString",
+          "alias": "MATERIAL",
+          "sqlType": "sqlTypeOther",
+          "length": 35,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "RELINED_MATERIAL",
+          "type": "esriFieldTypeString",
+          "alias": "RELINED_MATERIAL",
+          "sqlType": "sqlTypeOther",
+          "length": 35,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "UP_ELEVATION",
+          "type": "esriFieldTypeDouble",
+          "alias": "UP_ELEVATION",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "DOWN_ELEVATION",
+          "type": "esriFieldTypeDouble",
+          "alias": "DOWN_ELEVATION",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SLOPE",
+          "type": "esriFieldTypeDouble",
+          "alias": "SLOPE",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "STATUS",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "OPERATING_STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "OPERATING_STATUS",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "PROJECT_NO",
+          "type": "esriFieldTypeString",
+          "alias": "PROJECT_NO",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "YR",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "YR",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "OWNER",
+          "type": "esriFieldTypeString",
+          "alias": "OWNER",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "UP_NODE",
+          "type": "esriFieldTypeString",
+          "alias": "UP_NODE",
+          "sqlType": "sqlTypeOther",
+          "length": 12,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "DOWN_NODE",
+          "type": "esriFieldTypeString",
+          "alias": "DOWN_NODE",
+          "sqlType": "sqlTypeOther",
+          "length": 12,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "LOCATION",
+          "type": "esriFieldTypeString",
+          "alias": "LOCATION",
+          "sqlType": "sqlTypeOther",
+          "length": 256,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "GIS_ENTRY_STAGE",
+          "type": "esriFieldTypeString",
+          "alias": "GIS_ENTRY_STAGE",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAINTENANCE_RESPONSIBILITY",
+          "type": "esriFieldTypeString",
+          "alias": "MAINTENANCE_RESPONSIBILITY",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "OPERATIONAL_RESPONSIBILITY",
+          "type": "esriFieldTypeString",
+          "alias": "OPERATIONAL_RESPONSIBILITY",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SHAPE__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "productionLoaderCheck": {
+        "checkedAt": "2026-10-25T16:48:54.902Z",
+        "scope": "Complete selected viewport",
+        "featureCount": 224,
+        "missingGeometry": 0,
+        "requests": 7,
+        "totalBytes": 213020,
+        "maxResponseBytes": 83143,
+        "allRequestedAttributes": true,
+        "closedPolygonRings": false
+      }
+    },
+    {
+      "id": "bc-surrey-drainage-mains-live",
+      "endpoint": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0",
+      "checkedAt": "2026-10-25T16:47:44.110214Z",
+      "sourceUpdatedAt": "2026-08-05T15:48:51.031000Z",
+      "publisherItemId": "9a9e2f0b3bd24ccb8349e15734b41315",
+      "publisherOwner": "SurreyGIS",
+      "sourceFeatureCount": 47506,
+      "uniqueInventoryCount": 47506,
+      "allPublishedFields": [
+        "OBJECTID",
+        "ENABLED",
+        "MAIN_TYPE2",
+        "FACILITYID",
+        "LEGACYID",
+        "MAIN_SIZE",
+        "MAIN_SIZE_2",
+        "MATERIAL",
+        "MAIN_SHAPE",
+        "TREATMENT_TYPE",
+        "CORRUGATION_TYPE",
+        "REINFORCED",
+        "STATUS",
+        "UP_ELEVATION",
+        "DOWN_ELEVATION",
+        "SLOPE",
+        "YR",
+        "OWNER",
+        "PROJECT_NO",
+        "LOCATION",
+        "COMMENTS",
+        "ANCHORED",
+        "GASKETED",
+        "UP_NODE",
+        "DOWN_NODE",
+        "WARRANTYDATE",
+        "CONDITION",
+        "CONDITIONDATE",
+        "YTD_COST",
+        "LIFECYCLE_COST",
+        "CCTV_DATE",
+        "FLUSH_DATE",
+        "ROOT_DATE",
+        "MAINTENANCE_RESPONSIBILITY",
+        "OPERATIONAL_RESPONSIBILITY",
+        "SHAPE__Length"
+      ],
+      "geometryType": "esriGeometryPolyline",
+      "sampleGeometryTypes": [
+        "LineString",
+        "MultiLineString"
+      ],
+      "validatedViewport": [
+        -122.854,
+        49.18,
+        -122.842,
+        49.188
+      ],
+      "validatedFeatureCount": 240,
+      "allSelectedIdsAndFieldsRetained": true,
+      "fullInventoryStableAfterCapture": true,
+      "sourceRevisionStable": true,
+      "responsibilityFields": [
+        "OWNER",
+        "MAINTENANCE_RESPONSIBILITY",
+        "OPERATIONAL_RESPONSIBILITY"
+      ],
+      "sampleResponsibilityValues": {
+        "OWNER": [
+          "Private",
+          "Surrey"
+        ],
+        "MAINTENANCE_RESPONSIBILITY": [
+          "Engineering",
+          "None"
+        ],
+        "OPERATIONAL_RESPONSIBILITY": [
+          "Engineering",
+          "None"
+        ]
+      },
+      "bounds": [
+        -122.91453947035997,
+        49.00189739798851,
+        -122.67847530627294,
+        49.21693705054854
+      ],
+      "metadataReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0?f=json",
+        "bytes": 15921,
+        "sha256": "aae5462e2750990d51ab110b2d6f7f8ee4bd74665286bfbe2f89344400e20f40",
+        "cors": "*"
+      },
+      "itemReceipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/9a9e2f0b3bd24ccb8349e15734b41315?f=json",
+        "bytes": 2436,
+        "sha256": "22964152415ad7af4b24dba90eaa61c091ac9a5fab8c0ef7fb1ee5fabb85f71a",
+        "cors": "https://gostrogis.github.io"
+      },
+      "countReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+        "bytes": 15,
+        "sha256": "804ae036e725e609cedc0be18dccb3c4a814ca54733c4d97a0434616ffefc211",
+        "cors": "*"
+      },
+      "inventoryReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+        "bytes": 273976,
+        "sha256": "3891f4c6dd28ddb49b22c2d93e1ac75fab19ee1516caddec7e169814c7786d91",
+        "cors": "*"
+      },
+      "viewportInventoryReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-122.854%2C49.18%2C-122.842%2C49.188&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+        "bytes": 1422,
+        "sha256": "999dec87d501a2f88fba64d5f82e1b74610bddb1790daa8a56c28e497f8675e1",
+        "cors": "*"
+      },
+      "geometryReceipts": [
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=34175%2C46816%2C92%2C21085%2C10998%2C4855%2C3965%2C3713%2C6321%2C33027%2C8336%2C30889%2C39190%2C21331%2C36746%2C47374%2C28141%2C4758%2C21921%2C11350%2C22588%2C17662%2C10523%2C41907%2C25528%2C38847%2C41334%2C3438%2C46435%2C39365%2C40361%2C7142%2C10786%2C3135%2C5923%2C31854%2C3624%2C31201%2C29386%2C30079%2C5290%2C17192%2C16797%2C47371%2C45330%2C15234%2C31413%2C38403%2C29177%2C21360%2C38958%2C29306%2C18847%2C7878%2C6598%2C45785%2C36743%2C17802%2C22081%2C22528%2C39199%2C1821%2C5431%2C11359%2C17193%2C24378%2C6450%2C45156%2C4859%2C29665%2C10787%2C30091%2C39798%2C30383%2C31548%2C26685%2C39019%2C30266%2C4504%2C36958%2C46751%2C29387%2C47372%2C19440%2C8863%2C21896%2C42142%2C39557%2C5428%2C37734%2C40290%2C22368%2C22122%2C38770%2C4856%2C30326%2C14983%2C17831%2C40307%2C37651&outFields=OBJECTID%2CENABLED%2CMAIN_TYPE2%2CFACILITYID%2CLEGACYID%2CMAIN_SIZE%2CMAIN_SIZE_2%2CMATERIAL%2CMAIN_SHAPE%2CTREATMENT_TYPE%2CCORRUGATION_TYPE%2CREINFORCED%2CSTATUS%2CUP_ELEVATION%2CDOWN_ELEVATION%2CSLOPE%2CYR%2COWNER%2CPROJECT_NO%2CLOCATION%2CCOMMENTS%2CANCHORED%2CGASKETED%2CUP_NODE%2CDOWN_NODE%2CWARRANTYDATE%2CCONDITION%2CCONDITIONDATE%2CYTD_COST%2CLIFECYCLE_COST%2CCCTV_DATE%2CFLUSH_DATE%2CROOT_DATE%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 102735,
+          "sha256": "7e29a9267d224632b00776536a52c996639952734a48016ad88a6fa953a3530a",
+          "cors": "*"
+        },
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=16895%2C9665%2C23751%2C39403%2C14691%2C21215%2C38570%2C3138%2C4538%2C21850%2C47375%2C30555%2C6931%2C90%2C5663%2C42145%2C38956%2C22377%2C38917%2C5429%2C16982%2C30381%2C46342%2C39063%2C21313%2C38971%2C1545%2C41333%2C19060%2C31208%2C16796%2C39518%2C23182%2C14692%2C31054%2C47370%2C45329%2C36750%2C46829%2C13344%2C45778%2C18256%2C16976%2C5664%2C44602%2C36744%2C10521%2C10527%2C22529%2C14417%2C35671%2C23694%2C38891%2C16292%2C36575%2C4098%2C1891%2C15313%2C42612%2C26379%2C18917%2C5921%2C2043%2C39323%2C41825%2C36747%2C9926%2C9571%2C22730%2C1888%2C2429%2C44762%2C29757%2C19535%2C22369%2C39054%2C978%2C38897%2C1284%2C23706%2C22083%2C42141%2C15560%2C44110%2C13516%2C7093%2C29646%2C18308%2C47104%2C18362%2C30362%2C19653%2C39218%2C40360%2C40306%2C16894%2C36344%2C44763%2C36748%2C31246&outFields=OBJECTID%2CENABLED%2CMAIN_TYPE2%2CFACILITYID%2CLEGACYID%2CMAIN_SIZE%2CMAIN_SIZE_2%2CMATERIAL%2CMAIN_SHAPE%2CTREATMENT_TYPE%2CCORRUGATION_TYPE%2CREINFORCED%2CSTATUS%2CUP_ELEVATION%2CDOWN_ELEVATION%2CSLOPE%2CYR%2COWNER%2CPROJECT_NO%2CLOCATION%2CCOMMENTS%2CANCHORED%2CGASKETED%2CUP_NODE%2CDOWN_NODE%2CWARRANTYDATE%2CCONDITION%2CCONDITIONDATE%2CYTD_COST%2CLIFECYCLE_COST%2CCCTV_DATE%2CFLUSH_DATE%2CROOT_DATE%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 102527,
+          "sha256": "f7b94e507cfc9772869fe98fb496bcbe7d5a4df8af36961bfc1eb53bd605def1",
+          "cors": "*"
+        },
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=41205%2C2430%2C23180%2C19287%2C19536%2C36742%2C42730%2C91%2C13473%2C10525%2C1820%2C5384%2C40363%2C4505%2C4837%2C5430%2C39559%2C10788%2C41428%2C4534%2C39519%2C36957%2C17140%2C1886%2C19221%2C38076%2C46706%2C2836%2C36745%2C8862%2C47373%2C6243%2C14223%2C32305%2C2699%2C20601%2C38362%2C30788%2C39493%2C3689&outFields=OBJECTID%2CENABLED%2CMAIN_TYPE2%2CFACILITYID%2CLEGACYID%2CMAIN_SIZE%2CMAIN_SIZE_2%2CMATERIAL%2CMAIN_SHAPE%2CTREATMENT_TYPE%2CCORRUGATION_TYPE%2CREINFORCED%2CSTATUS%2CUP_ELEVATION%2CDOWN_ELEVATION%2CSLOPE%2CYR%2COWNER%2CPROJECT_NO%2CLOCATION%2CCOMMENTS%2CANCHORED%2CGASKETED%2CUP_NODE%2CDOWN_NODE%2CWARRANTYDATE%2CCONDITION%2CCONDITIONDATE%2CYTD_COST%2CLIFECYCLE_COST%2CCCTV_DATE%2CFLUSH_DATE%2CROOT_DATE%2CMAINTENANCE_RESPONSIBILITY%2COPERATIONAL_RESPONSIBILITY%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 41424,
+          "sha256": "a68b213c7bfd0c61a8402f8066b51dacd0273a2fc52a9ae1f0f24e4b8dea1c44",
+          "cors": "*"
+        }
+      ],
+      "extentReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Drainage%20Mains/FeatureServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+        "bytes": 171,
+        "sha256": "a22fc08b2047b0b2cf9109e10872843c9710c2f9cc8848753a7143f21d7d7032",
+        "cors": "*"
+      },
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": "",
+          "required": true
+        },
+        {
+          "name": "ENABLED",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "ENABLED",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAIN_TYPE2",
+          "type": "esriFieldTypeString",
+          "alias": "MAIN_TYPE2",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "FACILITYID",
+          "type": "esriFieldTypeString",
+          "alias": "FACILITYID",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "LEGACYID",
+          "type": "esriFieldTypeString",
+          "alias": "LEGACYID",
+          "sqlType": "sqlTypeOther",
+          "length": 10,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAIN_SIZE",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "MAIN_SIZE",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAIN_SIZE_2",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "MAIN_SIZE_2",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MATERIAL",
+          "type": "esriFieldTypeString",
+          "alias": "MATERIAL",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "MAIN_SHAPE",
+          "type": "esriFieldTypeString",
+          "alias": "MAIN_SHAPE",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "TREATMENT_TYPE",
+          "type": "esriFieldTypeString",
+          "alias": "TREATMENT_TYPE",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "CORRUGATION_TYPE",
+          "type": "esriFieldTypeString",
+          "alias": "CORRUGATION_TYPE",
+          "sqlType": "sqlTypeOther",
+          "length": 40,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "REINFORCED",
+          "type": "esriFieldTypeString",
+          "alias": "REINFORCED",
+          "sqlType": "sqlTypeOther",
+          "length": 3,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "STATUS",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "UP_ELEVATION",
+          "type": "esriFieldTypeDouble",
+          "alias": "UP_ELEVATION",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "DOWN_ELEVATION",
+          "type": "esriFieldTypeDouble",
+          "alias": "DOWN_ELEVATION",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SLOPE",
+          "type": "esriFieldTypeDouble",
+          "alias": "SLOPE",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "YR",
+          "type": "esriFieldTypeDouble",
+          "alias": "YR",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "OWNER",
+          "type": "esriFieldTypeString",
+          "alias": "OWNER",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "PROJECT_NO",
+          "type": "esriFieldTypeString",
+          "alias": "PROJECT_NO",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "LOCATION",
+          "type": "esriFieldTypeString",
+          "alias": "LOCATION",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "COMMENTS",
+          "type": "esriFieldTypeString",
+          "alias": "COMMENTS",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "ANCHORED",
+          "type": "esriFieldTypeString",
+          "alias": "ANCHORED",
+          "sqlType": "sqlTypeOther",
+          "length": 3,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "GASKETED",
+          "type": "esriFieldTypeString",
+          "alias": "GASKETED",
+          "sqlType": "sqlTypeOther",
+          "length": 3,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "UP_NODE",
+          "type": "esriFieldTypeString",
+          "alias": "UP_NODE",
+          "sqlType": "sqlTypeOther",
+          "length": 12,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "DOWN_NODE",
+          "type": "esriFieldTypeString",
+          "alias": "DOWN_NODE",
+          "sqlType": "sqlTypeOther",
+          "length": 12,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "WARRANTYDATE",
+          "type": "esriFieldTypeDate",
+          "alias": "WARRANTYDATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": "",
+          "precision": 1
+        },
+        {
+          "name": "CONDITION",
+          "type": "esriFieldTypeString",
+          "alias": "CONDITION",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "CONDITIONDATE",
+          "type": "esriFieldTypeDate",
+          "alias": "CONDITIONDATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": "",
+          "precision": 1
+        },
+        {
+          "name": "YTD_COST",
+          "type": "esriFieldTypeDouble",
+          "alias": "YTD_COST",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "LIFECYCLE_COST",
+          "type": "esriFieldTypeDouble",
+          "alias": "LIFECYCLE_COST",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "CCTV_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "CCTV_DATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": "",
+          "precision": 1
+        },
+        {
+          "name": "FLUSH_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "FLUSH_DATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": "",
+          "precision": 1
+        },
+        {
+          "name": "ROOT_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "ROOT_DATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": "",
+          "precision": 1
+        },
+        {
+          "name": "MAINTENANCE_RESPONSIBILITY",
+          "type": "esriFieldTypeString",
+          "alias": "MAINTENANCE_RESPONSIBILITY",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "OPERATIONAL_RESPONSIBILITY",
+          "type": "esriFieldTypeString",
+          "alias": "OPERATIONAL_RESPONSIBILITY",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SHAPE__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "productionLoaderCheck": {
+        "checkedAt": "2026-10-25T16:48:55.906Z",
+        "scope": "Complete selected viewport",
+        "featureCount": 240,
+        "missingGeometry": 0,
+        "requests": 7,
+        "totalBytes": 281372,
+        "maxResponseBytes": 104821,
+        "allRequestedAttributes": true,
+        "closedPolygonRings": false
+      }
+    },
+    {
+      "id": "bc-surrey-water-service-areas-live",
+      "endpoint": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Service%20Areas/FeatureServer/0",
+      "checkedAt": "2026-10-25T16:47:44.110214Z",
+      "sourceUpdatedAt": "2026-10-01T19:16:52.125000Z",
+      "publisherItemId": "c520c8f0cc8d47f2b121819f0b4ea1ce",
+      "publisherOwner": "SurreyGIS",
+      "sourceFeatureCount": 30,
+      "uniqueInventoryCount": 30,
+      "allPublishedFields": [
+        "OBJECTID",
+        "HGL",
+        "NAME",
+        "PRESSURE_ZONE_STATUS",
+        "SERVICE_AREA",
+        "SHAPE__Area",
+        "SHAPE__Length"
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryTypes": [
+        "Polygon"
+      ],
+      "validatedViewport": [
+        -122.854,
+        49.18,
+        -122.842,
+        49.188
+      ],
+      "validatedFeatureCount": 1,
+      "allSelectedIdsAndFieldsRetained": true,
+      "fullInventoryStableAfterCapture": true,
+      "sourceRevisionStable": true,
+      "responsibilityFields": [],
+      "sampleResponsibilityValues": {},
+      "bounds": [
+        -122.92076267429555,
+        49.00183497692658,
+        -122.67873025515954,
+        49.218031706131434
+      ],
+      "metadataReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Service%20Areas/FeatureServer/0?f=json",
+        "bytes": 10604,
+        "sha256": "7136e07ee46ad01f5339f065034793e0a2d4bb7a02e0d0c07a383f49d868fbd7",
+        "cors": "*"
+      },
+      "itemReceipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/c520c8f0cc8d47f2b121819f0b4ea1ce?f=json",
+        "bytes": 2506,
+        "sha256": "332ace9a6081b1a945bb55cb6741f9ef27c53db37f615112aae49a6e522c0186",
+        "cors": "https://gostrogis.github.io"
+      },
+      "countReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Service%20Areas/FeatureServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+        "bytes": 12,
+        "sha256": "84f3f23634eb171f98aad6eb14fca27f32071db5897dc68835388f9bf5230df7",
+        "cors": "*"
+      },
+      "inventoryReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Service%20Areas/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+        "bytes": 129,
+        "sha256": "b77b750696b767d640e6b83298a2e3f6f2b2664d171371073abe64eca5169547",
+        "cors": "*"
+      },
+      "viewportInventoryReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Service%20Areas/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-122.854%2C49.18%2C-122.842%2C49.188&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+        "bytes": 49,
+        "sha256": "6e0458c6ab9d4f16022914670685fe373a7bf48621da7efc24181e0f2152f6d6",
+        "cors": "*"
+      },
+      "geometryReceipts": [
+        {
+          "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Service%20Areas/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=17&outFields=OBJECTID%2CHGL%2CNAME%2CPRESSURE_ZONE_STATUS%2CSERVICE_AREA%2CSHAPE__Area%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+          "bytes": 73980,
+          "sha256": "c315ebc066b3d9fe06ceba889da0f60d713a363d76b49cc1504253061097417d",
+          "cors": "*"
+        }
+      ],
+      "extentReceipt": {
+        "url": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/arcgis/rest/services/Water%20Service%20Areas/FeatureServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+        "bytes": 171,
+        "sha256": "6f8c735b2bc03d36758d23ea91b4104deb8086f1afd89c3b52f0621f6b14365b",
+        "cors": "*"
+      },
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": "",
+          "required": true
+        },
+        {
+          "name": "HGL",
+          "type": "esriFieldTypeInteger",
+          "alias": "HGL",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "NAME",
+          "type": "esriFieldTypeString",
+          "alias": "NAME",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "PRESSURE_ZONE_STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "PRESSURE_ZONE_STATUS",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SERVICE_AREA",
+          "type": "esriFieldTypeString",
+          "alias": "SERVICE_AREA",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": ""
+        },
+        {
+          "name": "SHAPE__Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE__Area",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "SHAPE__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "productionLoaderCheck": {
+        "checkedAt": "2026-10-25T16:48:56.982Z",
+        "scope": "Complete source polygon extent",
+        "featureCount": 30,
+        "missingGeometry": 0,
+        "requests": 5,
+        "totalBytes": 479947,
+        "maxResponseBytes": 458485,
+        "allRequestedAttributes": true,
+        "closedPolygonRings": true
+      }
+    }
+  ],
+  "dailyCheckerValidation": {
+    "checkedAt": "2026-10-25T16:51:09.690Z",
+    "results": [
+      {
+        "id": "bc-surrey-water-mains-live",
+        "checkedAt": "2026-10-25T16:51:09.690Z",
+        "sourceUpdatedAt": "2026-10-01T19:13:19.901Z",
+        "sourceRecordCount": 30952,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T16:51:09.690Z"
+      },
+      {
+        "id": "bc-surrey-sanitary-mains-live",
+        "checkedAt": "2026-10-25T16:51:09.690Z",
+        "sourceUpdatedAt": "2026-10-01T18:12:26.774Z",
+        "sourceRecordCount": 34577,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T16:51:09.690Z"
+      },
+      {
+        "id": "bc-surrey-drainage-mains-live",
+        "checkedAt": "2026-10-25T16:51:09.690Z",
+        "sourceUpdatedAt": "2026-08-05T15:48:51.031Z",
+        "sourceRecordCount": 47506,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T16:51:09.690Z"
+      },
+      {
+        "id": "bc-surrey-water-service-areas-live",
+        "checkedAt": "2026-10-25T16:51:09.690Z",
+        "sourceUpdatedAt": "2026-10-01T19:16:52.125Z",
+        "sourceRecordCount": 30,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T16:51:09.690Z"
+      }
+    ],
+    "checker": "Existing scripts/check-map-services.mjs with only the proposed native-line loader extension; isolated catalogue of four new sources."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-10-25T07:52:15.139603+00:00",
+  "mtbs": {
+    "sourceUrl": "https://data.fs.usda.gov/geodata/edw/datasets.php?xmlKeyword=MTBS",
+    "endpoint": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MTBS_01/MapServer/63",
+    "recordCount": 30932,
+    "yearRange": [
+      1984,
+      2026
+    ],
+    "publicationDate": "2026-10-18",
+    "accessConstraints": "None",
+    "useConstraints": "There are no restrictions on use, except for reasonable and proper acknowledgement of information sources.",
+    "licenseSource": "https://data.fs.usda.gov/geodata/edw/edw_resources/meta/S_USA.MTBS_BURN_AREA_BOUNDARY.xml",
+    "renderTest": {
+      "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MTBS_01/MapServer/export",
+      "layers": "show:63",
+      "bbox4326": [
+        -121.6,
+        39.6,
+        -120.8,
+        40.2
+      ],
+      "imageSR": 3857,
+      "width": 512,
+      "height": 512,
+      "pngBytes": 40934,
+      "nontransparentPixels": 35740,
+      "visuallyVerified": true
+    }
+  },
+  "wfigs": {
+    "endpoint": "https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Interagency_Perimeters_Current/FeatureServer/0",
+    "retrievedAt": "2026-10-25T07:50:16.940Z",
+    "sourceUpdatedAt": "2026-10-25T07:28:05.000Z",
+    "recordCount": 105,
+    "requestedObjectIds": 105,
+    "returnedObjectIds": 105,
+    "uniqueIRWINIDs": 105,
+    "incidentTypes": {
+      "WF": 99,
+      "CX": 1,
+      "RX": 5
+    },
+    "bounds": [
+      -143.06649,
+      28.91716,
+      -71.0379,
+      63.40128
+    ],
+    "snapshotHash": "afcc9cb6e4ddf070053740ae3513276af51de5813328d13ce67eeb9311446d0b",
+    "snapshotBytes": 2171070,
+    "licenseSource": "https://www.arcgis.com/home/item.html?id=d1c32af3212341869b3c810f1a215824",
+    "notes": "One-time full published inventory validation. No archived geometry is registered as a current map. NIFC item terms are a use/liability disclaimer, not a Creative Commons declaration.",
+    "inventoryRecheckMatched": true
+  }
+}

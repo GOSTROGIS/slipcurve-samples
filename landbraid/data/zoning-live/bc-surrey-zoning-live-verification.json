@@ -1,0 +1,86 @@
+{
+  "id": "bc-surrey-zoning-live",
+  "endpoint": "https://services5.arcgis.com/YRpe0VKTJytZSSIB/ArcGIS/rest/services/Zoning%20%20Boundaries/FeatureServer/0",
+  "checkedAt": "2026-10-25T11:34:20.666562+00:00",
+  "sourceFeatureCount": 4245,
+  "verifiedPolygonCount": 4244,
+  "uniqueObjectIds": 4245,
+  "objectIdField": "OBJECTID",
+  "nativeSpatialReference": {
+    "wkt": "PROJCS[\"NAD_1983_UTM_Zone_10N\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-123.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+    "wkt2": "PROJCS[\"NAD_1983_UTM_Zone_10N\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-123.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",26910]]"
+  },
+  "requestedOutputCRS": "EPSG:4326",
+  "geometryTypes": {
+    "Polygon": 4235,
+    "MultiPolygon": 9
+  },
+  "bounds": [
+    -122.9200132735,
+    49.0020949181663,
+    -122.67912504703,
+    49.2178576054007
+  ],
+  "verticesChecked": 122441,
+  "responseBytesChecked": 5973999,
+  "missingGeometryCount": 1,
+  "sourceMissingGeometryRecords": [
+    {
+      "objectId": 2551,
+      "publishedAttributes": {
+        "OBJECTID": 2551,
+        "ZONING_TEXT": "CD",
+        "ZONING": "Comprehensive Development Zone",
+        "BY_LAW_01": "B/L 19157",
+        "BY_LAW_02": null,
+        "BY_LAW_03": null,
+        "BY_LAW_04": null,
+        "LOT_TYPE": null,
+        "WEBLINK": "https://cosmos.surrey.ca/geo_ref/Images/Zoning/BYL_Zoning_12000.pdf#nameddest=CD"
+      },
+      "geometry": null
+    }
+  ],
+  "fieldNames": [
+    "OBJECTID",
+    "ZONING_TEXT",
+    "ZONING",
+    "BY_LAW_01",
+    "BY_LAW_02",
+    "BY_LAW_03",
+    "BY_LAW_04",
+    "LOT_TYPE",
+    "WEBLINK"
+  ],
+  "nullOrEmptyAttributeCounts": {
+    "BY_LAW_02": 4232,
+    "BY_LAW_03": 4244,
+    "BY_LAW_04": 4244,
+    "LOT_TYPE": 4244,
+    "BY_LAW_01": 2999
+  },
+  "examplePublishedAttributes": {
+    "OBJECTID": 1,
+    "ZONING_TEXT": "CD",
+    "ZONING": "Comprehensive Development Zone",
+    "BY_LAW_01": "B/L 20656",
+    "BY_LAW_02": null,
+    "BY_LAW_03": null,
+    "BY_LAW_04": null,
+    "LOT_TYPE": null,
+    "WEBLINK": "https://cosmos.surrey.ca/geo_ref/Images/Zoning/BYL_Zoning_12000.pdf#nameddest=CD"
+  },
+  "metadataSha256": "addcd6c4b90dfc321060c2079b44bccaf266060f818a056bd5b3de122c1e8311",
+  "sortedObjectIdsSha256": "ea44e58261e8a4fdd7fdc38f051bf4d3152a9aca6afb29234b0a91b61ac7f0d0",
+  "batchResponseHashesSha256": "8ac3cafa412e876bd20ad58c6c2b918c95686ec6bc63e89dcf239492e6e8e59d",
+  "editingInfo": {
+    "lastEditDate": 1790884970783,
+    "schemaLastEditDate": 1790884961526,
+    "dataLastEditDate": 1790884970783
+  },
+  "responseHeaders": {
+    "Access-Control-Allow-Origin": "*",
+    "Last-Modified": "Thu, 01 Oct 2026 20:02:50 GMT"
+  },
+  "method": "All published IDs queried in batches of 100; exact inventory/count before and after; every returned polygon part/ring/vertex checked, no geometry rounding/simplification requested; full requested attributes retained. Only this compact report is saved, no polygon files."
+}

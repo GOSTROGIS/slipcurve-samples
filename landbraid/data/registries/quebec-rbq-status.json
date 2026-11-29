@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "quebec-rbq",
+  "sourceUrl": "https://www.donneesquebec.ca/recherche/dataset/licencesactives",
+  "sourceEdition": {
+    "resourceId": "32f6ec46-85fd-45e9-945b-965d9235840a",
+    "resourceModifiedAt": "2026-10-29T07:00:15.399198",
+    "metadataModifiedAt": "2026-10-29T07:20:18.059682",
+    "dateBasis": "Publisher timestamp retained as supplied, without a time-zone offset",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "scope": {
+    "licensingJurisdiction": "CA-QC",
+    "licenceType": "Entrepreneur",
+    "publishedStatus": "Active",
+    "excludedLicenceType": "Constructeur-proprietaire",
+    "geometry": null,
+    "description": "RBQ entrepreneur licence IDs, not distinct companies; licence categories do not establish a subcontracting relationship."
+  },
+  "scopeCounts": {
+    "licences": 53458,
+    "rows": 927645
+  },
+  "publicFieldCount": 24,
+  "fields": [
+    "Numero de licence",
+    "Statut de la licence",
+    "Type de licence",
+    "Date de delivrance",
+    "Restriction",
+    "Date de debut de la restriction",
+    "Date de fin de la restriction",
+    "Association ou compagnie fournissant le cautionnement",
+    "Montant de la caution",
+    "Date du paiement annuel",
+    "Mandataire",
+    "Courriel",
+    "Adresse",
+    "NEQ",
+    "Nom de l'intervenant",
+    "Numero de telephone",
+    "Municipalite",
+    "Statut juridique",
+    "Code de region administrative",
+    "Region administrative",
+    "Nombre de sous-categorie autorisees",
+    "Categorie",
+    "Sous-categories",
+    "Autre nom"
+  ],
+  "checkedAt": "2026-10-29T19:08:20.971Z",
+  "attribution": "Régie du bâtiment du Québec — Liste des licences actives, Données Québec; CC BY 4.0",
+  "limitations": [
+    "The API is not transactional. Source metadata and matching counts are compared before and after each operation; an edit preserving both can remain undetected.",
+    "No coordinates or websites are supplied. No bulk registry has been imported."
+  ],
+  "status": "ok",
+  "lastSuccessfulCheck": "2026-10-29T19:08:20.971Z",
+  "lastGoodPreserved": true
+}

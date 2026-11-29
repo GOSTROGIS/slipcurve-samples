@@ -1,0 +1,74 @@
+{
+  "id": "on-ottawa-zoning-2026-live",
+  "endpoint": "https://maps.ottawa.ca/arcgis/rest/services/Zoning_Bylaw_2026_50/MapServer/5",
+  "checkedAt": "2026-10-25T11:30:07.137003+00:00",
+  "sourceFeatureCount": 14855,
+  "verifiedPolygonCount": 14855,
+  "uniqueObjectIds": 14855,
+  "objectIdField": "OBJECTID",
+  "nativeSpatialReference": {
+    "wkt": "PROJCS[\"City of Ottawa\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-76.5],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+  },
+  "requestedOutputCRS": "EPSG:4326",
+  "geometryTypes": {
+    "Polygon": 14852,
+    "MultiPolygon": 3
+  },
+  "bounds": [
+    -76.35558823372763,
+    44.962319939422336,
+    -75.24658120687215,
+    45.533804185038
+  ],
+  "verticesChecked": 833977,
+  "responseBytesChecked": 45000301,
+  "missingGeometryCount": 0,
+  "fieldNames": [
+    "OBJECTID",
+    "ZNUID",
+    "Z_SUBZONES2",
+    "ZN_CODE2",
+    "HEXCODE",
+    "ZNAME_EN",
+    "ZNAME_FR",
+    "URL_EN",
+    "URL_FR",
+    "GLOBALID",
+    "GEN_HEIGHT",
+    "ZGROUP_EN",
+    "ZGROUP_FR",
+    "UNIQUE_ID",
+    "SHAPE.AREA",
+    "SHAPE.LEN"
+  ],
+  "nullOrEmptyAttributeCounts": {
+    "GEN_HEIGHT": 14851
+  },
+  "examplePublishedAttributes": {
+    "OBJECTID": 1,
+    "ZNUID": "ZN00001294",
+    "Z_SUBZONES2": "DR1",
+    "ZN_CODE2": "DR1",
+    "HEXCODE": "#D69DBC",
+    "ZNAME_EN": "Development Reserve Zone",
+    "ZNAME_FR": "Zone de réserve d’aménagement",
+    "URL_EN": "https://ottawa.ca/en/living-ottawa/laws-licences-and-permits/laws/laws-z/part-14-greenbelt-reserve-and-protection-zones",
+    "URL_FR": "https://ottawa.ca/fr/vivre-ottawa/reglements-licences-et-permis/reglements/reglements-z/partie-14-zones-de-la-ceinture-de-verdure-de-reserves-et-de-protection",
+    "GLOBALID": "{F58B6014-6112-440C-A4B1-87C102F2981E}",
+    "GEN_HEIGHT": null,
+    "ZGROUP_EN": "Greenbelt, Reserve and Protection Zones",
+    "ZGROUP_FR": "Zones de la Ceinture de verdure, de réserves et de protection",
+    "UNIQUE_ID": "0",
+    "SHAPE.AREA": 36572.87212541,
+    "SHAPE.LEN": 857.1936951583101
+  },
+  "metadataSha256": "2e109bcc522153ea38be54c692e492600019c620c6be37f9f81de6b076b97ccb",
+  "sortedObjectIdsSha256": "9c60699618b641498be1be63a90e054b6c26d46153605bc1ffd15c77915fa502",
+  "batchResponseHashesSha256": "bb96ad255b7430f15300334c7ef80805a930186550dcc01694761e92f5155b61",
+  "editingInfo": null,
+  "responseHeaders": {
+    "Access-Control-Allow-Origin": null,
+    "Last-Modified": null
+  },
+  "method": "All published IDs queried in batches of 100; exact inventory/count before and after; every returned polygon part/ring/vertex checked, no geometry rounding/simplification requested; full requested attributes retained. Only this compact report is saved, no polygon files."
+}

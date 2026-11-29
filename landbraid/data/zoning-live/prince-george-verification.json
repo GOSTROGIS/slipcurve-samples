@@ -1,0 +1,4028 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-25T22:54:27.722054+00:00",
+  "baseCommit": "d675d0951380c2b1d2fb3d52936ec9f536892a63",
+  "authoredCatalogueFragmentsChecked": 53,
+  "duplicateSourceMatches": [],
+  "id": "bc-prince-george-zoning-live",
+  "item": {
+    "id": "db3675a3b2884f0d9e57375200f689c4",
+    "owner": "opendatapg_cityofpg",
+    "ownerId": "22f71a7bd9a64b22b270bd9a3610fc23",
+    "orgId": "CnkB6jCzAsyli34z",
+    "created": 1454979137000,
+    "modified": 1643045517000,
+    "guid": null,
+    "name": null,
+    "title": "Zoning Bylaw 7850 Code",
+    "type": "Feature Service",
+    "typeKeywords": [
+      "ArcGIS Server",
+      "Data",
+      "Feature Access",
+      "Feature Service",
+      "Service"
+    ],
+    "description": "Individual Use Zones as outlined in Bylaw 7850.  Adopted April 30th, 2007",
+    "tags": [
+      "zoning",
+      "7850",
+      "code",
+      "bylaw",
+      "landuse",
+      "land use",
+      "Land use"
+    ],
+    "snippet": "Zoning Bylaw 7850 areas by code",
+    "thumbnail": "thumbnail/zoning.png",
+    "documentation": null,
+    "extent": [
+      [
+        -122.9,
+        53.812
+      ],
+      [
+        -122.603,
+        54.042
+      ]
+    ],
+    "categories": [],
+    "spatialReference": null,
+    "accessInformation": "City of Prince George",
+    "classification": null,
+    "licenseInfo": "<a href='https://pgmapinfo.princegeorge.ca/opendata/CityofPrinceGeorge_Open_Government_License_Open_Data.pdf' rel='nofollow ugc'>Open Government License – City of Prince George</a>",
+    "culture": "en-us",
+    "properties": null,
+    "advancedSettings": null,
+    "url": "https://services2.arcgis.com/CnkB6jCzAsyli34z/arcgis/rest/services/OpenData_OCPLanduse/FeatureServer/31",
+    "proxyFilter": null,
+    "access": "public",
+    "size": 101,
+    "subInfo": 0,
+    "appCategories": [],
+    "industries": [],
+    "languages": [],
+    "largeThumbnail": null,
+    "banner": null,
+    "screenshots": [],
+    "listed": false,
+    "commentsEnabled": true,
+    "numComments": 0,
+    "numRatings": 0,
+    "avgRating": 0,
+    "numViews": 5870,
+    "scoreCompleteness": 85,
+    "groupDesignations": null,
+    "apiToken1ExpirationDate": -1,
+    "apiToken2ExpirationDate": -1,
+    "lastViewed": 1792965600000
+  },
+  "layerSchema": {
+    "currentVersion": 12,
+    "id": 31,
+    "name": "Bylaw 7850 Code",
+    "type": "Feature Layer",
+    "serviceItemId": "ee4f01ead59e430cb0b441474e1a5564",
+    "cacheMaxAge": 3600,
+    "displayField": "ZONECODE",
+    "description": "Individual Use Zones as outlined in Bylaw 7850.  Adopted April 30th, 2007",
+    "copyrightText": "",
+    "defaultVisibility": false,
+    "editFieldsInfo": {
+      "creationDateField": "created_date",
+      "creatorField": "created_user",
+      "editDateField": "last_edited_date",
+      "editorField": "last_edited_user"
+    },
+    "editingInfo": {
+      "lastEditDate": 1792033585300,
+      "schemaLastEditDate": 1792033585300,
+      "dataLastEditDate": 1792033585300
+    },
+    "relationships": [],
+    "isDataVersioned": false,
+    "hasContingentValuesDefinition": false,
+    "supportsAppend": true,
+    "supportsCalculate": true,
+    "supportsASyncCalculate": true,
+    "supportsTruncate": false,
+    "supportsAttachmentsByUploadId": true,
+    "supportsAttachmentsResizing": true,
+    "supportsRollbackOnFailureParameter": true,
+    "supportsStatistics": true,
+    "supportsExceedsLimitStatistics": true,
+    "supportsAdvancedQueries": true,
+    "supportsValidateSql": true,
+    "supportsCoordinatesQuantization": true,
+    "supportsLayerOverrides": true,
+    "supportsTilesAndBasicQueriesMode": true,
+    "supportsFieldDescriptionProperty": true,
+    "supportsQuantizationEditMode": true,
+    "supportsColumnStoreIndex": true,
+    "supportsApplyEditsWithGlobalIds": true,
+    "supportsMultiScaleGeometry": true,
+    "supportsReturningQueryGeometry": true,
+    "enableNullGeometry": false,
+    "hasGeometryProperties": true,
+    "geometryProperties": {
+      "shapeAreaFieldName": "Shape__Area",
+      "shapeLengthFieldName": "Shape__Length",
+      "units": "esriMeters"
+    },
+    "advancedQueryCapabilities": {
+      "supportsPagination": true,
+      "supportsPaginationOnAggregatedQueries": true,
+      "supportsQueryRelatedPagination": true,
+      "supportsQueryWithDistance": true,
+      "supportsOutDistance": true,
+      "supportsReturningQueryExtent": true,
+      "supportsStatistics": true,
+      "supportsOrderBy": true,
+      "supportsDistinct": true,
+      "supportsQueryWithResultType": true,
+      "supportsSqlExpression": true,
+      "supportsTimeRelation": true,
+      "supportsAdvancedQueryRelated": true,
+      "supportsCountDistinct": true,
+      "supportsPercentileStatistics": true,
+      "supportsApproxPercentileStatistics": true,
+      "supportsSpatialAggregationStatistics": true,
+      "supportsTrueCurve": true,
+      "supportedSpatialAggregationStatistics": [
+        "EnvelopeAggregate",
+        "CentroidAggregate",
+        "ConvexHullAggregate"
+      ],
+      "supportsLod": true,
+      "supportsQueryWithLodSR": false,
+      "supportedLodTypes": [
+        "geohash"
+      ],
+      "supportsReturningGeometryCentroid": true,
+      "supportsReturningGeometryEnvelope": true,
+      "supportsReturningGeometryProperties": true,
+      "supportsQueryWithDatumTransformation": true,
+      "supportsCurrentUserQueries": true,
+      "supportsHavingClause": true,
+      "supportsOutFieldSQLExpression": true,
+      "supportsMaxRecordCountFactor": true,
+      "supportsTopFeaturesQuery": true,
+      "supportsDisjointSpatialRel": true,
+      "supportsQueryWithCacheHint": true,
+      "supportedOperationsWithCacheHint": [
+        "query",
+        "queryTopFilter",
+        "queryAnalytics",
+        "queryAttachments",
+        "queryRelated",
+        "queryBins",
+        "queryPivot"
+      ],
+      "supportsQueryAnalytic": true,
+      "supportsQueryPivot": true,
+      "supportsQueryBins": true,
+      "supportsDefaultSR": true,
+      "supportsTranslations": false,
+      "supportsAggIds": true,
+      "supportsQueryWithCollation": true,
+      "supportsISODOW": true,
+      "supportsISOWeek": true,
+      "supportsFullTextSearch": true,
+      "fullTextSearchCapabilities": {
+        "supportsAccentSensitivity": true,
+        "supportsStopWords": true,
+        "supportsSearchOperator": true,
+        "supportsOperator": true
+      }
+    },
+    "advancedQueryAnalyticCapabilities": {
+      "supportsLinearRegression": true,
+      "supportsTrendlineRegression": true,
+      "supportsAsync": true,
+      "supportsPercentileAnalytic": true
+    },
+    "queryBinsCapabilities": {
+      "supportsAsync": true,
+      "supportsAutoIntervalBin": true,
+      "supportsFixedIntervalBin": true,
+      "supportsFixedBoundariesBin": true,
+      "supportsDateBin": true,
+      "supportsClassificationBin": true,
+      "supportsStackBy": true,
+      "supportsSplitBy": true,
+      "supportsFirstDayOfWeek": true,
+      "supportsSnapToData": true,
+      "supportsReturnFullIntervalBin": true,
+      "supportsReturnStackValueRange": true,
+      "supportsNormalization": true,
+      "supportedStatisticTypes": [
+        "COUNT",
+        "SUM",
+        "AVG",
+        "VAR",
+        "STDDEV",
+        "MIN",
+        "MAX",
+        "PERCENTILE_CONT",
+        "PERCENTILE_DISC",
+        "APPROX_PERCENTILE_CONT",
+        "APPROX_PERCENTILE_DISC",
+        "CentroidAggregate",
+        "EnvelopeAggregate",
+        "ConvexHullAggregate"
+      ],
+      "supportedNormalizationTypes": [
+        "boxCox",
+        "field",
+        "inverse",
+        "log",
+        "naturalLog",
+        "percentOfTotal",
+        "squareRoot"
+      ]
+    },
+    "supportedOperationsWithCollation": "query,addField,updateField",
+    "advancedEditingCapabilities": {
+      "supportedSqlFormatsInCalculate": [
+        "standard"
+      ],
+      "supportsAsyncApplyEdits": true,
+      "supportsReturnEditResults": true,
+      "supportsApplyEditsbyUploadID": true,
+      "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+      "supportsTranslation": false,
+      "supportsMaxTranslations": 10
+    },
+    "infoInEstimates": [
+      "extent",
+      "count"
+    ],
+    "useStandardizedQueries": true,
+    "geometryType": "esriGeometryPolygon",
+    "minScale": 0,
+    "maxScale": 0,
+    "extent": {
+      "xmin": 506599.1701509999,
+      "ymin": 5962705.090468999,
+      "xmax": 525990.207401,
+      "ymax": 5988176.350468999,
+      "spatialReference": {
+        "wkid": 26910,
+        "latestWkid": 26910
+      }
+    },
+    "spatialReference": {
+      "wkid": 26910,
+      "latestWkid": 26910
+    },
+    "drawingInfo": {
+      "renderer": {
+        "type": "simple",
+        "symbol": {
+          "type": "esriSFS",
+          "style": "esriSFSSolid",
+          "color": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "outline": {
+            "type": "esriSLS",
+            "style": "esriSLSSolid",
+            "color": [
+              115,
+              0,
+              0,
+              255
+            ],
+            "width": 3
+          }
+        },
+        "label": "Bylaw 7850"
+      },
+      "scaleSymbols": true,
+      "transparency": 0,
+      "labelingInfo": [
+        {
+          "labelExpression": "[ZONECODE]",
+          "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+          "multiPart": "labelLargest",
+          "allowOverrun": false,
+          "deconflictionStrategy": "dynamicNeverRemove",
+          "repeatLabel": false,
+          "useClippedGeometry": false,
+          "stackLabel": true,
+          "stackAlignment": "dynamic",
+          "removeDuplicates": "none",
+          "stackRowLength": 24,
+          "useCodedValues": false,
+          "maxScale": 0,
+          "minScale": 35000,
+          "name": "Default",
+          "priority": 39,
+          "symbol": {
+            "type": "esriTS",
+            "color": [
+              115,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": null,
+            "borderLineColor": null,
+            "borderLineSize": null,
+            "verticalAlignment": "bottom",
+            "horizontalAlignment": "center",
+            "rightToLeft": false,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0,
+            "kerning": true,
+            "haloColor": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "haloSize": 1,
+            "font": {
+              "family": "Calibri",
+              "size": 9,
+              "style": "normal",
+              "weight": "normal",
+              "decoration": "none"
+            }
+          }
+        }
+      ]
+    },
+    "allowGeometryUpdates": true,
+    "trueCurveSupportMode": "OGC",
+    "supportedCurveTypes": [
+      "esriGeometryCircularArc"
+    ],
+    "supportedTrueCurvePbfFeatureEncodings": [
+      "esriCompressedShapeBuffer",
+      "esriDefault"
+    ],
+    "allowTrueCurvesUpdates": true,
+    "onlyAllowTrueCurveUpdatesByTrueCurveClients": true,
+    "hasAttachments": false,
+    "htmlPopupType": "esriServerHTMLPopupTypeNone",
+    "hasMetadata": true,
+    "hasM": false,
+    "hasZ": false,
+    "objectIdField": "OBJECTID",
+    "uniqueIdField": {
+      "name": "OBJECTID",
+      "isSystemMaintained": true
+    },
+    "globalIdField": "GlobalID",
+    "typeIdField": "",
+    "collation": {
+      "locale": "neutral",
+      "caseSensitive": false,
+      "accentSensitive": true
+    },
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "sqlType": "sqlTypeOther",
+        "nullable": false,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "ZONECODE",
+        "type": "esriFieldTypeString",
+        "alias": "Zone Code",
+        "sqlType": "sqlTypeOther",
+        "length": 10,
+        "nullable": true,
+        "editable": true,
+        "domain": {
+          "type": "codedValue",
+          "name": "ZoningCodes7850",
+          "mergePolicy": "esriMPTDefaultValue",
+          "splitPolicy": "esriSPTDuplicate",
+          "description": "Zoning Codes Bylaw 7850 2007",
+          "codedValues": [
+            {
+              "name": "AG",
+              "code": "AG"
+            },
+            {
+              "name": "AF",
+              "code": "AF"
+            },
+            {
+              "name": "AR1",
+              "code": "AR1"
+            },
+            {
+              "name": "AR2",
+              "code": "AR2"
+            },
+            {
+              "name": "AR3",
+              "code": "AR3"
+            },
+            {
+              "name": "AR3m",
+              "code": "AR3m"
+            },
+            {
+              "name": "RS1",
+              "code": "RS1"
+            },
+            {
+              "name": "RS1m",
+              "code": "RS1m"
+            },
+            {
+              "name": "RS2",
+              "code": "RS2"
+            },
+            {
+              "name": "RS2m",
+              "code": "RS2m"
+            },
+            {
+              "name": "RS3",
+              "code": "RS3"
+            },
+            {
+              "name": "RS4",
+              "code": "RS4"
+            },
+            {
+              "name": "RS5",
+              "code": "RS5"
+            },
+            {
+              "name": "RS5c",
+              "code": "RS5c"
+            },
+            {
+              "name": "RT1",
+              "code": "RT1"
+            },
+            {
+              "name": "RT2",
+              "code": "RT2"
+            },
+            {
+              "name": "RT3",
+              "code": "RT3"
+            },
+            {
+              "name": "RM1",
+              "code": "RM1"
+            },
+            {
+              "name": "RM2",
+              "code": "RM2"
+            },
+            {
+              "name": "RM3",
+              "code": "RM3"
+            },
+            {
+              "name": "RM4",
+              "code": "RM4"
+            },
+            {
+              "name": "RM5",
+              "code": "RM5"
+            },
+            {
+              "name": "RM6",
+              "code": "RM6"
+            },
+            {
+              "name": "RM7",
+              "code": "RM7"
+            },
+            {
+              "name": "C1",
+              "code": "C1"
+            },
+            {
+              "name": "C1l",
+              "code": "C1l"
+            },
+            {
+              "name": "C2",
+              "code": "C2"
+            },
+            {
+              "name": "C3",
+              "code": "C3"
+            },
+            {
+              "name": "C4",
+              "code": "C4"
+            },
+            {
+              "name": "C4l",
+              "code": "C4l"
+            },
+            {
+              "name": "C5",
+              "code": "C5"
+            },
+            {
+              "name": "C6",
+              "code": "C6"
+            },
+            {
+              "name": "C6l",
+              "code": "C6l"
+            },
+            {
+              "name": "C7",
+              "code": "C7"
+            },
+            {
+              "name": "C8",
+              "code": "C8"
+            },
+            {
+              "name": "C9",
+              "code": "C9"
+            },
+            {
+              "name": "C9r",
+              "code": "C9r"
+            },
+            {
+              "name": "M1",
+              "code": "M1"
+            },
+            {
+              "name": "M2",
+              "code": "M2"
+            },
+            {
+              "name": "M4",
+              "code": "M4"
+            },
+            {
+              "name": "M5",
+              "code": "M5"
+            },
+            {
+              "name": "M6",
+              "code": "M6"
+            },
+            {
+              "name": "M7",
+              "code": "M7"
+            },
+            {
+              "name": "P1",
+              "code": "P1"
+            },
+            {
+              "name": "P2",
+              "code": "P2"
+            },
+            {
+              "name": "P3",
+              "code": "P3"
+            },
+            {
+              "name": "P4",
+              "code": "P4"
+            },
+            {
+              "name": "P5",
+              "code": "P5"
+            },
+            {
+              "name": "P6",
+              "code": "P6"
+            },
+            {
+              "name": "W",
+              "code": "W"
+            },
+            {
+              "name": "U1",
+              "code": "U1"
+            },
+            {
+              "name": "U2",
+              "code": "U2"
+            },
+            {
+              "name": "Z1",
+              "code": "Z1"
+            },
+            {
+              "name": "Z2",
+              "code": "Z2"
+            },
+            {
+              "name": "Z3",
+              "code": "Z3"
+            },
+            {
+              "name": "Z4",
+              "code": "Z4"
+            },
+            {
+              "name": "Z5",
+              "code": "Z5"
+            },
+            {
+              "name": "Z6",
+              "code": "Z6"
+            },
+            {
+              "name": "Z7",
+              "code": "Z7"
+            },
+            {
+              "name": "Z8",
+              "code": "Z8"
+            },
+            {
+              "name": "Z9",
+              "code": "Z9"
+            },
+            {
+              "name": "Z10",
+              "code": "Z10"
+            },
+            {
+              "name": "M3",
+              "code": "M3"
+            },
+            {
+              "name": "Z11",
+              "code": "Z11"
+            },
+            {
+              "name": "Z12",
+              "code": "Z12"
+            },
+            {
+              "name": "Z14",
+              "code": "Z14"
+            },
+            {
+              "name": "Z15",
+              "code": "Z15"
+            },
+            {
+              "name": "Z16",
+              "code": "Z16"
+            },
+            {
+              "name": "AR4",
+              "code": "AR4"
+            },
+            {
+              "name": "Z17",
+              "code": "Z17"
+            },
+            {
+              "name": "Z18",
+              "code": "Z18"
+            },
+            {
+              "name": "RM8",
+              "code": "RM8"
+            },
+            {
+              "name": "Z19",
+              "code": "Z19"
+            },
+            {
+              "name": "RM9",
+              "code": "RM9"
+            },
+            {
+              "name": "RM9r",
+              "code": "RM9r"
+            },
+            {
+              "name": "C1c",
+              "code": "C1c"
+            },
+            {
+              "name": "C2c",
+              "code": "C2c"
+            },
+            {
+              "name": "C4c",
+              "code": "C4c"
+            },
+            {
+              "name": "C6c",
+              "code": "C6c"
+            },
+            {
+              "name": "M5n",
+              "code": "M5n"
+            },
+            {
+              "name": "Z20",
+              "code": "Z20"
+            },
+            {
+              "name": "C6lc",
+              "code": "C6lc"
+            },
+            {
+              "name": "Z21",
+              "code": "Z21"
+            },
+            {
+              "name": "C1lc",
+              "code": "C1lc"
+            },
+            {
+              "name": "C4lc",
+              "code": "C4lc"
+            },
+            {
+              "name": "P7",
+              "code": "P7"
+            },
+            {
+              "name": "Z22",
+              "code": "Z22"
+            }
+          ]
+        },
+        "defaultValue": null
+      },
+      {
+        "name": "USECODE",
+        "type": "esriFieldTypeInteger",
+        "alias": "Zoning Class",
+        "sqlType": "sqlTypeOther",
+        "nullable": true,
+        "editable": true,
+        "domain": {
+          "type": "codedValue",
+          "name": "ZoningClasses7850",
+          "mergePolicy": "esriMPTDefaultValue",
+          "splitPolicy": "esriSPTDuplicate",
+          "description": "Zoning Classes Bylaw 7850 2007",
+          "codedValues": [
+            {
+              "name": "Rural",
+              "code": 9
+            },
+            {
+              "name": "Residential",
+              "code": 10
+            },
+            {
+              "name": "Commercial",
+              "code": 11
+            },
+            {
+              "name": "Recreation & Institutional",
+              "code": 13
+            },
+            {
+              "name": "Utility",
+              "code": 14
+            },
+            {
+              "name": "Site Specific",
+              "code": 15
+            },
+            {
+              "name": "Business & Industrial",
+              "code": 12
+            }
+          ]
+        },
+        "defaultValue": 9
+      },
+      {
+        "name": "created_user",
+        "type": "esriFieldTypeString",
+        "alias": "created_user",
+        "sqlType": "sqlTypeOther",
+        "length": 255,
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null,
+        "required": true
+      },
+      {
+        "name": "created_date",
+        "type": "esriFieldTypeDate",
+        "alias": "created_date",
+        "sqlType": "sqlTypeOther",
+        "length": 8,
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null,
+        "required": true,
+        "precision": 1
+      },
+      {
+        "name": "last_edited_user",
+        "type": "esriFieldTypeString",
+        "alias": "last_edited_user",
+        "sqlType": "sqlTypeOther",
+        "length": 255,
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null,
+        "required": true
+      },
+      {
+        "name": "last_edited_date",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edited_date",
+        "sqlType": "sqlTypeOther",
+        "length": 8,
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null,
+        "required": true,
+        "precision": 1
+      },
+      {
+        "name": "SubType_TEXT",
+        "type": "esriFieldTypeString",
+        "alias": "SubType",
+        "sqlType": "sqlTypeOther",
+        "length": 50,
+        "nullable": true,
+        "editable": true,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GlobalID",
+        "sqlType": "sqlTypeOther",
+        "length": 38,
+        "nullable": false,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area",
+        "sqlType": "sqlTypeDouble",
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length",
+        "sqlType": "sqlTypeDouble",
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      }
+    ],
+    "indexes": [
+      {
+        "name": "PK__OPENDATA__F4B70D85A0CE71DA",
+        "fields": "OBJECTID",
+        "isAscending": true,
+        "isUnique": true,
+        "description": "",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "user_6784.OPENDATA_OCPLANDUSE_BYLAW_7850_CODE_Shape_sidx",
+        "fields": "SHAPE",
+        "isAscending": true,
+        "isUnique": false,
+        "description": "",
+        "indexType": "Spatial"
+      },
+      {
+        "name": "FDO_GlobalID",
+        "fields": "GlobalID",
+        "isAscending": true,
+        "isUnique": true,
+        "description": "",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "I55GlobalID1",
+        "fields": "GlobalID",
+        "isAscending": true,
+        "isUnique": false,
+        "description": "",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "I55ZONECODE",
+        "fields": "ZONECODE",
+        "isAscending": true,
+        "isUnique": false,
+        "description": "",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "Shape__Area_Index",
+        "fields": "Shape__Area",
+        "isAscending": true,
+        "isUnique": false,
+        "description": "",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "Shape__Length_Index",
+        "fields": "Shape__Length",
+        "isAscending": true,
+        "isUnique": false,
+        "description": "",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "created_dateIndex",
+        "fields": "created_date",
+        "isAscending": true,
+        "isUnique": false,
+        "description": "created_date Field index",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "created_userIndex",
+        "fields": "created_user",
+        "isAscending": false,
+        "isUnique": false,
+        "description": "created_user Field index",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "last_edited_dateIndex",
+        "fields": "last_edited_date",
+        "isAscending": true,
+        "isUnique": false,
+        "description": "last_edited_date Field index",
+        "indexType": "Attribute"
+      },
+      {
+        "name": "last_edited_userIndex",
+        "fields": "last_edited_user",
+        "isAscending": false,
+        "isUnique": false,
+        "description": "last_edited_user Field index",
+        "indexType": "Attribute"
+      }
+    ],
+    "dateFieldsTimeReference": {
+      "timeZone": "UTC",
+      "timeZoneIANA": "Etc/UTC",
+      "respectsDaylightSaving": false
+    },
+    "preferredTimeReference": null,
+    "types": [],
+    "templates": [
+      {
+        "name": "Bylaw 7850 Code",
+        "description": "",
+        "drawingTool": "esriFeatureEditToolPolygon",
+        "prototype": {
+          "attributes": {
+            "SubType_TEXT": null,
+            "USECODE": 9,
+            "ZONECODE": null
+          }
+        }
+      }
+    ],
+    "supportedQueryFormats": "JSON, geoJSON, PBF",
+    "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+    "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+    "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+    "supportedConvertFileFormats": "JSON,PBF,Parquet",
+    "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+    "supportedSpatialRelationships": [
+      "esriSpatialRelIntersects",
+      "esriSpatialRelContains",
+      "esriSpatialRelCrosses",
+      "esriSpatialRelEnvelopeIntersects",
+      "esriSpatialRelIndexIntersects",
+      "esriSpatialRelOverlaps",
+      "esriSpatialRelTouches",
+      "esriSpatialRelWithin",
+      "esriSpatialRelDisjoint",
+      "esriSpatialRelRelation"
+    ],
+    "guidFormat": "",
+    "supportsContingentValues": true,
+    "supportsEditingContingentValues": true,
+    "supportedContingentValuesFormats": "JSON, PBF",
+    "supportsFieldGroups": true,
+    "supportedSyncDataOptions": 260,
+    "hasStaticData": false,
+    "maxRecordCount": 2000,
+    "standardMaxRecordCount": 2000,
+    "maxIdsCount": 1000000,
+    "standardMaxRecordCountNoGeometry": 32000,
+    "tileMaxRecordCount": 4000,
+    "maxRecordCountFactor": 1,
+    "capabilities": "Query,Extract",
+    "subtypeField": "USECODE",
+    "defaultSubtypeCode": 9,
+    "subtypes": [
+      {
+        "code": 11,
+        "name": "Commercial",
+        "defaultValues": {
+          "ZONECODE": null,
+          "USECODE": 11,
+          "created_user": null,
+          "created_date": null,
+          "last_edited_user": null,
+          "last_edited_date": null,
+          "SubType_TEXT": null
+        },
+        "domains": {
+          "ZONECODE": {
+            "type": "codedValue",
+            "name": "ZoningCodes7850",
+            "description": "Zoning Codes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "AG",
+                "code": "AG"
+              },
+              {
+                "name": "AF",
+                "code": "AF"
+              },
+              {
+                "name": "AR1",
+                "code": "AR1"
+              },
+              {
+                "name": "AR2",
+                "code": "AR2"
+              },
+              {
+                "name": "AR3",
+                "code": "AR3"
+              },
+              {
+                "name": "AR3m",
+                "code": "AR3m"
+              },
+              {
+                "name": "RS1",
+                "code": "RS1"
+              },
+              {
+                "name": "RS1m",
+                "code": "RS1m"
+              },
+              {
+                "name": "RS2",
+                "code": "RS2"
+              },
+              {
+                "name": "RS2m",
+                "code": "RS2m"
+              },
+              {
+                "name": "RS3",
+                "code": "RS3"
+              },
+              {
+                "name": "RS4",
+                "code": "RS4"
+              },
+              {
+                "name": "RS5",
+                "code": "RS5"
+              },
+              {
+                "name": "RS5c",
+                "code": "RS5c"
+              },
+              {
+                "name": "RT1",
+                "code": "RT1"
+              },
+              {
+                "name": "RT2",
+                "code": "RT2"
+              },
+              {
+                "name": "RT3",
+                "code": "RT3"
+              },
+              {
+                "name": "RM1",
+                "code": "RM1"
+              },
+              {
+                "name": "RM2",
+                "code": "RM2"
+              },
+              {
+                "name": "RM3",
+                "code": "RM3"
+              },
+              {
+                "name": "RM4",
+                "code": "RM4"
+              },
+              {
+                "name": "RM5",
+                "code": "RM5"
+              },
+              {
+                "name": "RM6",
+                "code": "RM6"
+              },
+              {
+                "name": "RM7",
+                "code": "RM7"
+              },
+              {
+                "name": "C1",
+                "code": "C1"
+              },
+              {
+                "name": "C1l",
+                "code": "C1l"
+              },
+              {
+                "name": "C2",
+                "code": "C2"
+              },
+              {
+                "name": "C3",
+                "code": "C3"
+              },
+              {
+                "name": "C4",
+                "code": "C4"
+              },
+              {
+                "name": "C4l",
+                "code": "C4l"
+              },
+              {
+                "name": "C5",
+                "code": "C5"
+              },
+              {
+                "name": "C6",
+                "code": "C6"
+              },
+              {
+                "name": "C6l",
+                "code": "C6l"
+              },
+              {
+                "name": "C7",
+                "code": "C7"
+              },
+              {
+                "name": "C8",
+                "code": "C8"
+              },
+              {
+                "name": "C9",
+                "code": "C9"
+              },
+              {
+                "name": "C9r",
+                "code": "C9r"
+              },
+              {
+                "name": "M1",
+                "code": "M1"
+              },
+              {
+                "name": "M2",
+                "code": "M2"
+              },
+              {
+                "name": "M4",
+                "code": "M4"
+              },
+              {
+                "name": "M5",
+                "code": "M5"
+              },
+              {
+                "name": "M6",
+                "code": "M6"
+              },
+              {
+                "name": "M7",
+                "code": "M7"
+              },
+              {
+                "name": "P1",
+                "code": "P1"
+              },
+              {
+                "name": "P2",
+                "code": "P2"
+              },
+              {
+                "name": "P3",
+                "code": "P3"
+              },
+              {
+                "name": "P4",
+                "code": "P4"
+              },
+              {
+                "name": "P5",
+                "code": "P5"
+              },
+              {
+                "name": "P6",
+                "code": "P6"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "U1",
+                "code": "U1"
+              },
+              {
+                "name": "U2",
+                "code": "U2"
+              },
+              {
+                "name": "Z1",
+                "code": "Z1"
+              },
+              {
+                "name": "Z2",
+                "code": "Z2"
+              },
+              {
+                "name": "Z3",
+                "code": "Z3"
+              },
+              {
+                "name": "Z4",
+                "code": "Z4"
+              },
+              {
+                "name": "Z5",
+                "code": "Z5"
+              },
+              {
+                "name": "Z6",
+                "code": "Z6"
+              },
+              {
+                "name": "Z7",
+                "code": "Z7"
+              },
+              {
+                "name": "Z8",
+                "code": "Z8"
+              },
+              {
+                "name": "Z9",
+                "code": "Z9"
+              },
+              {
+                "name": "Z10",
+                "code": "Z10"
+              },
+              {
+                "name": "M3",
+                "code": "M3"
+              },
+              {
+                "name": "Z11",
+                "code": "Z11"
+              },
+              {
+                "name": "Z12",
+                "code": "Z12"
+              },
+              {
+                "name": "Z14",
+                "code": "Z14"
+              },
+              {
+                "name": "Z15",
+                "code": "Z15"
+              },
+              {
+                "name": "Z16",
+                "code": "Z16"
+              },
+              {
+                "name": "AR4",
+                "code": "AR4"
+              },
+              {
+                "name": "Z17",
+                "code": "Z17"
+              },
+              {
+                "name": "Z18",
+                "code": "Z18"
+              },
+              {
+                "name": "RM8",
+                "code": "RM8"
+              },
+              {
+                "name": "Z19",
+                "code": "Z19"
+              },
+              {
+                "name": "RM9",
+                "code": "RM9"
+              },
+              {
+                "name": "RM9r",
+                "code": "RM9r"
+              },
+              {
+                "name": "C1c",
+                "code": "C1c"
+              },
+              {
+                "name": "C2c",
+                "code": "C2c"
+              },
+              {
+                "name": "C4c",
+                "code": "C4c"
+              },
+              {
+                "name": "C6c",
+                "code": "C6c"
+              },
+              {
+                "name": "M5n",
+                "code": "M5n"
+              },
+              {
+                "name": "Z20",
+                "code": "Z20"
+              },
+              {
+                "name": "C6lc",
+                "code": "C6lc"
+              },
+              {
+                "name": "Z21",
+                "code": "Z21"
+              },
+              {
+                "name": "C1lc",
+                "code": "C1lc"
+              },
+              {
+                "name": "C4lc",
+                "code": "C4lc"
+              },
+              {
+                "name": "P7",
+                "code": "P7"
+              },
+              {
+                "name": "Z22",
+                "code": "Z22"
+              }
+            ]
+          },
+          "USECODE": {
+            "type": "codedValue",
+            "name": "ZoningClasses7850",
+            "description": "Zoning Classes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "Rural",
+                "code": 9
+              },
+              {
+                "name": "Residential",
+                "code": 10
+              },
+              {
+                "name": "Commercial",
+                "code": 11
+              },
+              {
+                "name": "Recreation & Institutional",
+                "code": 13
+              },
+              {
+                "name": "Utility",
+                "code": 14
+              },
+              {
+                "name": "Site Specific",
+                "code": 15
+              },
+              {
+                "name": "Business & Industrial",
+                "code": 12
+              }
+            ]
+          }
+        }
+      },
+      {
+        "code": 10,
+        "name": "Residential",
+        "defaultValues": {
+          "ZONECODE": null,
+          "USECODE": 10,
+          "created_user": null,
+          "created_date": null,
+          "last_edited_user": null,
+          "last_edited_date": null,
+          "SubType_TEXT": null
+        },
+        "domains": {
+          "ZONECODE": {
+            "type": "codedValue",
+            "name": "ZoningCodes7850",
+            "description": "Zoning Codes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "AG",
+                "code": "AG"
+              },
+              {
+                "name": "AF",
+                "code": "AF"
+              },
+              {
+                "name": "AR1",
+                "code": "AR1"
+              },
+              {
+                "name": "AR2",
+                "code": "AR2"
+              },
+              {
+                "name": "AR3",
+                "code": "AR3"
+              },
+              {
+                "name": "AR3m",
+                "code": "AR3m"
+              },
+              {
+                "name": "RS1",
+                "code": "RS1"
+              },
+              {
+                "name": "RS1m",
+                "code": "RS1m"
+              },
+              {
+                "name": "RS2",
+                "code": "RS2"
+              },
+              {
+                "name": "RS2m",
+                "code": "RS2m"
+              },
+              {
+                "name": "RS3",
+                "code": "RS3"
+              },
+              {
+                "name": "RS4",
+                "code": "RS4"
+              },
+              {
+                "name": "RS5",
+                "code": "RS5"
+              },
+              {
+                "name": "RS5c",
+                "code": "RS5c"
+              },
+              {
+                "name": "RT1",
+                "code": "RT1"
+              },
+              {
+                "name": "RT2",
+                "code": "RT2"
+              },
+              {
+                "name": "RT3",
+                "code": "RT3"
+              },
+              {
+                "name": "RM1",
+                "code": "RM1"
+              },
+              {
+                "name": "RM2",
+                "code": "RM2"
+              },
+              {
+                "name": "RM3",
+                "code": "RM3"
+              },
+              {
+                "name": "RM4",
+                "code": "RM4"
+              },
+              {
+                "name": "RM5",
+                "code": "RM5"
+              },
+              {
+                "name": "RM6",
+                "code": "RM6"
+              },
+              {
+                "name": "RM7",
+                "code": "RM7"
+              },
+              {
+                "name": "C1",
+                "code": "C1"
+              },
+              {
+                "name": "C1l",
+                "code": "C1l"
+              },
+              {
+                "name": "C2",
+                "code": "C2"
+              },
+              {
+                "name": "C3",
+                "code": "C3"
+              },
+              {
+                "name": "C4",
+                "code": "C4"
+              },
+              {
+                "name": "C4l",
+                "code": "C4l"
+              },
+              {
+                "name": "C5",
+                "code": "C5"
+              },
+              {
+                "name": "C6",
+                "code": "C6"
+              },
+              {
+                "name": "C6l",
+                "code": "C6l"
+              },
+              {
+                "name": "C7",
+                "code": "C7"
+              },
+              {
+                "name": "C8",
+                "code": "C8"
+              },
+              {
+                "name": "C9",
+                "code": "C9"
+              },
+              {
+                "name": "C9r",
+                "code": "C9r"
+              },
+              {
+                "name": "M1",
+                "code": "M1"
+              },
+              {
+                "name": "M2",
+                "code": "M2"
+              },
+              {
+                "name": "M4",
+                "code": "M4"
+              },
+              {
+                "name": "M5",
+                "code": "M5"
+              },
+              {
+                "name": "M6",
+                "code": "M6"
+              },
+              {
+                "name": "M7",
+                "code": "M7"
+              },
+              {
+                "name": "P1",
+                "code": "P1"
+              },
+              {
+                "name": "P2",
+                "code": "P2"
+              },
+              {
+                "name": "P3",
+                "code": "P3"
+              },
+              {
+                "name": "P4",
+                "code": "P4"
+              },
+              {
+                "name": "P5",
+                "code": "P5"
+              },
+              {
+                "name": "P6",
+                "code": "P6"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "U1",
+                "code": "U1"
+              },
+              {
+                "name": "U2",
+                "code": "U2"
+              },
+              {
+                "name": "Z1",
+                "code": "Z1"
+              },
+              {
+                "name": "Z2",
+                "code": "Z2"
+              },
+              {
+                "name": "Z3",
+                "code": "Z3"
+              },
+              {
+                "name": "Z4",
+                "code": "Z4"
+              },
+              {
+                "name": "Z5",
+                "code": "Z5"
+              },
+              {
+                "name": "Z6",
+                "code": "Z6"
+              },
+              {
+                "name": "Z7",
+                "code": "Z7"
+              },
+              {
+                "name": "Z8",
+                "code": "Z8"
+              },
+              {
+                "name": "Z9",
+                "code": "Z9"
+              },
+              {
+                "name": "Z10",
+                "code": "Z10"
+              },
+              {
+                "name": "M3",
+                "code": "M3"
+              },
+              {
+                "name": "Z11",
+                "code": "Z11"
+              },
+              {
+                "name": "Z12",
+                "code": "Z12"
+              },
+              {
+                "name": "Z14",
+                "code": "Z14"
+              },
+              {
+                "name": "Z15",
+                "code": "Z15"
+              },
+              {
+                "name": "Z16",
+                "code": "Z16"
+              },
+              {
+                "name": "AR4",
+                "code": "AR4"
+              },
+              {
+                "name": "Z17",
+                "code": "Z17"
+              },
+              {
+                "name": "Z18",
+                "code": "Z18"
+              },
+              {
+                "name": "RM8",
+                "code": "RM8"
+              },
+              {
+                "name": "Z19",
+                "code": "Z19"
+              },
+              {
+                "name": "RM9",
+                "code": "RM9"
+              },
+              {
+                "name": "RM9r",
+                "code": "RM9r"
+              },
+              {
+                "name": "C1c",
+                "code": "C1c"
+              },
+              {
+                "name": "C2c",
+                "code": "C2c"
+              },
+              {
+                "name": "C4c",
+                "code": "C4c"
+              },
+              {
+                "name": "C6c",
+                "code": "C6c"
+              },
+              {
+                "name": "M5n",
+                "code": "M5n"
+              },
+              {
+                "name": "Z20",
+                "code": "Z20"
+              },
+              {
+                "name": "C6lc",
+                "code": "C6lc"
+              },
+              {
+                "name": "Z21",
+                "code": "Z21"
+              },
+              {
+                "name": "C1lc",
+                "code": "C1lc"
+              },
+              {
+                "name": "C4lc",
+                "code": "C4lc"
+              },
+              {
+                "name": "P7",
+                "code": "P7"
+              },
+              {
+                "name": "Z22",
+                "code": "Z22"
+              }
+            ]
+          },
+          "USECODE": {
+            "type": "codedValue",
+            "name": "ZoningClasses7850",
+            "description": "Zoning Classes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "Rural",
+                "code": 9
+              },
+              {
+                "name": "Residential",
+                "code": 10
+              },
+              {
+                "name": "Commercial",
+                "code": 11
+              },
+              {
+                "name": "Recreation & Institutional",
+                "code": 13
+              },
+              {
+                "name": "Utility",
+                "code": 14
+              },
+              {
+                "name": "Site Specific",
+                "code": 15
+              },
+              {
+                "name": "Business & Industrial",
+                "code": 12
+              }
+            ]
+          }
+        }
+      },
+      {
+        "code": 9,
+        "name": "Rural",
+        "defaultValues": {
+          "ZONECODE": null,
+          "USECODE": 9,
+          "created_user": null,
+          "created_date": null,
+          "last_edited_user": null,
+          "last_edited_date": null,
+          "SubType_TEXT": null
+        },
+        "domains": {
+          "ZONECODE": {
+            "type": "codedValue",
+            "name": "ZoningCodes7850",
+            "description": "Zoning Codes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "AG",
+                "code": "AG"
+              },
+              {
+                "name": "AF",
+                "code": "AF"
+              },
+              {
+                "name": "AR1",
+                "code": "AR1"
+              },
+              {
+                "name": "AR2",
+                "code": "AR2"
+              },
+              {
+                "name": "AR3",
+                "code": "AR3"
+              },
+              {
+                "name": "AR3m",
+                "code": "AR3m"
+              },
+              {
+                "name": "RS1",
+                "code": "RS1"
+              },
+              {
+                "name": "RS1m",
+                "code": "RS1m"
+              },
+              {
+                "name": "RS2",
+                "code": "RS2"
+              },
+              {
+                "name": "RS2m",
+                "code": "RS2m"
+              },
+              {
+                "name": "RS3",
+                "code": "RS3"
+              },
+              {
+                "name": "RS4",
+                "code": "RS4"
+              },
+              {
+                "name": "RS5",
+                "code": "RS5"
+              },
+              {
+                "name": "RS5c",
+                "code": "RS5c"
+              },
+              {
+                "name": "RT1",
+                "code": "RT1"
+              },
+              {
+                "name": "RT2",
+                "code": "RT2"
+              },
+              {
+                "name": "RT3",
+                "code": "RT3"
+              },
+              {
+                "name": "RM1",
+                "code": "RM1"
+              },
+              {
+                "name": "RM2",
+                "code": "RM2"
+              },
+              {
+                "name": "RM3",
+                "code": "RM3"
+              },
+              {
+                "name": "RM4",
+                "code": "RM4"
+              },
+              {
+                "name": "RM5",
+                "code": "RM5"
+              },
+              {
+                "name": "RM6",
+                "code": "RM6"
+              },
+              {
+                "name": "RM7",
+                "code": "RM7"
+              },
+              {
+                "name": "C1",
+                "code": "C1"
+              },
+              {
+                "name": "C1l",
+                "code": "C1l"
+              },
+              {
+                "name": "C2",
+                "code": "C2"
+              },
+              {
+                "name": "C3",
+                "code": "C3"
+              },
+              {
+                "name": "C4",
+                "code": "C4"
+              },
+              {
+                "name": "C4l",
+                "code": "C4l"
+              },
+              {
+                "name": "C5",
+                "code": "C5"
+              },
+              {
+                "name": "C6",
+                "code": "C6"
+              },
+              {
+                "name": "C6l",
+                "code": "C6l"
+              },
+              {
+                "name": "C7",
+                "code": "C7"
+              },
+              {
+                "name": "C8",
+                "code": "C8"
+              },
+              {
+                "name": "C9",
+                "code": "C9"
+              },
+              {
+                "name": "C9r",
+                "code": "C9r"
+              },
+              {
+                "name": "M1",
+                "code": "M1"
+              },
+              {
+                "name": "M2",
+                "code": "M2"
+              },
+              {
+                "name": "M4",
+                "code": "M4"
+              },
+              {
+                "name": "M5",
+                "code": "M5"
+              },
+              {
+                "name": "M6",
+                "code": "M6"
+              },
+              {
+                "name": "M7",
+                "code": "M7"
+              },
+              {
+                "name": "P1",
+                "code": "P1"
+              },
+              {
+                "name": "P2",
+                "code": "P2"
+              },
+              {
+                "name": "P3",
+                "code": "P3"
+              },
+              {
+                "name": "P4",
+                "code": "P4"
+              },
+              {
+                "name": "P5",
+                "code": "P5"
+              },
+              {
+                "name": "P6",
+                "code": "P6"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "U1",
+                "code": "U1"
+              },
+              {
+                "name": "U2",
+                "code": "U2"
+              },
+              {
+                "name": "Z1",
+                "code": "Z1"
+              },
+              {
+                "name": "Z2",
+                "code": "Z2"
+              },
+              {
+                "name": "Z3",
+                "code": "Z3"
+              },
+              {
+                "name": "Z4",
+                "code": "Z4"
+              },
+              {
+                "name": "Z5",
+                "code": "Z5"
+              },
+              {
+                "name": "Z6",
+                "code": "Z6"
+              },
+              {
+                "name": "Z7",
+                "code": "Z7"
+              },
+              {
+                "name": "Z8",
+                "code": "Z8"
+              },
+              {
+                "name": "Z9",
+                "code": "Z9"
+              },
+              {
+                "name": "Z10",
+                "code": "Z10"
+              },
+              {
+                "name": "M3",
+                "code": "M3"
+              },
+              {
+                "name": "Z11",
+                "code": "Z11"
+              },
+              {
+                "name": "Z12",
+                "code": "Z12"
+              },
+              {
+                "name": "Z14",
+                "code": "Z14"
+              },
+              {
+                "name": "Z15",
+                "code": "Z15"
+              },
+              {
+                "name": "Z16",
+                "code": "Z16"
+              },
+              {
+                "name": "AR4",
+                "code": "AR4"
+              },
+              {
+                "name": "Z17",
+                "code": "Z17"
+              },
+              {
+                "name": "Z18",
+                "code": "Z18"
+              },
+              {
+                "name": "RM8",
+                "code": "RM8"
+              },
+              {
+                "name": "Z19",
+                "code": "Z19"
+              },
+              {
+                "name": "RM9",
+                "code": "RM9"
+              },
+              {
+                "name": "RM9r",
+                "code": "RM9r"
+              },
+              {
+                "name": "C1c",
+                "code": "C1c"
+              },
+              {
+                "name": "C2c",
+                "code": "C2c"
+              },
+              {
+                "name": "C4c",
+                "code": "C4c"
+              },
+              {
+                "name": "C6c",
+                "code": "C6c"
+              },
+              {
+                "name": "M5n",
+                "code": "M5n"
+              },
+              {
+                "name": "Z20",
+                "code": "Z20"
+              },
+              {
+                "name": "C6lc",
+                "code": "C6lc"
+              },
+              {
+                "name": "Z21",
+                "code": "Z21"
+              },
+              {
+                "name": "C1lc",
+                "code": "C1lc"
+              },
+              {
+                "name": "C4lc",
+                "code": "C4lc"
+              },
+              {
+                "name": "P7",
+                "code": "P7"
+              },
+              {
+                "name": "Z22",
+                "code": "Z22"
+              }
+            ]
+          },
+          "USECODE": {
+            "type": "codedValue",
+            "name": "ZoningClasses7850",
+            "description": "Zoning Classes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "Rural",
+                "code": 9
+              },
+              {
+                "name": "Residential",
+                "code": 10
+              },
+              {
+                "name": "Commercial",
+                "code": 11
+              },
+              {
+                "name": "Recreation & Institutional",
+                "code": 13
+              },
+              {
+                "name": "Utility",
+                "code": 14
+              },
+              {
+                "name": "Site Specific",
+                "code": 15
+              },
+              {
+                "name": "Business & Industrial",
+                "code": 12
+              }
+            ]
+          }
+        }
+      },
+      {
+        "code": 12,
+        "name": "Business & Industrial",
+        "defaultValues": {
+          "ZONECODE": null,
+          "USECODE": 9,
+          "created_user": null,
+          "created_date": null,
+          "last_edited_user": null,
+          "last_edited_date": null,
+          "SubType_TEXT": null
+        },
+        "domains": {
+          "ZONECODE": {
+            "type": "codedValue",
+            "name": "ZoningCodes7850",
+            "description": "Zoning Codes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "AG",
+                "code": "AG"
+              },
+              {
+                "name": "AF",
+                "code": "AF"
+              },
+              {
+                "name": "AR1",
+                "code": "AR1"
+              },
+              {
+                "name": "AR2",
+                "code": "AR2"
+              },
+              {
+                "name": "AR3",
+                "code": "AR3"
+              },
+              {
+                "name": "AR3m",
+                "code": "AR3m"
+              },
+              {
+                "name": "RS1",
+                "code": "RS1"
+              },
+              {
+                "name": "RS1m",
+                "code": "RS1m"
+              },
+              {
+                "name": "RS2",
+                "code": "RS2"
+              },
+              {
+                "name": "RS2m",
+                "code": "RS2m"
+              },
+              {
+                "name": "RS3",
+                "code": "RS3"
+              },
+              {
+                "name": "RS4",
+                "code": "RS4"
+              },
+              {
+                "name": "RS5",
+                "code": "RS5"
+              },
+              {
+                "name": "RS5c",
+                "code": "RS5c"
+              },
+              {
+                "name": "RT1",
+                "code": "RT1"
+              },
+              {
+                "name": "RT2",
+                "code": "RT2"
+              },
+              {
+                "name": "RT3",
+                "code": "RT3"
+              },
+              {
+                "name": "RM1",
+                "code": "RM1"
+              },
+              {
+                "name": "RM2",
+                "code": "RM2"
+              },
+              {
+                "name": "RM3",
+                "code": "RM3"
+              },
+              {
+                "name": "RM4",
+                "code": "RM4"
+              },
+              {
+                "name": "RM5",
+                "code": "RM5"
+              },
+              {
+                "name": "RM6",
+                "code": "RM6"
+              },
+              {
+                "name": "RM7",
+                "code": "RM7"
+              },
+              {
+                "name": "C1",
+                "code": "C1"
+              },
+              {
+                "name": "C1l",
+                "code": "C1l"
+              },
+              {
+                "name": "C2",
+                "code": "C2"
+              },
+              {
+                "name": "C3",
+                "code": "C3"
+              },
+              {
+                "name": "C4",
+                "code": "C4"
+              },
+              {
+                "name": "C4l",
+                "code": "C4l"
+              },
+              {
+                "name": "C5",
+                "code": "C5"
+              },
+              {
+                "name": "C6",
+                "code": "C6"
+              },
+              {
+                "name": "C6l",
+                "code": "C6l"
+              },
+              {
+                "name": "C7",
+                "code": "C7"
+              },
+              {
+                "name": "C8",
+                "code": "C8"
+              },
+              {
+                "name": "C9",
+                "code": "C9"
+              },
+              {
+                "name": "C9r",
+                "code": "C9r"
+              },
+              {
+                "name": "M1",
+                "code": "M1"
+              },
+              {
+                "name": "M2",
+                "code": "M2"
+              },
+              {
+                "name": "M4",
+                "code": "M4"
+              },
+              {
+                "name": "M5",
+                "code": "M5"
+              },
+              {
+                "name": "M6",
+                "code": "M6"
+              },
+              {
+                "name": "M7",
+                "code": "M7"
+              },
+              {
+                "name": "P1",
+                "code": "P1"
+              },
+              {
+                "name": "P2",
+                "code": "P2"
+              },
+              {
+                "name": "P3",
+                "code": "P3"
+              },
+              {
+                "name": "P4",
+                "code": "P4"
+              },
+              {
+                "name": "P5",
+                "code": "P5"
+              },
+              {
+                "name": "P6",
+                "code": "P6"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "U1",
+                "code": "U1"
+              },
+              {
+                "name": "U2",
+                "code": "U2"
+              },
+              {
+                "name": "Z1",
+                "code": "Z1"
+              },
+              {
+                "name": "Z2",
+                "code": "Z2"
+              },
+              {
+                "name": "Z3",
+                "code": "Z3"
+              },
+              {
+                "name": "Z4",
+                "code": "Z4"
+              },
+              {
+                "name": "Z5",
+                "code": "Z5"
+              },
+              {
+                "name": "Z6",
+                "code": "Z6"
+              },
+              {
+                "name": "Z7",
+                "code": "Z7"
+              },
+              {
+                "name": "Z8",
+                "code": "Z8"
+              },
+              {
+                "name": "Z9",
+                "code": "Z9"
+              },
+              {
+                "name": "Z10",
+                "code": "Z10"
+              },
+              {
+                "name": "M3",
+                "code": "M3"
+              },
+              {
+                "name": "Z11",
+                "code": "Z11"
+              },
+              {
+                "name": "Z12",
+                "code": "Z12"
+              },
+              {
+                "name": "Z14",
+                "code": "Z14"
+              },
+              {
+                "name": "Z15",
+                "code": "Z15"
+              },
+              {
+                "name": "Z16",
+                "code": "Z16"
+              },
+              {
+                "name": "AR4",
+                "code": "AR4"
+              },
+              {
+                "name": "Z17",
+                "code": "Z17"
+              },
+              {
+                "name": "Z18",
+                "code": "Z18"
+              },
+              {
+                "name": "RM8",
+                "code": "RM8"
+              },
+              {
+                "name": "Z19",
+                "code": "Z19"
+              },
+              {
+                "name": "RM9",
+                "code": "RM9"
+              },
+              {
+                "name": "RM9r",
+                "code": "RM9r"
+              },
+              {
+                "name": "C1c",
+                "code": "C1c"
+              },
+              {
+                "name": "C2c",
+                "code": "C2c"
+              },
+              {
+                "name": "C4c",
+                "code": "C4c"
+              },
+              {
+                "name": "C6c",
+                "code": "C6c"
+              },
+              {
+                "name": "M5n",
+                "code": "M5n"
+              },
+              {
+                "name": "Z20",
+                "code": "Z20"
+              },
+              {
+                "name": "C6lc",
+                "code": "C6lc"
+              },
+              {
+                "name": "Z21",
+                "code": "Z21"
+              },
+              {
+                "name": "C1lc",
+                "code": "C1lc"
+              },
+              {
+                "name": "C4lc",
+                "code": "C4lc"
+              },
+              {
+                "name": "P7",
+                "code": "P7"
+              },
+              {
+                "name": "Z22",
+                "code": "Z22"
+              }
+            ]
+          },
+          "USECODE": {
+            "type": "codedValue",
+            "name": "ZoningClasses7850",
+            "description": "Zoning Classes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "Rural",
+                "code": 9
+              },
+              {
+                "name": "Residential",
+                "code": 10
+              },
+              {
+                "name": "Commercial",
+                "code": 11
+              },
+              {
+                "name": "Recreation & Institutional",
+                "code": 13
+              },
+              {
+                "name": "Utility",
+                "code": 14
+              },
+              {
+                "name": "Site Specific",
+                "code": 15
+              },
+              {
+                "name": "Business & Industrial",
+                "code": 12
+              }
+            ]
+          }
+        }
+      },
+      {
+        "code": 15,
+        "name": "Site Specific",
+        "defaultValues": {
+          "ZONECODE": null,
+          "USECODE": 9,
+          "created_user": null,
+          "created_date": null,
+          "last_edited_user": null,
+          "last_edited_date": null,
+          "SubType_TEXT": null
+        },
+        "domains": {
+          "ZONECODE": {
+            "type": "codedValue",
+            "name": "ZoningCodes7850",
+            "description": "Zoning Codes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "AG",
+                "code": "AG"
+              },
+              {
+                "name": "AF",
+                "code": "AF"
+              },
+              {
+                "name": "AR1",
+                "code": "AR1"
+              },
+              {
+                "name": "AR2",
+                "code": "AR2"
+              },
+              {
+                "name": "AR3",
+                "code": "AR3"
+              },
+              {
+                "name": "AR3m",
+                "code": "AR3m"
+              },
+              {
+                "name": "RS1",
+                "code": "RS1"
+              },
+              {
+                "name": "RS1m",
+                "code": "RS1m"
+              },
+              {
+                "name": "RS2",
+                "code": "RS2"
+              },
+              {
+                "name": "RS2m",
+                "code": "RS2m"
+              },
+              {
+                "name": "RS3",
+                "code": "RS3"
+              },
+              {
+                "name": "RS4",
+                "code": "RS4"
+              },
+              {
+                "name": "RS5",
+                "code": "RS5"
+              },
+              {
+                "name": "RS5c",
+                "code": "RS5c"
+              },
+              {
+                "name": "RT1",
+                "code": "RT1"
+              },
+              {
+                "name": "RT2",
+                "code": "RT2"
+              },
+              {
+                "name": "RT3",
+                "code": "RT3"
+              },
+              {
+                "name": "RM1",
+                "code": "RM1"
+              },
+              {
+                "name": "RM2",
+                "code": "RM2"
+              },
+              {
+                "name": "RM3",
+                "code": "RM3"
+              },
+              {
+                "name": "RM4",
+                "code": "RM4"
+              },
+              {
+                "name": "RM5",
+                "code": "RM5"
+              },
+              {
+                "name": "RM6",
+                "code": "RM6"
+              },
+              {
+                "name": "RM7",
+                "code": "RM7"
+              },
+              {
+                "name": "C1",
+                "code": "C1"
+              },
+              {
+                "name": "C1l",
+                "code": "C1l"
+              },
+              {
+                "name": "C2",
+                "code": "C2"
+              },
+              {
+                "name": "C3",
+                "code": "C3"
+              },
+              {
+                "name": "C4",
+                "code": "C4"
+              },
+              {
+                "name": "C4l",
+                "code": "C4l"
+              },
+              {
+                "name": "C5",
+                "code": "C5"
+              },
+              {
+                "name": "C6",
+                "code": "C6"
+              },
+              {
+                "name": "C6l",
+                "code": "C6l"
+              },
+              {
+                "name": "C7",
+                "code": "C7"
+              },
+              {
+                "name": "C8",
+                "code": "C8"
+              },
+              {
+                "name": "C9",
+                "code": "C9"
+              },
+              {
+                "name": "C9r",
+                "code": "C9r"
+              },
+              {
+                "name": "M1",
+                "code": "M1"
+              },
+              {
+                "name": "M2",
+                "code": "M2"
+              },
+              {
+                "name": "M4",
+                "code": "M4"
+              },
+              {
+                "name": "M5",
+                "code": "M5"
+              },
+              {
+                "name": "M6",
+                "code": "M6"
+              },
+              {
+                "name": "M7",
+                "code": "M7"
+              },
+              {
+                "name": "P1",
+                "code": "P1"
+              },
+              {
+                "name": "P2",
+                "code": "P2"
+              },
+              {
+                "name": "P3",
+                "code": "P3"
+              },
+              {
+                "name": "P4",
+                "code": "P4"
+              },
+              {
+                "name": "P5",
+                "code": "P5"
+              },
+              {
+                "name": "P6",
+                "code": "P6"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "U1",
+                "code": "U1"
+              },
+              {
+                "name": "U2",
+                "code": "U2"
+              },
+              {
+                "name": "Z1",
+                "code": "Z1"
+              },
+              {
+                "name": "Z2",
+                "code": "Z2"
+              },
+              {
+                "name": "Z3",
+                "code": "Z3"
+              },
+              {
+                "name": "Z4",
+                "code": "Z4"
+              },
+              {
+                "name": "Z5",
+                "code": "Z5"
+              },
+              {
+                "name": "Z6",
+                "code": "Z6"
+              },
+              {
+                "name": "Z7",
+                "code": "Z7"
+              },
+              {
+                "name": "Z8",
+                "code": "Z8"
+              },
+              {
+                "name": "Z9",
+                "code": "Z9"
+              },
+              {
+                "name": "Z10",
+                "code": "Z10"
+              },
+              {
+                "name": "M3",
+                "code": "M3"
+              },
+              {
+                "name": "Z11",
+                "code": "Z11"
+              },
+              {
+                "name": "Z12",
+                "code": "Z12"
+              },
+              {
+                "name": "Z14",
+                "code": "Z14"
+              },
+              {
+                "name": "Z15",
+                "code": "Z15"
+              },
+              {
+                "name": "Z16",
+                "code": "Z16"
+              },
+              {
+                "name": "AR4",
+                "code": "AR4"
+              },
+              {
+                "name": "Z17",
+                "code": "Z17"
+              },
+              {
+                "name": "Z18",
+                "code": "Z18"
+              },
+              {
+                "name": "RM8",
+                "code": "RM8"
+              },
+              {
+                "name": "Z19",
+                "code": "Z19"
+              },
+              {
+                "name": "RM9",
+                "code": "RM9"
+              },
+              {
+                "name": "RM9r",
+                "code": "RM9r"
+              },
+              {
+                "name": "C1c",
+                "code": "C1c"
+              },
+              {
+                "name": "C2c",
+                "code": "C2c"
+              },
+              {
+                "name": "C4c",
+                "code": "C4c"
+              },
+              {
+                "name": "C6c",
+                "code": "C6c"
+              },
+              {
+                "name": "M5n",
+                "code": "M5n"
+              },
+              {
+                "name": "Z20",
+                "code": "Z20"
+              },
+              {
+                "name": "C6lc",
+                "code": "C6lc"
+              },
+              {
+                "name": "Z21",
+                "code": "Z21"
+              },
+              {
+                "name": "C1lc",
+                "code": "C1lc"
+              },
+              {
+                "name": "C4lc",
+                "code": "C4lc"
+              },
+              {
+                "name": "P7",
+                "code": "P7"
+              },
+              {
+                "name": "Z22",
+                "code": "Z22"
+              }
+            ]
+          },
+          "USECODE": {
+            "type": "codedValue",
+            "name": "ZoningClasses7850",
+            "description": "Zoning Classes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "Rural",
+                "code": 9
+              },
+              {
+                "name": "Residential",
+                "code": 10
+              },
+              {
+                "name": "Commercial",
+                "code": 11
+              },
+              {
+                "name": "Recreation & Institutional",
+                "code": 13
+              },
+              {
+                "name": "Utility",
+                "code": 14
+              },
+              {
+                "name": "Site Specific",
+                "code": 15
+              },
+              {
+                "name": "Business & Industrial",
+                "code": 12
+              }
+            ]
+          }
+        }
+      },
+      {
+        "code": 14,
+        "name": "Utility",
+        "defaultValues": {
+          "ZONECODE": null,
+          "USECODE": 9,
+          "created_user": null,
+          "created_date": null,
+          "last_edited_user": null,
+          "last_edited_date": null,
+          "SubType_TEXT": null
+        },
+        "domains": {
+          "ZONECODE": {
+            "type": "codedValue",
+            "name": "ZoningCodes7850",
+            "description": "Zoning Codes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "AG",
+                "code": "AG"
+              },
+              {
+                "name": "AF",
+                "code": "AF"
+              },
+              {
+                "name": "AR1",
+                "code": "AR1"
+              },
+              {
+                "name": "AR2",
+                "code": "AR2"
+              },
+              {
+                "name": "AR3",
+                "code": "AR3"
+              },
+              {
+                "name": "AR3m",
+                "code": "AR3m"
+              },
+              {
+                "name": "RS1",
+                "code": "RS1"
+              },
+              {
+                "name": "RS1m",
+                "code": "RS1m"
+              },
+              {
+                "name": "RS2",
+                "code": "RS2"
+              },
+              {
+                "name": "RS2m",
+                "code": "RS2m"
+              },
+              {
+                "name": "RS3",
+                "code": "RS3"
+              },
+              {
+                "name": "RS4",
+                "code": "RS4"
+              },
+              {
+                "name": "RS5",
+                "code": "RS5"
+              },
+              {
+                "name": "RS5c",
+                "code": "RS5c"
+              },
+              {
+                "name": "RT1",
+                "code": "RT1"
+              },
+              {
+                "name": "RT2",
+                "code": "RT2"
+              },
+              {
+                "name": "RT3",
+                "code": "RT3"
+              },
+              {
+                "name": "RM1",
+                "code": "RM1"
+              },
+              {
+                "name": "RM2",
+                "code": "RM2"
+              },
+              {
+                "name": "RM3",
+                "code": "RM3"
+              },
+              {
+                "name": "RM4",
+                "code": "RM4"
+              },
+              {
+                "name": "RM5",
+                "code": "RM5"
+              },
+              {
+                "name": "RM6",
+                "code": "RM6"
+              },
+              {
+                "name": "RM7",
+                "code": "RM7"
+              },
+              {
+                "name": "C1",
+                "code": "C1"
+              },
+              {
+                "name": "C1l",
+                "code": "C1l"
+              },
+              {
+                "name": "C2",
+                "code": "C2"
+              },
+              {
+                "name": "C3",
+                "code": "C3"
+              },
+              {
+                "name": "C4",
+                "code": "C4"
+              },
+              {
+                "name": "C4l",
+                "code": "C4l"
+              },
+              {
+                "name": "C5",
+                "code": "C5"
+              },
+              {
+                "name": "C6",
+                "code": "C6"
+              },
+              {
+                "name": "C6l",
+                "code": "C6l"
+              },
+              {
+                "name": "C7",
+                "code": "C7"
+              },
+              {
+                "name": "C8",
+                "code": "C8"
+              },
+              {
+                "name": "C9",
+                "code": "C9"
+              },
+              {
+                "name": "C9r",
+                "code": "C9r"
+              },
+              {
+                "name": "M1",
+                "code": "M1"
+              },
+              {
+                "name": "M2",
+                "code": "M2"
+              },
+              {
+                "name": "M4",
+                "code": "M4"
+              },
+              {
+                "name": "M5",
+                "code": "M5"
+              },
+              {
+                "name": "M6",
+                "code": "M6"
+              },
+              {
+                "name": "M7",
+                "code": "M7"
+              },
+              {
+                "name": "P1",
+                "code": "P1"
+              },
+              {
+                "name": "P2",
+                "code": "P2"
+              },
+              {
+                "name": "P3",
+                "code": "P3"
+              },
+              {
+                "name": "P4",
+                "code": "P4"
+              },
+              {
+                "name": "P5",
+                "code": "P5"
+              },
+              {
+                "name": "P6",
+                "code": "P6"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "U1",
+                "code": "U1"
+              },
+              {
+                "name": "U2",
+                "code": "U2"
+              },
+              {
+                "name": "Z1",
+                "code": "Z1"
+              },
+              {
+                "name": "Z2",
+                "code": "Z2"
+              },
+              {
+                "name": "Z3",
+                "code": "Z3"
+              },
+              {
+                "name": "Z4",
+                "code": "Z4"
+              },
+              {
+                "name": "Z5",
+                "code": "Z5"
+              },
+              {
+                "name": "Z6",
+                "code": "Z6"
+              },
+              {
+                "name": "Z7",
+                "code": "Z7"
+              },
+              {
+                "name": "Z8",
+                "code": "Z8"
+              },
+              {
+                "name": "Z9",
+                "code": "Z9"
+              },
+              {
+                "name": "Z10",
+                "code": "Z10"
+              },
+              {
+                "name": "M3",
+                "code": "M3"
+              },
+              {
+                "name": "Z11",
+                "code": "Z11"
+              },
+              {
+                "name": "Z12",
+                "code": "Z12"
+              },
+              {
+                "name": "Z14",
+                "code": "Z14"
+              },
+              {
+                "name": "Z15",
+                "code": "Z15"
+              },
+              {
+                "name": "Z16",
+                "code": "Z16"
+              },
+              {
+                "name": "AR4",
+                "code": "AR4"
+              },
+              {
+                "name": "Z17",
+                "code": "Z17"
+              },
+              {
+                "name": "Z18",
+                "code": "Z18"
+              },
+              {
+                "name": "RM8",
+                "code": "RM8"
+              },
+              {
+                "name": "Z19",
+                "code": "Z19"
+              },
+              {
+                "name": "RM9",
+                "code": "RM9"
+              },
+              {
+                "name": "RM9r",
+                "code": "RM9r"
+              },
+              {
+                "name": "C1c",
+                "code": "C1c"
+              },
+              {
+                "name": "C2c",
+                "code": "C2c"
+              },
+              {
+                "name": "C4c",
+                "code": "C4c"
+              },
+              {
+                "name": "C6c",
+                "code": "C6c"
+              },
+              {
+                "name": "M5n",
+                "code": "M5n"
+              },
+              {
+                "name": "Z20",
+                "code": "Z20"
+              },
+              {
+                "name": "C6lc",
+                "code": "C6lc"
+              },
+              {
+                "name": "Z21",
+                "code": "Z21"
+              },
+              {
+                "name": "C1lc",
+                "code": "C1lc"
+              },
+              {
+                "name": "C4lc",
+                "code": "C4lc"
+              },
+              {
+                "name": "P7",
+                "code": "P7"
+              },
+              {
+                "name": "Z22",
+                "code": "Z22"
+              }
+            ]
+          },
+          "USECODE": {
+            "type": "codedValue",
+            "name": "ZoningClasses7850",
+            "description": "Zoning Classes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "Rural",
+                "code": 9
+              },
+              {
+                "name": "Residential",
+                "code": 10
+              },
+              {
+                "name": "Commercial",
+                "code": 11
+              },
+              {
+                "name": "Recreation & Institutional",
+                "code": 13
+              },
+              {
+                "name": "Utility",
+                "code": 14
+              },
+              {
+                "name": "Site Specific",
+                "code": 15
+              },
+              {
+                "name": "Business & Industrial",
+                "code": 12
+              }
+            ]
+          }
+        }
+      },
+      {
+        "code": 13,
+        "name": "Recreation & Institutional",
+        "defaultValues": {
+          "ZONECODE": null,
+          "USECODE": 9,
+          "created_user": null,
+          "created_date": null,
+          "last_edited_user": null,
+          "last_edited_date": null,
+          "SubType_TEXT": null
+        },
+        "domains": {
+          "ZONECODE": {
+            "type": "codedValue",
+            "name": "ZoningCodes7850",
+            "description": "Zoning Codes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "AG",
+                "code": "AG"
+              },
+              {
+                "name": "AF",
+                "code": "AF"
+              },
+              {
+                "name": "AR1",
+                "code": "AR1"
+              },
+              {
+                "name": "AR2",
+                "code": "AR2"
+              },
+              {
+                "name": "AR3",
+                "code": "AR3"
+              },
+              {
+                "name": "AR3m",
+                "code": "AR3m"
+              },
+              {
+                "name": "RS1",
+                "code": "RS1"
+              },
+              {
+                "name": "RS1m",
+                "code": "RS1m"
+              },
+              {
+                "name": "RS2",
+                "code": "RS2"
+              },
+              {
+                "name": "RS2m",
+                "code": "RS2m"
+              },
+              {
+                "name": "RS3",
+                "code": "RS3"
+              },
+              {
+                "name": "RS4",
+                "code": "RS4"
+              },
+              {
+                "name": "RS5",
+                "code": "RS5"
+              },
+              {
+                "name": "RS5c",
+                "code": "RS5c"
+              },
+              {
+                "name": "RT1",
+                "code": "RT1"
+              },
+              {
+                "name": "RT2",
+                "code": "RT2"
+              },
+              {
+                "name": "RT3",
+                "code": "RT3"
+              },
+              {
+                "name": "RM1",
+                "code": "RM1"
+              },
+              {
+                "name": "RM2",
+                "code": "RM2"
+              },
+              {
+                "name": "RM3",
+                "code": "RM3"
+              },
+              {
+                "name": "RM4",
+                "code": "RM4"
+              },
+              {
+                "name": "RM5",
+                "code": "RM5"
+              },
+              {
+                "name": "RM6",
+                "code": "RM6"
+              },
+              {
+                "name": "RM7",
+                "code": "RM7"
+              },
+              {
+                "name": "C1",
+                "code": "C1"
+              },
+              {
+                "name": "C1l",
+                "code": "C1l"
+              },
+              {
+                "name": "C2",
+                "code": "C2"
+              },
+              {
+                "name": "C3",
+                "code": "C3"
+              },
+              {
+                "name": "C4",
+                "code": "C4"
+              },
+              {
+                "name": "C4l",
+                "code": "C4l"
+              },
+              {
+                "name": "C5",
+                "code": "C5"
+              },
+              {
+                "name": "C6",
+                "code": "C6"
+              },
+              {
+                "name": "C6l",
+                "code": "C6l"
+              },
+              {
+                "name": "C7",
+                "code": "C7"
+              },
+              {
+                "name": "C8",
+                "code": "C8"
+              },
+              {
+                "name": "C9",
+                "code": "C9"
+              },
+              {
+                "name": "C9r",
+                "code": "C9r"
+              },
+              {
+                "name": "M1",
+                "code": "M1"
+              },
+              {
+                "name": "M2",
+                "code": "M2"
+              },
+              {
+                "name": "M4",
+                "code": "M4"
+              },
+              {
+                "name": "M5",
+                "code": "M5"
+              },
+              {
+                "name": "M6",
+                "code": "M6"
+              },
+              {
+                "name": "M7",
+                "code": "M7"
+              },
+              {
+                "name": "P1",
+                "code": "P1"
+              },
+              {
+                "name": "P2",
+                "code": "P2"
+              },
+              {
+                "name": "P3",
+                "code": "P3"
+              },
+              {
+                "name": "P4",
+                "code": "P4"
+              },
+              {
+                "name": "P5",
+                "code": "P5"
+              },
+              {
+                "name": "P6",
+                "code": "P6"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "U1",
+                "code": "U1"
+              },
+              {
+                "name": "U2",
+                "code": "U2"
+              },
+              {
+                "name": "Z1",
+                "code": "Z1"
+              },
+              {
+                "name": "Z2",
+                "code": "Z2"
+              },
+              {
+                "name": "Z3",
+                "code": "Z3"
+              },
+              {
+                "name": "Z4",
+                "code": "Z4"
+              },
+              {
+                "name": "Z5",
+                "code": "Z5"
+              },
+              {
+                "name": "Z6",
+                "code": "Z6"
+              },
+              {
+                "name": "Z7",
+                "code": "Z7"
+              },
+              {
+                "name": "Z8",
+                "code": "Z8"
+              },
+              {
+                "name": "Z9",
+                "code": "Z9"
+              },
+              {
+                "name": "Z10",
+                "code": "Z10"
+              },
+              {
+                "name": "M3",
+                "code": "M3"
+              },
+              {
+                "name": "Z11",
+                "code": "Z11"
+              },
+              {
+                "name": "Z12",
+                "code": "Z12"
+              },
+              {
+                "name": "Z14",
+                "code": "Z14"
+              },
+              {
+                "name": "Z15",
+                "code": "Z15"
+              },
+              {
+                "name": "Z16",
+                "code": "Z16"
+              },
+              {
+                "name": "AR4",
+                "code": "AR4"
+              },
+              {
+                "name": "Z17",
+                "code": "Z17"
+              },
+              {
+                "name": "Z18",
+                "code": "Z18"
+              },
+              {
+                "name": "RM8",
+                "code": "RM8"
+              },
+              {
+                "name": "Z19",
+                "code": "Z19"
+              },
+              {
+                "name": "RM9",
+                "code": "RM9"
+              },
+              {
+                "name": "RM9r",
+                "code": "RM9r"
+              },
+              {
+                "name": "C1c",
+                "code": "C1c"
+              },
+              {
+                "name": "C2c",
+                "code": "C2c"
+              },
+              {
+                "name": "C4c",
+                "code": "C4c"
+              },
+              {
+                "name": "C6c",
+                "code": "C6c"
+              },
+              {
+                "name": "M5n",
+                "code": "M5n"
+              },
+              {
+                "name": "Z20",
+                "code": "Z20"
+              },
+              {
+                "name": "C6lc",
+                "code": "C6lc"
+              },
+              {
+                "name": "Z21",
+                "code": "Z21"
+              },
+              {
+                "name": "C1lc",
+                "code": "C1lc"
+              },
+              {
+                "name": "C4lc",
+                "code": "C4lc"
+              },
+              {
+                "name": "P7",
+                "code": "P7"
+              },
+              {
+                "name": "Z22",
+                "code": "Z22"
+              }
+            ]
+          },
+          "USECODE": {
+            "type": "codedValue",
+            "name": "ZoningClasses7850",
+            "description": "Zoning Classes Bylaw 7850 2007",
+            "codedValues": [
+              {
+                "name": "Rural",
+                "code": 9
+              },
+              {
+                "name": "Residential",
+                "code": 10
+              },
+              {
+                "name": "Commercial",
+                "code": 11
+              },
+              {
+                "name": "Recreation & Institutional",
+                "code": 13
+              },
+              {
+                "name": "Utility",
+                "code": 14
+              },
+              {
+                "name": "Site Specific",
+                "code": 15
+              },
+              {
+                "name": "Business & Industrial",
+                "code": 12
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "publishedCount": 5033,
+  "uniqueIds": 5033,
+  "idsSha256": "7af29f28d114345069dd43c977c81d88e1cf0c90d3b04582ebe72cc2904b0ec5",
+  "bounds": [
+    -122.89979128426016,
+    53.81225584055888,
+    -122.60312693157124,
+    54.04179940264322
+  ],
+  "sourceUpdatedAt": "2026-10-15T03:06:25.300000+00:00",
+  "itemModifiedAt": "2022-01-24T17:31:57+00:00",
+  "fullGeometryInventoryDownloaded": false,
+  "licence": {
+    "url": "https://pgmapinfo.princegeorge.ca/opendata/CityofPrinceGeorge_Open_Government_License_Open_Data.pdf",
+    "itemSpecificLinkVerified": true,
+    "commercialReuseExplicit": true,
+    "attributionRequired": true,
+    "version": "2.0",
+    "officialPortalLink": "https://www.princegeorge.ca/city-hall/maps-access-information"
+  },
+  "legalContext": {
+    "bylaw": 7850,
+    "adopted": "2007-04-30",
+    "page": "https://www.princegeorge.ca/business-development/zoning-land-use/zoning-bylaw",
+    "consolidationLinkLabel": "BL7850_CONSOLIDATED_2026-10-05.pdf",
+    "documentUrl": "https://www.princegeorge.ca/sites/default/files/2026-10/BL7850_CONSOLIDATED_2026-10-05.pdf",
+    "consolidationCaveatSource": "https://www.princegeorge.ca/city-services/bylaw-enforcement/bylaws",
+    "effectiveAmendmentCompletenessClaimed": false
+  },
+  "publicContact": {
+    "name": "City of Prince George Development Services",
+    "role": "Source-wide zoning and development enquiries; not a property-owner contact",
+    "phone": "250-561-7611",
+    "phoneUri": "tel:+12505617611",
+    "email": "devserv@princegeorge.ca",
+    "website": "https://www.princegeorge.ca/business-development/zoning-land-use/subdivisions",
+    "sourceUrl": "https://www.princegeorge.ca/business-development/zoning-land-use/subdivisions",
+    "retrievedAt": "2026-10-25T22:54:27.722054+00:00"
+  },
+  "boundedAttributeCheck": {
+    "recordCount": 3,
+    "allElevenFieldsPresent": true,
+    "editorAccountValues": [
+      "opendatascripts_cityofpg"
+    ],
+    "personalPropertyContactInferred": false
+  },
+  "corsOrigin": "https://gostrogis.github.io",
+  "corsResponse": "*",
+  "remainingNorthernGaps": [
+    {
+      "place": "Yellowknife",
+      "state": "Already present",
+      "id": "nt-yellowknife-zoning-full"
+    },
+    {
+      "place": "Whitehorse",
+      "state": "Official GIS scheduled maintenance; legacy gis.php404",
+      "url": "https://gisext.whitehorse.ca/"
+    },
+    {
+      "place": "Iqaluit",
+      "state": "City ArcGIS service token required499; linked item403 subscription disabled; no reusable current native layer verified",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/d87ea7b6708246e6bf1d07319be3ad44?f=json"
+    },
+    {
+      "place": "Dawson City",
+      "state": "Officially linked public parcel/zoning viewer found; specific commercial redistribution licence unverified",
+      "url": "https://planning.cityofdawson.ca/"
+    }
+  ],
+  "boundedBrowserCheck": {
+    "mode": "Candidate catalogue overlay on published map; real official polygons in browser memory. Not yet published.",
+    "checkedAt": "2026-10-25T23:03:32.464Z",
+    "substitutions": [
+      "one Prince George zoning catalogue definition"
+    ],
+    "errors": [],
+    "sources": [
+      {
+        "coordinateCount": 7489,
+        "id": "bc-prince-george-zoning-live",
+        "viewPolygons": 348,
+        "fields": 11,
+        "geometryTypes": [
+          "Polygon",
+          "MultiPolygon"
+        ],
+        "zoom": 16,
+        "nulls": 0,
+        "originalGeometryAndPropertiesExact": true,
+        "sourceBytes": 426506,
+        "outsideAreaExcludesAll": true,
+        "clearAreaRestoresAll": true
+      }
+    ],
+    "sourceContactDisplayed": true,
+    "popupChecks": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "publishedFields": 11,
+        "naturalClose": true,
+        "lastFieldReachable": true
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "publishedFields": 11,
+        "naturalClose": true,
+        "lastFieldReachable": true
+      }
+    ],
+    "status": "passed",
+    "checks": [
+      "Real official CORS requests and default preview viewport",
+      "All source fields and native geometry",
+      "Area filter/reset retains original geometry",
+      "Clear removes all features",
+      "390px fits"
+    ]
+  },
+  "dailyServiceCheck": {
+    "checkedAt": "2026-10-25T22:55:41.268Z",
+    "results": [
+      {
+        "id": "bc-prince-george-zoning-live",
+        "checkedAt": "2026-10-25T22:55:41.268Z",
+        "sourceUpdatedAt": "2026-10-15T03:06:25.300Z",
+        "sourceRecordCount": 5033,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T22:55:41.268Z"
+      }
+    ]
+  },
+  "nativePolygonRequired": true
+}

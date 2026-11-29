@@ -1,0 +1,66 @@
+{
+  "id": "qc-shawinigan-zoning-live",
+  "endpoint": "https://cartes.shawinigan.ca/server/rest/services/Zonage_municipal/FeatureServer/0",
+  "checkedAt": "2026-10-25T13:10:40.781204+00:00",
+  "sourceFeatureCount": 680,
+  "verifiedPolygonCount": 680,
+  "uniqueObjectIds": 680,
+  "objectIdField": "objectid",
+  "nativeSpatialReference": {
+    "wkid": 32188,
+    "latestWkid": 32188,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -5317800,
+    "falseY": -10001100,
+    "xyUnits": 10000,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+  },
+  "requestedOutputCRS": "EPSG:4326",
+  "geometryTypes": {
+    "Polygon": 676,
+    "MultiPolygon": 4
+  },
+  "bounds": [
+    -73.17888382632988,
+    46.46023509821452,
+    -72.58311888542377,
+    46.919756457754076
+  ],
+  "verticesChecked": 129298,
+  "responseBytesChecked": 5388680,
+  "missingGeometryCount": 0,
+  "sourceMissingGeometryRecords": [],
+  "fieldNames": [
+    "objectid",
+    "usage_",
+    "zone_",
+    "nb_logements",
+    "nb_etages"
+  ],
+  "nullOrEmptyAttributeCounts": {
+    "nb_logements": 480,
+    "nb_etages": 202,
+    "usage_": 1
+  },
+  "examplePublishedAttributes": {
+    "objectid": 3,
+    "usage_": "H",
+    "zone_": "H-9503",
+    "nb_logements": null,
+    "nb_etages": 2
+  },
+  "metadataSha256": "5095cb6eb7cb0cc7795024028114267ec95184900ddc7d5736987a1e1cb1ad70",
+  "sortedObjectIdsSha256": "29ce55e8ecc75497dee904257e9f32c3703e4d735c2a1ec0a9a90dfda06ef312",
+  "batchResponseHashesSha256": "991a8b09f7c653cb009502e03e8f36095569b220bdf46c2d62042c40bed43629",
+  "editingInfo": null,
+  "responseHeaders": {
+    "Access-Control-Allow-Origin": "https://gostrogis.github.io",
+    "Last-Modified": null
+  },
+  "method": "All published IDs queried in batches of 100; exact inventory/count before and after; every returned polygon part/ring/vertex checked, no geometry rounding/simplification requested; full requested attributes retained. Only this compact report is saved, no polygon files."
+}

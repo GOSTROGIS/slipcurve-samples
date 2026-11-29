@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "id": "oregon-ccb",
+  "scope": {
+    "licensingJurisdiction": "US-OR",
+    "codes": [
+      "CD",
+      "CF",
+      "CGC1",
+      "CGC2",
+      "CSC1",
+      "CSC2",
+      "RD",
+      "RGC",
+      "RLC",
+      "RRC",
+      "RSC"
+    ],
+    "description": "Eleven reviewed Oregon construction/developer endorsements; licence IDs, not a company census",
+    "contactFilterScope": "Published fields on matching endorsement records",
+    "unlocated": true
+  },
+  "sourceLicence": {
+    "name": "Public Domain U.S. Government",
+    "termsLink": "https://www.usa.gov/government-works"
+  },
+  "schema": [
+    {
+      "key": "license_number",
+      "type": "text"
+    },
+    {
+      "key": "license_type",
+      "type": "text"
+    },
+    {
+      "key": "related_key",
+      "type": "text"
+    },
+    {
+      "key": "related_type",
+      "type": "text"
+    },
+    {
+      "key": "county_code",
+      "type": "text"
+    },
+    {
+      "key": "county_name",
+      "type": "text"
+    },
+    {
+      "key": "lic_exp_date",
+      "type": "text"
+    },
+    {
+      "key": "orig_regis_date",
+      "type": "text"
+    },
+    {
+      "key": "bond_company",
+      "type": "text"
+    },
+    {
+      "key": "bond_amount",
+      "type": "text"
+    },
+    {
+      "key": "bond_exp_date",
+      "type": "text"
+    },
+    {
+      "key": "ins_company",
+      "type": "text"
+    },
+    {
+      "key": "ins_amount",
+      "type": "text"
+    },
+    {
+      "key": "ins_exp_date",
+      "type": "text"
+    },
+    {
+      "key": "full_name",
+      "type": "text"
+    },
+    {
+      "key": "address",
+      "type": "text"
+    },
+    {
+      "key": "city",
+      "type": "text"
+    },
+    {
+      "key": "state",
+      "type": "text"
+    },
+    {
+      "key": "zip_code",
+      "type": "text"
+    },
+    {
+      "key": "phone_number",
+      "type": "text"
+    },
+    {
+      "key": "fax_number",
+      "type": "text"
+    },
+    {
+      "key": "rmi_name",
+      "type": "text"
+    },
+    {
+      "key": "exempt_text",
+      "type": "text"
+    },
+    {
+      "key": "endorsement_text",
+      "type": "text"
+    }
+  ],
+  "totalCounts": {
+    "rows": 56594,
+    "licenses": 45764
+  },
+  "scopeCounts": {
+    "rows": 50595,
+    "licenses": 44166
+  },
+  "contactCounts": {
+    "phone": 44152,
+    "fax": 5245,
+    "representative": 44065
+  },
+  "roles": [
+    {
+      "id": "general-contractor",
+      "label": "General contractor",
+      "codes": [
+        "CGC1",
+        "CGC2",
+        "RGC"
+      ],
+      "rows": 38423,
+      "licenses": 34224
+    },
+    {
+      "id": "specialty-contractor",
+      "label": "Specialty contractor",
+      "codes": [
+        "CSC1",
+        "CSC2",
+        "RSC"
+      ],
+      "rows": 11047,
+      "licenses": 9669
+    },
+    {
+      "id": "developer",
+      "label": "Developer",
+      "codes": [
+        "CD",
+        "RD"
+      ],
+      "rows": 151,
+      "licenses": 136
+    },
+    {
+      "id": "limited-contractor",
+      "label": "Limited contractor",
+      "codes": [
+        "RLC"
+      ],
+      "rows": 919,
+      "licenses": 919
+    },
+    {
+      "id": "flagging-contractor",
+      "label": "Construction flagging contractor",
+      "codes": [
+        "CF"
+      ],
+      "rows": 43,
+      "licenses": 43
+    },
+    {
+      "id": "restoration-contractor",
+      "label": "Residential restoration contractor",
+      "codes": [
+        "RRC"
+      ],
+      "rows": 12,
+      "licenses": 12
+    }
+  ],
+  "endorsements": [
+    {
+      "code": "CD",
+      "label": "Commercial Developer",
+      "rows": 49,
+      "licenses": 49
+    },
+    {
+      "code": "CF",
+      "label": "Construction Flagging Contractor",
+      "rows": 43,
+      "licenses": 43
+    },
+    {
+      "code": "CGC1",
+      "label": "Commercial General Contractor Level 1",
+      "rows": 2302,
+      "licenses": 2302
+    },
+    {
+      "code": "CGC2",
+      "label": "Commercial General Contractor Level 2",
+      "rows": 5523,
+      "licenses": 5523
+    },
+    {
+      "code": "CSC1",
+      "label": "Commercial Specialty Contractor Level 1",
+      "rows": 993,
+      "licenses": 993
+    },
+    {
+      "code": "CSC2",
+      "label": "Commercial Specialty Contractor Level 2",
+      "rows": 2503,
+      "licenses": 2503
+    },
+    {
+      "code": "LBPR",
+      "label": "Lead Based Paint Renovation Contractor",
+      "rows": 4474,
+      "licenses": 4474
+    },
+    {
+      "code": "OCHI",
+      "label": "Oregon Certified Home Inspector",
+      "rows": 610,
+      "licenses": 610
+    },
+    {
+      "code": "OCLS",
+      "label": "Oregon Certified Locksmith",
+      "rows": 480,
+      "licenses": 480
+    },
+    {
+      "code": "RD",
+      "label": "Residential Developer",
+      "rows": 102,
+      "licenses": 102
+    },
+    {
+      "code": "RGC",
+      "label": "Residential General Contractor",
+      "rows": 30598,
+      "licenses": 30598
+    },
+    {
+      "code": "RHEPSC",
+      "label": "Home Energy Performance Score Contractor",
+      "rows": 24,
+      "licenses": 24
+    },
+    {
+      "code": "RHISC",
+      "label": "Home Inspector Services Contractor",
+      "rows": 263,
+      "licenses": 263
+    },
+    {
+      "code": "RHSC",
+      "label": "Home Services Contractor",
+      "rows": 38,
+      "licenses": 38
+    },
+    {
+      "code": "RLC",
+      "label": "Residential Limited Contractor",
+      "rows": 919,
+      "licenses": 919
+    },
+    {
+      "code": "RLSC",
+      "label": "Residential Locksmith Services Contractor",
+      "rows": 110,
+      "licenses": 110
+    },
+    {
+      "code": "RRC",
+      "label": "Residential Restoration Contractor",
+      "rows": 12,
+      "licenses": 12
+    },
+    {
+      "code": "RSC",
+      "label": "Residential Specialty Contractor",
+      "rows": 7551,
+      "licenses": 7551
+    }
+  ],
+  "missingFields": [
+    "email",
+    "website",
+    "coordinates"
+  ],
+  "source": {
+    "url": "https://data.oregon.gov/Business/CCB-Active-Licenses/g77e-6bhs",
+    "revision": 1793293681,
+    "updatedAt": "2026-10-29T17:08:01.000Z",
+    "checkedAt": "2026-10-29T19:08:13.395Z"
+  },
+  "status": "ok",
+  "checkedAt": "2026-10-29T19:08:13.395Z",
+  "lastSuccessfulCheck": "2026-10-29T19:08:13.395Z",
+  "lastGoodPreserved": true
+}

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "ab-lethbridge-land-use",
+  "checkedAt": "2026-10-25T17:46:37.230Z",
+  "endpoint": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0",
+  "sourceUrl": "https://opendata.lethbridge.ca/datasets/785e769ab0524316bd4c8dfb1c918c8d",
+  "licenceUrl": "https://opendata.lethbridge.ca/pages/open-data-license",
+  "licenseEdition": "Version 2.0",
+  "licenseContentUrl": "https://www.arcgis.com/sharing/rest/content/items/87f968e5b0d54e4fb32b7cb1bab7a326/data?f=json",
+  "recordCount": 4982,
+  "uniqueIdCount": 4982,
+  "objectIdField": "OBJECTID",
+  "geometryType": "esriGeometryPolygon",
+  "publishedFields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "domain": null
+    },
+    {
+      "name": "LANDUSE_ID",
+      "type": "esriFieldTypeInteger",
+      "alias": "LANDUSE_ID",
+      "domain": null
+    },
+    {
+      "name": "LUCD",
+      "type": "esriFieldTypeString",
+      "alias": "LUCD",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "DESCPT",
+      "type": "esriFieldTypeString",
+      "alias": "DESCPT",
+      "length": 100,
+      "domain": null
+    },
+    {
+      "name": "OP_Phase",
+      "type": "esriFieldTypeString",
+      "alias": "OP_Phase",
+      "length": 100,
+      "domain": null
+    },
+    {
+      "name": "Shape",
+      "type": "esriFieldTypeGeometry",
+      "alias": "Shape",
+      "domain": null
+    },
+    {
+      "name": "GlobalID",
+      "type": "esriFieldTypeGlobalID",
+      "alias": "GlobalID",
+      "length": 38,
+      "domain": null
+    },
+    {
+      "name": "Shape.area",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape.area",
+      "domain": null
+    },
+    {
+      "name": "Shape.len",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape.len",
+      "domain": null
+    }
+  ],
+  "sourceEditingInfo": null,
+  "sourceUpdatedAt": null,
+  "sourceMetadataUpdatedAt": "2025-09-15T23:35:50Z",
+  "bounds4326": [
+    -112.93543976516321,
+    49.61877025723858,
+    -112.75669334668729,
+    49.756329553217746
+  ],
+  "boundsSourceUrl": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+  "viewportBounds": {
+    "west": -112.84,
+    "south": 49.69,
+    "east": -112.832,
+    "north": 49.695
+  },
+  "sampleGeometryCount": 66,
+  "sampleCRS": "RFC 7946 WGS84 longitude/latitude",
+  "fullGeometryDownloaded": false,
+  "attributesPreserved": [
+    "OBJECTID",
+    "LANDUSE_ID",
+    "LUCD",
+    "DESCPT",
+    "OP_Phase",
+    "GlobalID",
+    "Shape.area",
+    "Shape.len"
+  ],
+  "geometryGeneralized": false,
+  "sourceMetadataHash": "7034deddfacc0707bc73c89003234c84328d03b6a2daa54b3c7bbf778e86834d",
+  "citywideInventoryHash": "c1854feb251430ca75cd3ee187a44a8b397d4b7a1c6549e8c7e8037fa6cf93cf",
+  "browserCors": false,
+  "transport": "Native official geometry must be captured in GitHub: public ArcGIS responses omit CORS headers and isolated Edge browser reads fail.",
+  "bylaw": {
+    "number": "6300",
+    "registryUrl": "https://www.lethbridge.ca/media-manager/media-pages/bylaws/land-use-bylaw/",
+    "registryStatus": "In effect",
+    "registryDocumentVersion": "7",
+    "registryEffectiveDate": "2022-05-25",
+    "registryAmendingBylaw": "6330",
+    "documentUrl": "https://www.lethbridge.ca/media/xstero3r/land-use-bylaw.pdf",
+    "documentAdopted": "2020-07-13",
+    "documentInForce": "2020-09-01",
+    "documentTextAmendmentsThrough": "2022-05-24",
+    "amendmentNoticesUrl": "https://www.lethbridge.ca/news/public-hearings/",
+    "geometryAmendmentCompleteness": "Not established; no geometry edit timestamp or incorporated-amendments list is published."
+  },
+  "requests": [
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0?f=json",
+      "bytes": 3190,
+      "sha256": "7034deddfacc0707bc73c89003234c84328d03b6a2daa54b3c7bbf778e86834d",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:36.342Z"
+    },
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+      "bytes": 14,
+      "sha256": "e8502ef0cc29cfd80bffa48b552d542f934295d4610e5275fee06857a7fd5a76",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:36.453Z"
+    },
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+      "bytes": 34920,
+      "sha256": "c1854feb251430ca75cd3ee187a44a8b397d4b7a1c6549e8c7e8037fa6cf93cf",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:36.663Z"
+    },
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0?f=json",
+      "bytes": 3190,
+      "sha256": "7034deddfacc0707bc73c89003234c84328d03b6a2daa54b3c7bbf778e86834d",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:36.761Z"
+    },
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-112.84000000000003%2C49.69%2C-112.832%2C49.695&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+      "bytes": 508,
+      "sha256": "b5d7bfb934f0f0572a8fc3bfc402e706d5f1ddb69807cdd2eacde9f1c08be218",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:36.871Z"
+    },
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=geojson&objectIds=669852%2C669853%2C669855%2C669856%2C669857%2C669858%2C669859%2C669860%2C669862%2C669863%2C669864%2C669865%2C669867%2C669869%2C669871%2C669872%2C669873%2C669874%2C669875%2C669876%2C669877%2C669881%2C669882%2C669883%2C669884%2C669889%2C669899%2C670029%2C670030%2C670054%2C670138%2C670140%2C670148%2C670194%2C670608%2C670620%2C671846%2C672227%2C672229%2C672994%2C673122%2C673123%2C673125%2C673126%2C673127%2C673128%2C673327%2C673672%2C673673%2C673674%2C673678%2C673679%2C673680%2C673681%2C673682%2C673683%2C673684%2C673692%2C673694%2C673695%2C673696%2C673697%2C673698%2C673703%2C673704%2C674840&where=1%3D1&outFields=OBJECTID%2CLANDUSE_ID%2CLUCD%2CDESCPT%2COP_Phase%2CGlobalID%2CShape.area%2CShape.len&outSR=4326&returnGeometry=true",
+      "bytes": 38461,
+      "sha256": "d4d874ce520b23466a3160d4ca31b4e83f20551372946e6a3a097995562f30de",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:36.976Z"
+    },
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-112.84000000000003%2C49.69%2C-112.832%2C49.695&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+      "bytes": 508,
+      "sha256": "b5d7bfb934f0f0572a8fc3bfc402e706d5f1ddb69807cdd2eacde9f1c08be218",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:37.088Z"
+    },
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0?f=json",
+      "bytes": 3190,
+      "sha256": "7034deddfacc0707bc73c89003234c84328d03b6a2daa54b3c7bbf778e86834d",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:37.149Z"
+    },
+    {
+      "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+      "bytes": 14,
+      "sha256": "e8502ef0cc29cfd80bffa48b552d542f934295d4610e5275fee06857a7fd5a76",
+      "allowOrigin": null,
+      "checkedAt": "2026-10-25T17:46:37.229Z"
+    }
+  ],
+  "bootstrapStatus": "Awaiting full GitHub capture; viewport proof does not establish a complete saved snapshot.",
+  "browserProof": {
+    "checkedAt": "2026-10-25T17:47:52.068Z",
+    "origin": "https://gostrogis.github.io",
+    "browser": "isolated headless Microsoft Edge",
+    "results": [
+      {
+        "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0?f=json",
+        "error": "Failed to fetch"
+      },
+      {
+        "url": "https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+        "error": "Failed to fetch"
+      }
+    ],
+    "console": [
+      "Access to fetch at 'https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0?f=json' from origin 'https://gostrogis.github.io' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+      "Failed to load resource: net::ERR_FAILED",
+      "Access to fetch at 'https://gis.lethbridge.ca/gisopendata/rest/services/OpenData/odl_landuse/MapServer/0/query?f=json&where=1%3D1&returnCountOnly=true' from origin 'https://gostrogis.github.io' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+      "Failed to load resource: net::ERR_FAILED"
+    ]
+  }
+}

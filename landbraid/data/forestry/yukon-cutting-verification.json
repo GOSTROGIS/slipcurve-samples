@@ -1,0 +1,575 @@
+{
+  "checkedAt": "2026-10-25T21:27:43.196746+00:00",
+  "sources": [
+    {
+      "layer": 99,
+      "url": "https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_Forestry/MapServer/99",
+      "itemId": "905c28bd399040c5842e5dcf26fb8b6d",
+      "count": 2123,
+      "objectIdSha256": "06c9e7e183eec4a3b5ba288859eead9320d72c60e104b091bf6b4f2590758e89",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "GIS_PERMIT_UID",
+          "type": "esriFieldTypeInteger",
+          "alias": "GIS_PERMIT_UID",
+          "domain": null
+        },
+        {
+          "name": "PERMIT_NUMBER",
+          "type": "esriFieldTypeString",
+          "alias": "PERMIT_NUMBER",
+          "length": 20,
+          "domain": null
+        },
+        {
+          "name": "PERMIT_TYPE_CODE",
+          "type": "esriFieldTypeString",
+          "alias": "PERMIT_TYPE_CODE",
+          "length": 5,
+          "domain": null
+        },
+        {
+          "name": "PERMIT_STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "PERMIT_STATUS",
+          "length": 20,
+          "domain": null
+        },
+        {
+          "name": "PERMIT_STATUS_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "PERMIT_STATUS_DATE",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "AMENDMENT_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "AMENDMENT_DATE",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "BUSINESS_NAME",
+          "type": "esriFieldTypeString",
+          "alias": "BUSINESS_NAME",
+          "length": 100,
+          "domain": null
+        },
+        {
+          "name": "BUSINESS_NUMBER",
+          "type": "esriFieldTypeInteger",
+          "alias": "BUSINESS_NUMBER",
+          "domain": null
+        },
+        {
+          "name": "COMMENCEMENT_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "COMMENCEMENT_DATE",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "EXPIRY_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "EXPIRY_DATE",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "TERM",
+          "type": "esriFieldTypeString",
+          "alias": "TERM",
+          "length": 30,
+          "domain": null
+        },
+        {
+          "name": "MAX_ANNUAL_LIMIT_METRES",
+          "type": "esriFieldTypeDouble",
+          "alias": "MAX_ANNUAL_LIMIT_METRES",
+          "domain": null
+        },
+        {
+          "name": "REPORTING_SCHEDULE",
+          "type": "esriFieldTypeString",
+          "alias": "REPORTING_SCHEDULE",
+          "length": 25,
+          "domain": null
+        },
+        {
+          "name": "VOLUME_AVAILABLE_METRES",
+          "type": "esriFieldTypeDouble",
+          "alias": "VOLUME_AVAILABLE_METRES",
+          "domain": null
+        },
+        {
+          "name": "VOLUME_HARVESTED_METRES",
+          "type": "esriFieldTypeDouble",
+          "alias": "VOLUME_HARVESTED_METRES",
+          "domain": null
+        },
+        {
+          "name": "AREA_HECTARES",
+          "type": "esriFieldTypeDouble",
+          "alias": "AREA_HECTARES",
+          "domain": null
+        },
+        {
+          "name": "SHAPE.AREA",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE.AREA",
+          "domain": null
+        },
+        {
+          "name": "SHAPE.LEN",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE.LEN",
+          "domain": null
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "bounds": {
+        "xmin": -142.4440388652132,
+        "ymin": 59.76178506511076,
+        "xmax": -126.05681685645094,
+        "ymax": 67.10072425053342,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "sourceUpdatedAt": null,
+      "itemModifiedAt": "2021-11-26T19:06:25+00:00",
+      "itemLicense": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN><SPAN>Open Government Licence - Yukon (</SPAN></SPAN><A href=\"https://open.yukon.ca/data/open-government-licence-yukon\"><SPAN><SPAN>https://open.yukon.ca/data/open-government-licence-yukon</SPAN></SPAN></A><SPAN><SPAN>)</SPAN></SPAN></P></DIV></DIV></DIV>",
+      "groups": [
+        {
+          "PERMIT_TYPE_CODE": "FWL",
+          "PERMIT_STATUS": "Cancelled",
+          "N": 99
+        },
+        {
+          "PERMIT_TYPE_CODE": "FRP",
+          "PERMIT_STATUS": "Issued",
+          "N": 297
+        },
+        {
+          "PERMIT_TYPE_CODE": "FWL",
+          "PERMIT_STATUS": "Issued",
+          "N": 183
+        },
+        {
+          "PERMIT_TYPE_CODE": "FRP",
+          "PERMIT_STATUS": "Active",
+          "N": 5
+        },
+        {
+          "PERMIT_TYPE_CODE": "FRP",
+          "PERMIT_STATUS": "Cancelled",
+          "N": 17
+        },
+        {
+          "PERMIT_TYPE_CODE": "TRL",
+          "PERMIT_STATUS": "Closed",
+          "N": 87
+        },
+        {
+          "PERMIT_TYPE_CODE": "FRP",
+          "PERMIT_STATUS": "Terminated",
+          "N": 1
+        },
+        {
+          "PERMIT_TYPE_CODE": "TRL",
+          "PERMIT_STATUS": "Issued",
+          "N": 27
+        },
+        {
+          "PERMIT_TYPE_CODE": "TRL",
+          "PERMIT_STATUS": "Terminated",
+          "N": 1
+        },
+        {
+          "PERMIT_TYPE_CODE": "FWL",
+          "PERMIT_STATUS": "Terminated",
+          "N": 21
+        },
+        {
+          "PERMIT_TYPE_CODE": "FWL",
+          "PERMIT_STATUS": "Closed",
+          "N": 762
+        },
+        {
+          "PERMIT_TYPE_CODE": "TRL",
+          "PERMIT_STATUS": "Cancelled",
+          "N": 10
+        },
+        {
+          "PERMIT_TYPE_CODE": "FRP",
+          "PERMIT_STATUS": "Closed",
+          "N": 613
+        }
+      ],
+      "samples": [
+        {
+          "objectId": 1,
+          "geometryType": "Polygon",
+          "vertexCount": 25,
+          "responseBytes": 1731,
+          "allPublishedFields": true,
+          "bounds": [
+            -135.63749366528785,
+            61.315083962493475,
+            -135.61054555381446,
+            61.326046930090904
+          ],
+          "nullFieldCount": 1,
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "objectId": 2123,
+          "geometryType": "Polygon",
+          "vertexCount": 22,
+          "responseBytes": 1568,
+          "allPublishedFields": true,
+          "bounds": [
+            -137.40798237913899,
+            60.7163169942173,
+            -137.4036766604253,
+            60.71878555717363
+          ],
+          "nullFieldCount": 1,
+          "cors": "https://gostrogis.github.io"
+        }
+      ],
+      "id": "yt-cutting-permits-live",
+      "geometryPersistedLocally": false
+    },
+    {
+      "layer": 6,
+      "url": "https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_Forestry/MapServer/6",
+      "itemId": "273bb3994aa540baad04c2db770bf980",
+      "count": 335,
+      "objectIdSha256": "41eeb60752cf1d5f3c42a4780ee95dcfe4de4161d7dc51546e22a97d49df9bd2",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "POLYGON_UID",
+          "type": "esriFieldTypeDouble",
+          "alias": "POLYGON_UID",
+          "domain": null
+        },
+        {
+          "name": "PUFW_AREA_NAME",
+          "type": "esriFieldTypeString",
+          "alias": "PUFW_AREA_NAME",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "TYPE",
+          "type": "esriFieldTypeString",
+          "alias": "TYPE",
+          "length": 20,
+          "domain": null
+        },
+        {
+          "name": "STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "STATUS",
+          "length": 15,
+          "domain": null
+        },
+        {
+          "name": "TIMBER_HARVESTING_AREA",
+          "type": "esriFieldTypeString",
+          "alias": "TIMBER_HARVESTING_AREA",
+          "length": 100,
+          "domain": null
+        },
+        {
+          "name": "VOLUME_AVAILABLE_METRES",
+          "type": "esriFieldTypeDouble",
+          "alias": "VOLUME_AVAILABLE_METRES",
+          "domain": null
+        },
+        {
+          "name": "WOOD_SUPPLY_COMMENTS",
+          "type": "esriFieldTypeString",
+          "alias": "WOOD_SUPPLY_COMMENTS",
+          "length": 250,
+          "domain": null
+        },
+        {
+          "name": "TERMS_AND_CONDITIONS_ID",
+          "type": "esriFieldTypeString",
+          "alias": "TERMS_AND_CONDITIONS_ID",
+          "length": 30,
+          "domain": null
+        },
+        {
+          "name": "RESTRICTION_IND",
+          "type": "esriFieldTypeString",
+          "alias": "RESTRICTION_IND",
+          "length": 3,
+          "domain": null
+        },
+        {
+          "name": "RESTRICTION_COMMENTS",
+          "type": "esriFieldTypeString",
+          "alias": "RESTRICTION_COMMENTS",
+          "length": 150,
+          "domain": null
+        },
+        {
+          "name": "AREA_HECTARES",
+          "type": "esriFieldTypeDouble",
+          "alias": "AREA_HECTARES",
+          "domain": null
+        },
+        {
+          "name": "SHAPE.AREA",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE.AREA",
+          "domain": null
+        },
+        {
+          "name": "SHAPE.LEN",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE.LEN",
+          "domain": null
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "bounds": {
+        "xmin": -141.44082131510385,
+        "ymin": 59.767252447607866,
+        "xmax": -126.76092105804375,
+        "ymax": 64.60885038915046,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "sourceUpdatedAt": null,
+      "itemModifiedAt": "2021-09-20T17:46:29+00:00",
+      "itemLicense": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P STYLE=\"margin:0 0 14 0;\"><SPAN><SPAN>Open Government Licence - Yukon (</SPAN></SPAN><A href=\"https://open.yukon.ca/data/open-government-licence-yukon\"><SPAN><SPAN>https://open.yukon.ca/data/open-government-licence-yukon</SPAN></SPAN></A><SPAN><SPAN>)</SPAN></SPAN></P><P><SPAN /></P></DIV></DIV></DIV>",
+      "groups": [
+        {
+          "TYPE": "Designated",
+          "STATUS": "Active",
+          "N": 335
+        }
+      ],
+      "samples": [
+        {
+          "objectId": 1,
+          "geometryType": "Polygon",
+          "vertexCount": 69,
+          "responseBytes": 3462,
+          "allPublishedFields": true,
+          "bounds": [
+            -133.99194709898723,
+            60.33507297565117,
+            -133.92638235137798,
+            60.35189108330105
+          ],
+          "nullFieldCount": 2,
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "objectId": 335,
+          "geometryType": "Polygon",
+          "vertexCount": 6,
+          "responseBytes": 768,
+          "allPublishedFields": true,
+          "bounds": [
+            -134.8857974250175,
+            60.564959571765215,
+            -134.87305261867633,
+            60.56917099472015
+          ],
+          "nullFieldCount": 5,
+          "cors": "https://gostrogis.github.io"
+        }
+      ],
+      "id": "yt-personal-fuelwood-areas-live",
+      "geometryPersistedLocally": false
+    }
+  ],
+  "method": "Complete count/unique-ID reconciliation and before/after identity equality; first and last native WGS84 geometry checked in memory only. Samples do not prove all source geometries. No full source snapshot.",
+  "publisherChain": {
+    "announcement": "https://yukon.ca/en/news/yukon-government-launches-new-online-forestry-industry-tools",
+    "officialMap": "https://www.arcgis.com/apps/mapviewer/index.html?webmap=230ad86add8c434dac80e947a4b66e03",
+    "mapOwner": "Yukon.government.forestry",
+    "layerOwner": "Yukon.government"
+  },
+  "nativeLoaderCheck": {
+    "checkedAt": "2026-10-25T21:30:06.842Z",
+    "mode": "actual publisher native loader in memory; no geometry saved",
+    "sources": [
+      {
+        "id": "yt-cutting-permits-live",
+        "sourceRecordCount": 2123,
+        "viewRecordCount": 28,
+        "geometryTypes": [
+          "Polygon",
+          "MultiPolygon"
+        ],
+        "allPublishedFields": true,
+        "sourceUpdatedAt": null,
+        "viewBytes": 355248,
+        "bounds": {
+          "west": -137.44582951978214,
+          "east": -137.36582951978215,
+          "south": 60.68755127569547,
+          "north": 60.74755127569547
+        }
+      },
+      {
+        "id": "yt-personal-fuelwood-areas-live",
+        "sourceRecordCount": 335,
+        "viewRecordCount": 5,
+        "geometryTypes": [
+          "Polygon"
+        ],
+        "allPublishedFields": true,
+        "sourceUpdatedAt": null,
+        "viewBytes": 40195,
+        "bounds": {
+          "west": -134.9194250218469,
+          "east": -134.83942502184692,
+          "south": 60.53706528324268,
+          "north": 60.597065283242685
+        }
+      }
+    ],
+    "requests": 12,
+    "bytes": 395443,
+    "cors": true,
+    "status": "passed"
+  },
+  "candidateBrowserCheck": {
+    "mode": "Candidate catalogue overlay on published map; real official polygons in browser memory. Not yet published.",
+    "substitutions": [
+      "two new catalogue source definitions"
+    ],
+    "errors": [],
+    "sources": [
+      {
+        "id": "yt-cutting-permits-live",
+        "viewPolygons": 275,
+        "fields": 19,
+        "geometryTypes": [
+          "Polygon",
+          "MultiPolygon"
+        ],
+        "zoom": 12,
+        "nulls": 323
+      },
+      {
+        "id": "yt-personal-fuelwood-areas-live",
+        "viewPolygons": 9,
+        "fields": 14,
+        "geometryTypes": [
+          "Polygon"
+        ],
+        "zoom": 12,
+        "nulls": 42
+      }
+    ],
+    "status": "passed",
+    "checks": [
+      "Real official CORS requests and default preview viewport",
+      "All source fields and native geometry",
+      "Area filter/reset retains original geometry",
+      "Clear removes all features",
+      "390px fits"
+    ]
+  },
+  "dailyCheck": {
+    "checkedAt": "2026-10-25T21:44:29.328Z",
+    "results": [
+      {
+        "id": "yt-cutting-permits-live",
+        "checkedAt": "2026-10-25T21:44:29.328Z",
+        "sourceUpdatedAt": null,
+        "sourceRecordCount": 2123,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T21:44:29.328Z"
+      },
+      {
+        "id": "yt-personal-fuelwood-areas-live",
+        "checkedAt": "2026-10-25T21:44:29.328Z",
+        "sourceUpdatedAt": null,
+        "sourceRecordCount": 335,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T21:44:29.328Z"
+      }
+    ]
+  },
+  "exactFieldGuardValidated": true,
+  "supersession": {
+    "reviewedAt": "2026-10-25",
+    "sourceId": "yt-cutting-permits-live",
+    "supersedes": "yt-cutting-permits",
+    "sameOfficialEndpoint": true,
+    "earlierScope": {
+      "path": "data/national/yukon-cutting-permits.geojson",
+      "observedFeatureCount": 512,
+      "where": "PERMIT_STATUS IN ('Active','Issued')",
+      "geometryPrecision": 5,
+      "requestedFields": [
+        "GIS_PERMIT_UID",
+        "PERMIT_NUMBER",
+        "PERMIT_TYPE_CODE",
+        "PERMIT_STATUS",
+        "PERMIT_STATUS_DATE",
+        "COMMENCEMENT_DATE",
+        "EXPIRY_DATE",
+        "AREA_HECTARES"
+      ],
+      "checkedAt": "2026-10-24",
+      "retrievedAt": "2026-10-25T04:43:06.808594+00:00"
+    },
+    "replacementScope": {
+      "where": "1=1",
+      "observedSourceCount": 2123,
+      "fields": [
+        "OBJECTID",
+        "GIS_PERMIT_UID",
+        "PERMIT_NUMBER",
+        "PERMIT_TYPE_CODE",
+        "PERMIT_STATUS",
+        "PERMIT_STATUS_DATE",
+        "AMENDMENT_DATE",
+        "BUSINESS_NAME",
+        "BUSINESS_NUMBER",
+        "COMMENCEMENT_DATE",
+        "EXPIRY_DATE",
+        "TERM",
+        "MAX_ANNUAL_LIMIT_METRES",
+        "REPORTING_SCHEDULE",
+        "VOLUME_AVAILABLE_METRES",
+        "VOLUME_HARVESTED_METRES",
+        "AREA_HECTARES",
+        "SHAPE.AREA",
+        "SHAPE.LEN"
+      ],
+      "sourceUpdatedAt": null,
+      "observedAt": "2026-10-25T21:27:43.196746+00:00",
+      "geometryProcessing": "Original publisher WGS84 geometry without added rounding or generalization"
+    },
+    "archivalPolicy": "Prior source definition, GeoJSON and metadata remain unchanged. Generated catalogue hides the superseded subset. Only its obsolete scheduled refresh configuration is removed.",
+    "coverageCorrection": "This expands an existing 512-feature Active/Issued snapshot into the full all-status native cutting-permit service; it is not a newly discovered Yukon permit dataset."
+  }
+}

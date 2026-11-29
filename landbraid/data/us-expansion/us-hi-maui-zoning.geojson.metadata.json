@@ -1,0 +1,32 @@
+{
+  "id": "us-hi-maui-zoning",
+  "title": "Maui county zoning - full published digital coverage",
+  "output": "data/us-expansion/us-hi-maui-zoning.geojson",
+  "sourceUrl": "https://www.arcgis.com/home/item.html?id=5a9219603d4b41719562928716a30def",
+  "license": "Public domain - Hawaii Statewide GIS Program",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 3274,
+  "requestedObjectIds": 3274,
+  "returnedObjectIds": 3274,
+  "skippedRows": 0,
+  "featureCount": 3274,
+  "bounds": [
+    -157.310969,
+    20.574573,
+    -155.978951,
+    21.224452
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 6007312,
+  "etag": "\"l07JTza44ddyHl04_b6ca3043\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "6c0b1828c55c642988ab86f399187de58cabd9fbb35bdcf58623096dd9a0eb90",
+  "byteSize": 5991342
+}

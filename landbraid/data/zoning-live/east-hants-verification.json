@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ns-east-hants-zoning-live",
+  "checkedAt": "2026-10-25T18:44:32.705Z",
+  "reviewedRepositoryHead": "b9b119747e693c31e3eb6c82af7f7123b57b6d5c",
+  "sourceFeatureCount": 1483,
+  "uniqueObjectIds": 1483,
+  "fullGeometryInventoryVerified": false,
+  "item": {
+    "id": "1d9816c8170945018cfcafe8c9acac33",
+    "title": "Zoning",
+    "owner": "tscott_easthants",
+    "orgId": "mrvsguor7fEXSaqM",
+    "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer",
+    "modified": 1791297307000
+  },
+  "exactItemServiceMatch": true,
+  "portalDataset": {
+    "identifier": "https://www.arcgis.com/home/item.html?id=1d9816c8170945018cfcafe8c9acac33&sublayer=463",
+    "landingPage": "https://newdata-easthants.opendata.arcgis.com/datasets/easthants::zoning",
+    "title": "Zoning",
+    "publisher": {
+      "name": "Municipality of East Hants"
+    },
+    "license": ""
+  },
+  "portalDcatUrl": "https://newdata-easthants.opendata.arcgis.com/api/feed/dcat-us/1.1.json",
+  "licence": {
+    "url": "https://easthants.maps.arcgis.com/sharing/rest/content/items/328d2dc2245e47a79dba05fe8a83ff59/data",
+    "portalFooterItem": "https://www.arcgis.com/sharing/rest/content/items/d380034004404b0d895a021bd413aa05/data?f=json",
+    "documentSha256": "6a1ab71053b5e9a36540e6ef46be609051c63164cbfeced629954ae66806f804",
+    "documentBytes": 37450,
+    "evidence": "The municipal portal footer links this Open Data User License Agreement. It permits copying, modification, publication, adaptation and distribution for lawful purposes with source acknowledgement, non-endorsement and other stated conditions. The dataset licence field itself is blank; no unrelated portal-theme CC-BY-SA licence is assigned to the data."
+  },
+  "layerSchema": {
+    "id": 463,
+    "name": "Zoning",
+    "serviceItemId": "1d9816c8170945018cfcafe8c9acac33",
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "fields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "sqlType": "sqlTypeOther",
+        "nullable": false,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "Zone",
+        "type": "esriFieldTypeString",
+        "alias": "Zone",
+        "sqlType": "sqlTypeOther",
+        "length": 254,
+        "nullable": true,
+        "editable": true,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "ZName",
+        "type": "esriFieldTypeString",
+        "alias": "ZName",
+        "sqlType": "sqlTypeOther",
+        "length": 254,
+        "nullable": true,
+        "editable": true,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GlobalID",
+        "sqlType": "sqlTypeOther",
+        "length": 38,
+        "nullable": false,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area",
+        "sqlType": "sqlTypeDouble",
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length",
+        "sqlType": "sqlTypeDouble",
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      }
+    ],
+    "editingInfo": {
+      "lastEditDate": 1792170514484,
+      "schemaLastEditDate": 1792170514484,
+      "dataLastEditDate": 1791894884126
+    },
+    "extent": {
+      "xmin": 420438.69299999997,
+      "ymin": 4959456.5951000005,
+      "xmax": 469846.6799999997,
+      "ymax": 5020466.4,
+      "spatialReference": {
+        "wkid": 2038,
+        "latestWkid": 2961
+      }
+    },
+    "maxRecordCount": 2000
+  },
+  "boundedInventoryAndSamples": {
+    "checkedAt": "2026-10-25T18:43:34.297050+00:00",
+    "endpoint": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463",
+    "featureCount": 1483,
+    "fields": [
+      "OBJECTID",
+      "Zone",
+      "ZName",
+      "GlobalID",
+      "Shape__Area",
+      "Shape__Length"
+    ],
+    "sourceExtent": {
+      "xmin": -64.01536613401068,
+      "ymin": 44.78408757929982,
+      "xmax": -63.3811761284714,
+      "ymax": 45.337067315091886,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      }
+    },
+    "checks": [
+      {
+        "name": "metadata",
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463?f=json",
+        "bytes": 30705,
+        "sha256": "50231c21246a5d54b72abe5f82f7c70eed4b7d4091feef5170c4572ab0fafe39",
+        "cors": "*",
+        "resultSummary": {
+          "fields": [
+            "OBJECTID",
+            "Zone",
+            "ZName",
+            "GlobalID",
+            "Shape__Area",
+            "Shape__Length"
+          ],
+          "editingInfo": {
+            "lastEditDate": 1792170514484,
+            "schemaLastEditDate": 1792170514484,
+            "dataLastEditDate": 1791894884126
+          }
+        }
+      },
+      {
+        "name": "count",
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463/query?f=json&where=1%3D1&returnCountOnly=true",
+        "bytes": 14,
+        "sha256": "0257febe320940eda84ce16c00fa862839f4e8e64f15676f0cace94b839e1760",
+        "cors": "*",
+        "resultSummary": {
+          "count": 1483
+        }
+      },
+      {
+        "name": "ids",
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463/query?f=json&where=1%3D1&returnIdsOnly=true",
+        "bytes": 6356,
+        "sha256": "bafafa236d8a6554750df6c5fd909c5417b76380a84e363c37c012e726b7690d",
+        "cors": "*",
+        "resultSummary": {
+          "count": 1483,
+          "field": "OBJECTID"
+        }
+      },
+      {
+        "name": "extent",
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+        "bytes": 169,
+        "sha256": "d1ed750c0d3f48cf3c7610b03b411ae902d6d16163a8e46bcd643293f7b7c698",
+        "cors": "*",
+        "resultSummary": {
+          "extent": {
+            "xmin": -64.01536613401068,
+            "ymin": 44.78408757929982,
+            "xmax": -63.3811761284714,
+            "ymax": 45.337067315091886,
+            "spatialReference": {
+              "wkid": 4326,
+              "latestWkid": 4326
+            }
+          }
+        }
+      },
+      {
+        "name": "sample",
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463/query?f=geojson&objectIds=1%2C2%2C3&outFields=%2A&outSR=4326&returnGeometry=true&returnZ=false&returnM=false",
+        "bytes": 6968,
+        "sha256": "9052d61a06a3b36c14a055cdd4673375ad9625bb772a06854f8529d588e2439d",
+        "cors": "*",
+        "resultSummary": {
+          "features": 3,
+          "allFields": true,
+          "closedWGS84Rings": true,
+          "sourceProperties": [
+            {
+              "OBJECTID": 1,
+              "Zone": "WG",
+              "ZName": "Water Course Greenbelt Zone",
+              "GlobalID": "afd8bb81-33f7-4c21-a40e-cc1dbd43c3a5",
+              "Shape__Area": 33853.08349609375,
+              "Shape__Length": 2992.138461783051
+            },
+            {
+              "OBJECTID": 2,
+              "Zone": "OS",
+              "ZName": "Open Space Zone",
+              "GlobalID": "9b1bb41b-983b-404d-8658-2270abfc128e",
+              "Shape__Area": 13270.90771484375,
+              "Shape__Length": 463.98095075527885
+            },
+            {
+              "OBJECTID": 3,
+              "Zone": "WG",
+              "ZName": "Water Course Greenbelt Zone",
+              "GlobalID": "6bc788c3-f8e7-474e-b675-5bc9dc8b7a99",
+              "Shape__Area": 149.950927734375,
+              "Shape__Length": 145.12499464305264
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "productionViewport": {
+    "checkedAt": "2026-10-25T18:44:32.705Z",
+    "bounds": {
+      "west": -63.512,
+      "south": 44.971,
+      "east": -63.501,
+      "north": 44.981
+    },
+    "recordCount": 20,
+    "info": {
+      "objectIdField": "OBJECTID",
+      "sourceUpdatedAt": "2026-10-13T12:34:44.126Z",
+      "sourceTimestamp": 1791894884126,
+      "checkedAt": "2026-10-25T18:44:31.305Z",
+      "recordCount": 20,
+      "missingGeometry": 0,
+      "queryScope": "Map view at load time"
+    },
+    "allFields": true,
+    "exactFeatureIds": [
+      2,
+      179,
+      212,
+      226,
+      254,
+      260,
+      266,
+      358,
+      535,
+      547,
+      591,
+      634,
+      761,
+      782,
+      807,
+      1022,
+      1060,
+      1111,
+      1303,
+      1475
+    ],
+    "geometryTypes": [
+      "Polygon",
+      "MultiPolygon"
+    ],
+    "totalBytes": 373939,
+    "checks": [
+      {
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463?f=json",
+        "bytes": 30705,
+        "sha256": "50231c21246a5d54b72abe5f82f7c70eed4b7d4091feef5170c4572ab0fafe39",
+        "cors": "*"
+      },
+      {
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-63.512%2C44.971%2C-63.500999999999976%2C44.981&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+        "bytes": 129,
+        "sha256": "3d25274e24198066ad75bc8a308c54a39c8278ab23eaa95cad8ba05d62331c0d",
+        "cors": "*"
+      },
+      {
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463/query?f=geojson&objectIds=2%2C179%2C212%2C226%2C254%2C260%2C266%2C358%2C535%2C547%2C591%2C634%2C761%2C782%2C807%2C1022%2C1060%2C1111%2C1303%2C1475&where=1%3D1&outFields=OBJECTID%2CZone%2CZName%2CGlobalID%2CShape__Area%2CShape__Length&outSR=4326&returnGeometry=true",
+        "bytes": 312271,
+        "sha256": "e1a053847f2a1eb829560535872400b6cd7d5151729334f78ee45513602871cf",
+        "cors": "*"
+      },
+      {
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-63.512%2C44.971%2C-63.500999999999976%2C44.981&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+        "bytes": 129,
+        "sha256": "3d25274e24198066ad75bc8a308c54a39c8278ab23eaa95cad8ba05d62331c0d",
+        "cors": "*"
+      },
+      {
+        "url": "https://services.arcgis.com/mrvsguor7fEXSaqM/arcgis/rest/services/Zoning/FeatureServer/463?f=json",
+        "bytes": 30705,
+        "sha256": "50231c21246a5d54b72abe5f82f7c70eed4b7d4091feef5170c4572ab0fafe39",
+        "cors": "*"
+      }
+    ]
+  },
+  "contactSource": {
+    "url": "https://www.easthants.ca/wp-content/uploads/2024/08/Building-Permit-Requirements-for-East-Hants-2023.pdf",
+    "documentEdition": "Effective September 2023",
+    "checkedAt": "2026-10-25T18:44:32.705Z",
+    "email": "planning@easthants.ca",
+    "phone": "902-883-3387"
+  },
+  "legalContext": [
+    {
+      "url": "https://www.easthants.ca/wp-content/uploads/2025/06/LUB-2023.pdf",
+      "meaning": "Linked 2023 Land Use Bylaw; source publication path is not a legal effective date."
+    },
+    {
+      "url": "https://www.easthants.ca/wp-content/uploads/2026/02/PAC-2026-27-Plan-Review-Scoping-Report.pdf",
+      "meaning": "February 2026 scoping report for plan review; not an adopted replacement zoning bylaw."
+    }
+  ],
+  "existingDailyChecker": {
+    "id": "ns-east-hants-zoning-live",
+    "checkedAt": "2026-10-25T18:47:15.123Z",
+    "sourceUpdatedAt": "2026-10-13T12:34:44.126Z",
+    "sourceRecordCount": 1483,
+    "status": "checked",
+    "lastSuccess": "2026-10-25T18:47:15.123Z"
+  }
+}

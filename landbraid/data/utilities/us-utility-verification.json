@@ -1,0 +1,4433 @@
+{
+  "checkedAt": "2026-10-25T17:02:12.008Z",
+  "sources": [
+    {
+      "id": "us-wa-utc-electric-service-areas-live",
+      "checkedAt": "2026-10-25T17:02:12.827Z",
+      "sourceUpdatedAt": "2023-11-07T21:11:51.774Z",
+      "endpoint": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2",
+      "fullInventoryCount": 3,
+      "fullInventorySha256": "4614978b279759e8070ee2c50ccc165f1a7dffe29bdd07de7af1cdf11fa91873",
+      "allPublishedFields": [
+        "objectid_1",
+        "objectid",
+        "name",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "publisherFields": [
+        {
+          "name": "objectid_1",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID_1",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "objectid",
+          "type": "esriFieldTypeDouble",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "name",
+          "type": "esriFieldTypeString",
+          "alias": "NAME",
+          "sqlType": "sqlTypeOther",
+          "length": 250,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Shape__Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape__Area",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Shape__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "fieldDomains": {},
+      "geometryType": "esriGeometryPolygon",
+      "geometryTypes": [
+        "MultiPolygon"
+      ],
+      "validatedScope": "Complete source geometry inventory",
+      "bounds": [
+        -124.0386215352176,
+        45.54690680375861,
+        -116.95526500006855,
+        49.00243858506113
+      ],
+      "validatedFeatureCount": 3,
+      "missingGeometry": 0,
+      "allRequestedFieldsRetained": true,
+      "publishedNames": [
+        "Avista Energy",
+        "PacifiCorp",
+        "Puget Sound Energy"
+      ],
+      "sourceInventoryStable": true,
+      "requestCount": 9,
+      "totalBytes": 1478043,
+      "receipts": [
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2?f=json",
+          "bytes": 11756,
+          "sha256": "6e848b098eb22c0c7d503d8b94b89d38d960e454e5fe8de0330690f5766c236b",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 11,
+          "sha256": "0c07187ea6d064441225b3cba26a7b1e8bc702fcf332b457dae8e26892ba68a6",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 56,
+          "sha256": "0f0e15e96a8ac43e782a143121733e0eaa5d55ab90468bc5abc07d976ecd1061",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2?f=json",
+          "bytes": 11756,
+          "sha256": "6e848b098eb22c0c7d503d8b94b89d38d960e454e5fe8de0330690f5766c236b",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-124.0386215352176%2C45.54690680375861%2C-116.95526500006855%2C49.00243858506113&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 54,
+          "sha256": "fbc698c14791a5d613e04fed2ac6c06325ba3ccfd4f7d361e836a62b94943dd4",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2/query?f=geojson&objectIds=1%2C3%2C4&where=1%3D1&outFields=objectid_1%2Cobjectid%2Cname%2CShape__Area%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 1442546,
+          "sha256": "3595933576da0546c61aadba9d306e4b19878a841f0fe442b87411cf032c2d23",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-124.0386215352176%2C45.54690680375861%2C-116.95526500006855%2C49.00243858506113&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 54,
+          "sha256": "fbc698c14791a5d613e04fed2ac6c06325ba3ccfd4f7d361e836a62b94943dd4",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2?f=json",
+          "bytes": 11756,
+          "sha256": "6e848b098eb22c0c7d503d8b94b89d38d960e454e5fe8de0330690f5766c236b",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/lXwA5ckdH5etcXUm/arcgis/rest/services/UTC_Regulated_Electric_Service_Areas/FeatureServer/2/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 54,
+          "sha256": "fbc698c14791a5d613e04fed2ac6c06325ba3ccfd4f7d361e836a62b94943dd4",
+          "cors": "*"
+        }
+      ]
+    },
+    {
+      "id": "us-wi-janesville-water-mains-live",
+      "checkedAt": "2026-10-25T17:02:14.575Z",
+      "sourceUpdatedAt": "2026-10-01T12:44:53.526Z",
+      "endpoint": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26",
+      "fullInventoryCount": 5873,
+      "fullInventorySha256": "c2345b26ad6be1f446bb5bcb4f06c17e06e28c8ad0286632067c01ac9366c03e",
+      "allPublishedFields": [
+        "OBJECTID",
+        "FacilityID",
+        "MainType",
+        "InstallDate",
+        "StreetName",
+        "Source",
+        "Diameter",
+        "AsbuiltLength",
+        "DepthBuried",
+        "PipeMaterial",
+        "MaterialLabel",
+        "OwnedBy",
+        "GlobalID",
+        "Shape__Length"
+      ],
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "FacilityID",
+          "type": "esriFieldTypeString",
+          "alias": "Facility ID",
+          "sqlType": "sqlTypeOther",
+          "length": 25,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "MainType",
+          "type": "esriFieldTypeInteger",
+          "alias": "Water Main Type",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": 1
+        },
+        {
+          "name": "InstallDate",
+          "type": "esriFieldTypeDate",
+          "alias": "Install Date",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "StreetName",
+          "type": "esriFieldTypeString",
+          "alias": "Street Name",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Source",
+          "type": "esriFieldTypeString",
+          "alias": "Location Source",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dLocationSource",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Location Sources",
+            "codedValues": [
+              {
+                "name": "Asbuilt",
+                "code": "Asbuilt"
+              },
+              {
+                "name": "GPS",
+                "code": "GPS"
+              },
+              {
+                "name": "Aerial",
+                "code": "Aerial"
+              },
+              {
+                "name": "Plans",
+                "code": "Plans"
+              },
+              {
+                "name": "Approximate",
+                "code": "Approximate"
+              },
+              {
+                "name": "Unknown",
+                "code": "Unknown"
+              },
+              {
+                "name": "Other",
+                "code": "Other"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "Diameter",
+          "type": "esriFieldTypeDouble",
+          "alias": "Diameter",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dWaterDiameter",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Water Diameters",
+            "codedValues": [
+              {
+                "name": "5/8\"",
+                "code": 0.58
+              },
+              {
+                "name": "3/4\"",
+                "code": 0.75
+              },
+              {
+                "name": "1\"",
+                "code": 1
+              },
+              {
+                "name": "1-1/4\"",
+                "code": 1.25
+              },
+              {
+                "name": "1-1/2\"",
+                "code": 1.5
+              },
+              {
+                "name": "1-3/4\"",
+                "code": 1.75
+              },
+              {
+                "name": "2\"",
+                "code": 2
+              },
+              {
+                "name": "4\"",
+                "code": 4
+              },
+              {
+                "name": "5\"",
+                "code": 5
+              },
+              {
+                "name": "6\"",
+                "code": 6
+              },
+              {
+                "name": "8\"",
+                "code": 8
+              },
+              {
+                "name": "10\"",
+                "code": 10
+              },
+              {
+                "name": "12\"",
+                "code": 12
+              },
+              {
+                "name": "14\"",
+                "code": 14
+              },
+              {
+                "name": "16\"",
+                "code": 16
+              },
+              {
+                "name": "18\"",
+                "code": 18
+              },
+              {
+                "name": "20\"",
+                "code": 20
+              },
+              {
+                "name": "24\"",
+                "code": 24
+              },
+              {
+                "name": "Unknown",
+                "code": 0
+              },
+              {
+                "name": "Other",
+                "code": -1
+              },
+              {
+                "name": "4x4\"",
+                "code": 44
+              },
+              {
+                "name": "4x12\"",
+                "code": 412
+              },
+              {
+                "name": "8x14\"",
+                "code": 814
+              },
+              {
+                "name": "14x6\"",
+                "code": 146
+              },
+              {
+                "name": "14x14\"",
+                "code": 1414
+              },
+              {
+                "name": "14x16\"",
+                "code": 1416
+              },
+              {
+                "name": "16x20\"",
+                "code": 1620
+              },
+              {
+                "name": "18x20\"",
+                "code": 1820
+              },
+              {
+                "name": "20x6\"",
+                "code": 206
+              },
+              {
+                "name": "5-1/4\"",
+                "code": 5.25
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "AsbuiltLength",
+          "type": "esriFieldTypeDouble",
+          "alias": "Asbuilt Length",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DepthBuried",
+          "type": "esriFieldTypeDouble",
+          "alias": "Depth Buried",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "PipeMaterial",
+          "type": "esriFieldTypeString",
+          "alias": "Pipe Material",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dWaterMaterial",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Water Material Types",
+            "codedValues": [
+              {
+                "name": "Cast Ductile Iron",
+                "code": "CD"
+              },
+              {
+                "name": "Cast Iron",
+                "code": "CI"
+              },
+              {
+                "name": "Clay Tile",
+                "code": "CT"
+              },
+              {
+                "name": "Copper",
+                "code": "CU"
+              },
+              {
+                "name": "Ductile Iron",
+                "code": "DI"
+              },
+              {
+                "name": "Galvanized Iron",
+                "code": "GI"
+              },
+              {
+                "name": "Other",
+                "code": "OTH"
+              },
+              {
+                "name": "Lead",
+                "code": "PB"
+              },
+              {
+                "name": "Polyvinyl Chloride",
+                "code": "PVC"
+              },
+              {
+                "name": "Steel",
+                "code": "SP"
+              },
+              {
+                "name": "Transite",
+                "code": "TTE"
+              },
+              {
+                "name": "Unknown",
+                "code": "UNK"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "MaterialLabel",
+          "type": "esriFieldTypeString",
+          "alias": "Material Label",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dWaterMaterialLabel",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Water Material Labels",
+            "codedValues": [
+              {
+                "name": "CDI WM",
+                "code": "CDI WM"
+              },
+              {
+                "name": "CI WM",
+                "code": "CI WM"
+              },
+              {
+                "name": "COP WM",
+                "code": "COP WM"
+              },
+              {
+                "name": "DI WM",
+                "code": "DI WM"
+              },
+              {
+                "name": "LEAD WM",
+                "code": "LEAD WM"
+              },
+              {
+                "name": "PVC WM",
+                "code": "PVC WM"
+              },
+              {
+                "name": "WM",
+                "code": "WM"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "OwnedBy",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Owned By",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dUtilityOwner",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Indicates the category/name of organization that owns the asset.",
+            "codedValues": [
+              {
+                "name": "City of Janesville",
+                "code": 1
+              },
+              {
+                "name": "Alliant Energy",
+                "code": 2
+              },
+              {
+                "name": "Rock County Electric",
+                "code": 3
+              },
+              {
+                "name": "WI DOT",
+                "code": 4
+              },
+              {
+                "name": "Private",
+                "code": -1
+              },
+              {
+                "name": "Other",
+                "code": -2
+              }
+            ]
+          },
+          "defaultValue": 1
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Shape__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "fieldDomains": {
+        "Source": {
+          "codedValues": [
+            {
+              "name": "Asbuilt",
+              "code": "Asbuilt"
+            },
+            {
+              "name": "GPS",
+              "code": "GPS"
+            },
+            {
+              "name": "Aerial",
+              "code": "Aerial"
+            },
+            {
+              "name": "Plans",
+              "code": "Plans"
+            },
+            {
+              "name": "Approximate",
+              "code": "Approximate"
+            },
+            {
+              "name": "Unknown",
+              "code": "Unknown"
+            },
+            {
+              "name": "Other",
+              "code": "Other"
+            }
+          ]
+        },
+        "Diameter": {
+          "codedValues": [
+            {
+              "name": "5/8\"",
+              "code": 0.58
+            },
+            {
+              "name": "3/4\"",
+              "code": 0.75
+            },
+            {
+              "name": "1\"",
+              "code": 1
+            },
+            {
+              "name": "1-1/4\"",
+              "code": 1.25
+            },
+            {
+              "name": "1-1/2\"",
+              "code": 1.5
+            },
+            {
+              "name": "1-3/4\"",
+              "code": 1.75
+            },
+            {
+              "name": "2\"",
+              "code": 2
+            },
+            {
+              "name": "4\"",
+              "code": 4
+            },
+            {
+              "name": "5\"",
+              "code": 5
+            },
+            {
+              "name": "6\"",
+              "code": 6
+            },
+            {
+              "name": "8\"",
+              "code": 8
+            },
+            {
+              "name": "10\"",
+              "code": 10
+            },
+            {
+              "name": "12\"",
+              "code": 12
+            },
+            {
+              "name": "14\"",
+              "code": 14
+            },
+            {
+              "name": "16\"",
+              "code": 16
+            },
+            {
+              "name": "18\"",
+              "code": 18
+            },
+            {
+              "name": "20\"",
+              "code": 20
+            },
+            {
+              "name": "24\"",
+              "code": 24
+            },
+            {
+              "name": "Unknown",
+              "code": 0
+            },
+            {
+              "name": "Other",
+              "code": -1
+            },
+            {
+              "name": "4x4\"",
+              "code": 44
+            },
+            {
+              "name": "4x12\"",
+              "code": 412
+            },
+            {
+              "name": "8x14\"",
+              "code": 814
+            },
+            {
+              "name": "14x6\"",
+              "code": 146
+            },
+            {
+              "name": "14x14\"",
+              "code": 1414
+            },
+            {
+              "name": "14x16\"",
+              "code": 1416
+            },
+            {
+              "name": "16x20\"",
+              "code": 1620
+            },
+            {
+              "name": "18x20\"",
+              "code": 1820
+            },
+            {
+              "name": "20x6\"",
+              "code": 206
+            },
+            {
+              "name": "5-1/4\"",
+              "code": 5.25
+            }
+          ]
+        },
+        "PipeMaterial": {
+          "codedValues": [
+            {
+              "name": "Cast Ductile Iron",
+              "code": "CD"
+            },
+            {
+              "name": "Cast Iron",
+              "code": "CI"
+            },
+            {
+              "name": "Clay Tile",
+              "code": "CT"
+            },
+            {
+              "name": "Copper",
+              "code": "CU"
+            },
+            {
+              "name": "Ductile Iron",
+              "code": "DI"
+            },
+            {
+              "name": "Galvanized Iron",
+              "code": "GI"
+            },
+            {
+              "name": "Other",
+              "code": "OTH"
+            },
+            {
+              "name": "Lead",
+              "code": "PB"
+            },
+            {
+              "name": "Polyvinyl Chloride",
+              "code": "PVC"
+            },
+            {
+              "name": "Steel",
+              "code": "SP"
+            },
+            {
+              "name": "Transite",
+              "code": "TTE"
+            },
+            {
+              "name": "Unknown",
+              "code": "UNK"
+            }
+          ]
+        },
+        "MaterialLabel": {
+          "codedValues": [
+            {
+              "name": "CDI WM",
+              "code": "CDI WM"
+            },
+            {
+              "name": "CI WM",
+              "code": "CI WM"
+            },
+            {
+              "name": "COP WM",
+              "code": "COP WM"
+            },
+            {
+              "name": "DI WM",
+              "code": "DI WM"
+            },
+            {
+              "name": "LEAD WM",
+              "code": "LEAD WM"
+            },
+            {
+              "name": "PVC WM",
+              "code": "PVC WM"
+            },
+            {
+              "name": "WM",
+              "code": "WM"
+            }
+          ]
+        },
+        "OwnedBy": {
+          "codedValues": [
+            {
+              "name": "City of Janesville",
+              "code": 1
+            },
+            {
+              "name": "Alliant Energy",
+              "code": 2
+            },
+            {
+              "name": "Rock County Electric",
+              "code": 3
+            },
+            {
+              "name": "WI DOT",
+              "code": 4
+            },
+            {
+              "name": "Private",
+              "code": -1
+            },
+            {
+              "name": "Other",
+              "code": -2
+            }
+          ]
+        }
+      },
+      "geometryType": "esriGeometryPolyline",
+      "geometryTypes": [
+        "LineString"
+      ],
+      "validatedScope": "Complete bounded selected-area inventory",
+      "bounds": [
+        -89.035,
+        42.677,
+        -89.01,
+        42.694
+      ],
+      "validatedFeatureCount": 829,
+      "missingGeometry": 0,
+      "allRequestedFieldsRetained": true,
+      "rawOwnershipValues": [
+        null,
+        1
+      ],
+      "sourceInventoryStable": true,
+      "requestCount": 17,
+      "totalBytes": 633416,
+      "receipts": [
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26?f=json",
+          "bytes": 23761,
+          "sha256": "965caae559d00c7f9ddfe7dbec2b57780b6b8e3429fdba478e277ef4ed225414",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 14,
+          "sha256": "e721dba637efad2ce3344c1f7c4b7a66d578894c8da78f488550f88f274bd9aa",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 35286,
+          "sha256": "c70e97c5adabc1174c919336832ee8695cc70d43c0b2f98b9b9dab59bcb28ba9",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26?f=json",
+          "bytes": 23761,
+          "sha256": "965caae559d00c7f9ddfe7dbec2b57780b6b8e3429fdba478e277ef4ed225414",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-89.03499999999997%2C42.677%2C-89.00999999999999%2C42.694&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 5020,
+          "sha256": "82c17fedb638081037ceae88c0a73fee51b1258e089bb8fa947a8b15e258c351",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=29015%2C29016%2C29017%2C29018%2C29019%2C29020%2C29021%2C29022%2C29023%2C29024%2C29025%2C29026%2C29027%2C29115%2C29139%2C29140%2C29141%2C29142%2C29143%2C29144%2C29145%2C29148%2C29186%2C29187%2C29188%2C29189%2C29190%2C29191%2C29192%2C29193%2C29194%2C29195%2C29198%2C29276%2C29284%2C29312%2C29319%2C30301%2C30303%2C30304%2C30305%2C30306%2C30311%2C30316%2C30318%2C30319%2C30320%2C30333%2C30334%2C30335%2C30336%2C30453%2C30458%2C30459%2C30460%2C30461%2C30466%2C30467%2C30468%2C30469%2C30470%2C30471%2C30472%2C30473%2C30474%2C30475%2C30580%2C30624%2C30625%2C30626%2C30627%2C30628%2C30630%2C30635%2C30636%2C30640%2C30641%2C30642%2C30643%2C30644%2C30645%2C30646%2C30647%2C30648%2C30649%2C30735%2C30736%2C30737%2C30738%2C30739%2C30740%2C30741%2C30742%2C30743%2C30744%2C30746%2C30757%2C31014%2C31015%2C31016&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 56221,
+          "sha256": "2cb38a8a7fe0967d33946ac1fd0d52218c77be28bb0ef9e882ef4cc089fc6cb3",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=31017%2C31018%2C31019%2C31020%2C31025%2C31027%2C31028%2C31029%2C31033%2C31034%2C31250%2C31255%2C31256%2C31279%2C31280%2C31337%2C31338%2C31371%2C31372%2C31373%2C31374%2C31375%2C31376%2C31377%2C31378%2C31379%2C31380%2C31437%2C31488%2C31551%2C31568%2C31657%2C31661%2C31662%2C31663%2C31729%2C31730%2C31731%2C31732%2C31733%2C31735%2C31745%2C31750%2C31751%2C31763%2C31764%2C31772%2C31773%2C31777%2C31778%2C31779%2C31780%2C31781%2C31782%2C31783%2C31820%2C31829%2C31830%2C31831%2C31832%2C31833%2C31834%2C31835%2C31836%2C31844%2C31845%2C31846%2C31852%2C31856%2C31857%2C31858%2C31859%2C31885%2C31886%2C31887%2C31888%2C31889%2C31890%2C31891%2C31913%2C31914%2C31915%2C31916%2C31918%2C31919%2C31920%2C31921%2C31922%2C31923%2C31924%2C31925%2C31926%2C31927%2C31952%2C31953%2C31954%2C31957%2C31958%2C31959%2C31960&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 62067,
+          "sha256": "c20a54156621ee090297d6e01b272f5a9ae0d6ae1eb3615dd639f26f3bd15264",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=31961%2C31967%2C31968%2C31969%2C31976%2C31977%2C31978%2C31979%2C31980%2C31982%2C31983%2C31984%2C31985%2C31986%2C31987%2C31990%2C31991%2C31992%2C31993%2C31994%2C31995%2C31996%2C31999%2C32000%2C32001%2C32002%2C32003%2C32004%2C32020%2C32037%2C32038%2C32039%2C32040%2C32204%2C32205%2C32206%2C32207%2C32208%2C32209%2C32210%2C32211%2C32212%2C32213%2C32214%2C32273%2C32274%2C32275%2C32276%2C32277%2C32278%2C32279%2C32280%2C32281%2C32282%2C32283%2C32342%2C32343%2C32344%2C32345%2C32346%2C32347%2C32348%2C32349%2C32350%2C32354%2C32355%2C32356%2C32357%2C32358%2C32359%2C32360%2C32366%2C32367%2C32368%2C32369%2C32373%2C32374%2C32375%2C32379%2C32380%2C32388%2C32389%2C32390%2C32391%2C32392%2C32393%2C32394%2C32395%2C32396%2C32397%2C32398%2C32399%2C32431%2C32432%2C32463%2C32492%2C32566%2C32569%2C32571%2C32572&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59324,
+          "sha256": "3159a086393d7e53f29c8d3a5b1973db71730c8285279dcfb12fd4051f9afe58",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=32574%2C32575%2C32576%2C32577%2C32578%2C32579%2C32580%2C32581%2C32582%2C32644%2C32645%2C32651%2C32658%2C32659%2C32660%2C32661%2C32662%2C32663%2C32669%2C32670%2C32671%2C32672%2C32673%2C32674%2C32675%2C32676%2C32677%2C32678%2C32679%2C32680%2C32681%2C32689%2C32690%2C32694%2C32711%2C32712%2C32720%2C32733%2C32772%2C32778%2C32779%2C32813%2C32834%2C32838%2C32839%2C32854%2C32855%2C32880%2C32881%2C32882%2C32883%2C32884%2C32922%2C32928%2C32929%2C32930%2C32931%2C32932%2C32933%2C32934%2C32935%2C32942%2C32952%2C32964%2C32966%2C32972%2C32974%2C32975%2C32976%2C32977%2C32978%2C32979%2C32980%2C32981%2C32982%2C32983%2C32984%2C32985%2C32986%2C32987%2C32988%2C32989%2C32990%2C32991%2C32992%2C32993%2C33009%2C33010%2C33011%2C33012%2C33013%2C33030%2C33031%2C33032%2C33033%2C33034%2C33035%2C33083%2C33084%2C33086&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 55180,
+          "sha256": "026c087848185d1e940c75311850c5aca20a03e8b1a0736b30d2e101971bfa34",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=33090%2C33091%2C33092%2C33093%2C33101%2C33123%2C33124%2C33125%2C33126%2C33127%2C33128%2C33129%2C33130%2C33131%2C33132%2C33133%2C33134%2C33135%2C33136%2C33137%2C33138%2C33139%2C33140%2C33141%2C33142%2C33143%2C33144%2C33146%2C33147%2C33148%2C33149%2C33150%2C33151%2C33152%2C33153%2C33154%2C33155%2C33156%2C33157%2C33158%2C33159%2C33160%2C33161%2C33162%2C33163%2C33164%2C33165%2C33166%2C33167%2C33168%2C33171%2C33172%2C33173%2C33223%2C33256%2C33257%2C33258%2C33261%2C33262%2C33265%2C33266%2C33267%2C33268%2C33326%2C33327%2C33328%2C33329%2C33330%2C33331%2C33332%2C33333%2C33334%2C33373%2C33374%2C33375%2C33376%2C33377%2C33379%2C33380%2C33381%2C33382%2C33383%2C33384%2C33385%2C33386%2C33387%2C33421%2C33454%2C33455%2C33456%2C33457%2C33458%2C33459%2C33460%2C33461%2C33462%2C33463%2C33464%2C33487%2C33488&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 55093,
+          "sha256": "d977c9d006b25f72b5a8b0d9961dd0c4f7fa5d9132b9637fc79621739b9f682b",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=33489%2C33490%2C33491%2C33492%2C33493%2C33494%2C33495%2C33496%2C33497%2C33498%2C33499%2C33500%2C33501%2C33502%2C33503%2C33504%2C33505%2C33506%2C33507%2C33508%2C33509%2C33510%2C33511%2C33512%2C33513%2C33518%2C33519%2C33520%2C33522%2C33523%2C33524%2C33525%2C33526%2C33527%2C33537%2C33551%2C33552%2C33553%2C33554%2C33562%2C33563%2C33564%2C33565%2C33566%2C33689%2C33690%2C33691%2C33692%2C33693%2C33694%2C33695%2C33696%2C33697%2C33698%2C33699%2C33700%2C33701%2C33702%2C33703%2C33704%2C33705%2C33706%2C33727%2C33728%2C33729%2C33730%2C33731%2C33732%2C33733%2C33734%2C33735%2C33736%2C33737%2C33738%2C33739%2C33740%2C33741%2C33742%2C33743%2C33744%2C33745%2C33746%2C33747%2C33748%2C33749%2C33750%2C33751%2C33752%2C33753%2C33754%2C33755%2C33756%2C33757%2C33766%2C33767%2C33768%2C33769%2C33786%2C33787%2C33788&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 61741,
+          "sha256": "e188d42a40050498f1be0785417a1cacc7d9f2785bddde8fb16c3f57cd94c381",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=33789%2C33790%2C33791%2C33792%2C33801%2C33802%2C33803%2C33804%2C33805%2C33806%2C33807%2C33808%2C33809%2C33810%2C33811%2C33812%2C33848%2C33851%2C33852%2C33853%2C33854%2C33855%2C33896%2C33897%2C33995%2C33997%2C33999%2C34000%2C34001%2C34002%2C34003%2C34004%2C34005%2C34006%2C34007%2C34008%2C34009%2C34010%2C34011%2C34012%2C34013%2C34069%2C34070%2C34071%2C34072%2C34073%2C34074%2C34075%2C34076%2C34077%2C34078%2C34079%2C34080%2C34081%2C34082%2C34083%2C34084%2C34085%2C34086%2C34087%2C34088%2C34089%2C34090%2C34091%2C34092%2C34093%2C34094%2C34095%2C34096%2C34097%2C34098%2C34099%2C34100%2C34101%2C34102%2C34103%2C34104%2C34105%2C34106%2C34202%2C34203%2C34204%2C34206%2C34235%2C34270%2C34271%2C34273%2C34274%2C34275%2C34291%2C34302%2C34306%2C34307%2C34308%2C34309%2C34310%2C34311%2C34312%2C34313%2C34314&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 55752,
+          "sha256": "394cd9944a58ed49c87b2dba06295075f606a9ccbb8f90eb53a7fc898bb2035c",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=34315%2C34316%2C34317%2C34318%2C34319%2C34320%2C34346%2C34361%2C34362%2C34364%2C34365%2C34366%2C34367%2C34368%2C34369%2C34370%2C34371%2C34372%2C34373%2C34374%2C34375%2C34427%2C34471%2C34472%2C34473%2C34474%2C34475%2C34476%2C34477%2C34482%2C34483%2C34485%2C34486%2C34488%2C34489%2C34490%2C34514%2C34515%2C34517%2C34521%2C34525%2C34527%2C34528%2C34530%2C34531%2C34534%2C34537%2C34538%2C34539%2C34540%2C34541%2C34558%2C34560%2C34609%2C34610%2C34654%2C34655%2C34656%2C34657%2C34658%2C34701%2C34720%2C34721%2C34722%2C34723%2C34724%2C34725%2C34957%2C34958%2C34959%2C34960%2C34961%2C35400%2C35401%2C35408%2C35411%2C35412%2C35413%2C35414%2C35415%2C35416%2C35417%2C35418%2C35419%2C35421%2C35422%2C35423%2C35424%2C35425%2C35426%2C35428%2C35431%2C35432%2C35435%2C35438%2C35441%2C35444%2C35447%2C35448%2C35453&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59569,
+          "sha256": "e4bad7d56090ce3ce815593daf444966a2f418c7812d8d5aca445e4c0c37892d",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=geojson&objectIds=35455%2C35479%2C35480%2C35485%2C35486%2C35487%2C35493%2C35495%2C35987%2C35990%2C35994%2C35995%2C36396%2C36397%2C36398%2C36427%2C36428%2C36443%2C36471%2C36472%2C36473%2C36474%2C36475%2C36476%2C36477%2C36478%2C36479%2C36480%2C36481&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDepthBuried%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 16562,
+          "sha256": "55f64ff4f40de7d5c3885d107b68ff091da3e9736180c9208cb9d0fe2b34be05",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-89.03499999999997%2C42.677%2C-89.00999999999999%2C42.694&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 5020,
+          "sha256": "12849682ad7225c08545f6bf93079e118150309bceae848fe88bbdbef2fc526b",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26?f=json",
+          "bytes": 23761,
+          "sha256": "965caae559d00c7f9ddfe7dbec2b57780b6b8e3429fdba478e277ef4ed225414",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/26/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 35284,
+          "sha256": "226d7b75db2d5d858b570e4589a251a3e7cb2b2705391c226af1315979df1d3c",
+          "cors": "*"
+        }
+      ]
+    },
+    {
+      "id": "us-wi-janesville-sanitary-mains-live",
+      "checkedAt": "2026-10-25T17:02:17.108Z",
+      "sourceUpdatedAt": "2026-10-01T12:44:43.132Z",
+      "endpoint": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4",
+      "fullInventoryCount": 7515,
+      "fullInventorySha256": "5272ef9c39c86c45fdd8f74d5c358ddf7797786800d16e839d4dc9940c91350f",
+      "allPublishedFields": [
+        "OBJECTID",
+        "FacilityID",
+        "InstallDate",
+        "StreetName",
+        "Source",
+        "Diameter",
+        "AsbuiltLength",
+        "UpstreamElevation",
+        "DownstreamDirection",
+        "DownstreamElevation",
+        "Slope",
+        "IsLined",
+        "PipeMaterial",
+        "MaterialLabel",
+        "GNetTask",
+        "GNetDate",
+        "OwnedBy",
+        "GlobalID",
+        "Shape__Length"
+      ],
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "FacilityID",
+          "type": "esriFieldTypeString",
+          "alias": "Facility ID",
+          "sqlType": "sqlTypeOther",
+          "length": 25,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "InstallDate",
+          "type": "esriFieldTypeDate",
+          "alias": "Install Date",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "StreetName",
+          "type": "esriFieldTypeString",
+          "alias": "Street Name",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Source",
+          "type": "esriFieldTypeString",
+          "alias": "Location Source",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dLocationSources",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Location Sources",
+            "codedValues": [
+              {
+                "name": "Aerial",
+                "code": "Aerial"
+              },
+              {
+                "name": "Approximate",
+                "code": "Approximate"
+              },
+              {
+                "name": "Asbuilt",
+                "code": "Asbuilt"
+              },
+              {
+                "name": "Asbuilt City",
+                "code": "Asbuilt City"
+              },
+              {
+                "name": "Asbuilt Other",
+                "code": "Asbuilt Other"
+              },
+              {
+                "name": "GPS",
+                "code": "GPS"
+              },
+              {
+                "name": "Plans",
+                "code": "Plans"
+              },
+              {
+                "name": "Other",
+                "code": "Other"
+              },
+              {
+                "name": "Unknown",
+                "code": "Unknown"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "Diameter",
+          "type": "esriFieldTypeDouble",
+          "alias": "Diameter",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dSanitarySewerDiameter",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Sanitary Sewer Diameters",
+            "codedValues": [
+              {
+                "name": "1-1/2\"",
+                "code": 1
+              },
+              {
+                "name": "2\"",
+                "code": 2
+              },
+              {
+                "name": "3\"",
+                "code": 3
+              },
+              {
+                "name": "4\"",
+                "code": 4
+              },
+              {
+                "name": "6\"",
+                "code": 6
+              },
+              {
+                "name": "8\"",
+                "code": 8
+              },
+              {
+                "name": "10\"",
+                "code": 10
+              },
+              {
+                "name": "12\"",
+                "code": 12
+              },
+              {
+                "name": "14\"",
+                "code": 14
+              },
+              {
+                "name": "15\"",
+                "code": 15
+              },
+              {
+                "name": "16\"",
+                "code": 16
+              },
+              {
+                "name": "18\"",
+                "code": 18
+              },
+              {
+                "name": "20\"",
+                "code": 20
+              },
+              {
+                "name": "21\"",
+                "code": 21
+              },
+              {
+                "name": "24\"",
+                "code": 24
+              },
+              {
+                "name": "30\"",
+                "code": 30
+              },
+              {
+                "name": "42\"",
+                "code": 42
+              },
+              {
+                "name": "48\"",
+                "code": 48
+              },
+              {
+                "name": "54\"",
+                "code": 54
+              },
+              {
+                "name": "72\"",
+                "code": 72
+              },
+              {
+                "name": "Unknown",
+                "code": 0
+              },
+              {
+                "name": "Other",
+                "code": -1
+              },
+              {
+                "name": "27\"",
+                "code": 27
+              },
+              {
+                "name": "33\"",
+                "code": 33
+              },
+              {
+                "name": "36\"",
+                "code": 36
+              },
+              {
+                "name": "56\"",
+                "code": 56
+              }
+            ]
+          },
+          "defaultValue": 8
+        },
+        {
+          "name": "AsbuiltLength",
+          "type": "esriFieldTypeDouble",
+          "alias": "Asbuilt Length",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "UpstreamElevation",
+          "type": "esriFieldTypeDouble",
+          "alias": "Upstream Invert",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DownstreamDirection",
+          "type": "esriFieldTypeString",
+          "alias": "Downstream Direction",
+          "sqlType": "sqlTypeOther",
+          "length": 2,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dStreetDirection",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Street Direction Prefix and Suffix",
+            "codedValues": [
+              {
+                "name": "N",
+                "code": "N"
+              },
+              {
+                "name": "S",
+                "code": "S"
+              },
+              {
+                "name": "E",
+                "code": "E"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "NE",
+                "code": "NE"
+              },
+              {
+                "name": "NW",
+                "code": "NW"
+              },
+              {
+                "name": "SE",
+                "code": "SE"
+              },
+              {
+                "name": "SW",
+                "code": "SW"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "DownstreamElevation",
+          "type": "esriFieldTypeDouble",
+          "alias": "Downstream Invert",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Slope",
+          "type": "esriFieldTypeDouble",
+          "alias": "Slope",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "IsLined",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Is Lined",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dBoolean",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Valid Values are 1(Yes) and 0(No)",
+            "codedValues": [
+              {
+                "name": "No",
+                "code": 0
+              },
+              {
+                "name": "Yes",
+                "code": 1
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "PipeMaterial",
+          "type": "esriFieldTypeString",
+          "alias": "Pipe Material",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dPACPMaterial",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "PACP Material",
+            "codedValues": [
+              {
+                "name": "Acrylonitrile Butadiene Styrene (ABS)",
+                "code": "ABS"
+              },
+              {
+                "name": "Asbestos Cement (AC)",
+                "code": "AC"
+              },
+              {
+                "name": "Brick (BR)",
+                "code": "BR"
+              },
+              {
+                "name": "Cast Iron (CAS)",
+                "code": "CAS"
+              },
+              {
+                "name": "Clay-lined Concrete Pipe (CLC)",
+                "code": "CLC"
+              },
+              {
+                "name": "Corrugated Metal Pipe (CMP)",
+                "code": "CMP"
+              },
+              {
+                "name": "Concrete Pipe (non-reinforced) (CP)",
+                "code": "CP"
+              },
+              {
+                "name": "Concrete Segments (bolted) (CSB)",
+                "code": "CSB"
+              },
+              {
+                "name": "Concrete Segments (unbolted) (CSU)",
+                "code": "CSU"
+              },
+              {
+                "name": "Clay Tile (not vitrified clay) (CT)",
+                "code": "CT"
+              },
+              {
+                "name": "Ductile Iron Pipe (DIP)",
+                "code": "DIP"
+              },
+              {
+                "name": "Fiberglass Reinforced Pipe (FRP)",
+                "code": "FRP"
+              },
+              {
+                "name": "Pitch Fiber (Orangeburg) (OB)",
+                "code": "OB"
+              },
+              {
+                "name": "Pre-stressed Concrete Cylinder Pipe (PCCP)",
+                "code": "PCCP"
+              },
+              {
+                "name": "Polymer Concrete Pipe (PCP)",
+                "code": "PCP"
+              },
+              {
+                "name": "Polyethylene (PE)",
+                "code": "PE"
+              },
+              {
+                "name": "Polypropylene (PP)",
+                "code": "PP"
+              },
+              {
+                "name": "Plastic/Steel Composite (PSC)",
+                "code": "PSC"
+              },
+              {
+                "name": "Polyvinyl Chloride (PVC)",
+                "code": "PVC"
+              },
+              {
+                "name": "Reinforced Concrete Pipe (RCP)",
+                "code": "RCP"
+              },
+              {
+                "name": "Reinforced Plastic Pipe (Truss Pipe) (RPM)",
+                "code": "RPM"
+              },
+              {
+                "name": "Segmented Block (SB)",
+                "code": "SB"
+              },
+              {
+                "name": "Steel Pipe (SP)",
+                "code": "SP"
+              },
+              {
+                "name": "Vitrified Clay Pipe (VCP)",
+                "code": "VCP"
+              },
+              {
+                "name": "Wood (WD)",
+                "code": "WD"
+              },
+              {
+                "name": "Not Known (XXX)",
+                "code": "XXX"
+              },
+              {
+                "name": "Other (ZZZ)",
+                "code": "ZZZ"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "MaterialLabel",
+          "type": "esriFieldTypeString",
+          "alias": "Material Label",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dSanitaryMaterialLabel",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Sanitary Material Labels",
+            "codedValues": [
+              {
+                "name": "CON SAN",
+                "code": "CON SAN"
+              },
+              {
+                "name": "CI SAN",
+                "code": "CI SAN"
+              },
+              {
+                "name": "CLAY SAN",
+                "code": "CLAY SAN"
+              },
+              {
+                "name": "DI SAN",
+                "code": "DI SAN"
+              },
+              {
+                "name": "HDPE SAN",
+                "code": "HDPE SAN"
+              },
+              {
+                "name": "PVC SAN",
+                "code": "PVC SAN"
+              },
+              {
+                "name": "SAN",
+                "code": "SAN"
+              },
+              {
+                "name": "CIPP SAN",
+                "code": "CIPP SAN"
+              },
+              {
+                "name": "RPM SAN",
+                "code": "RPM SAN"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "GNetTask",
+          "type": "esriFieldTypeString",
+          "alias": "GraniteNet Task",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "GNetDate",
+          "type": "esriFieldTypeDate",
+          "alias": "GraniteNet Date",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "OwnedBy",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Owned By",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dUtilityOwner",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Indicates the category/name of organization that owns the asset.",
+            "codedValues": [
+              {
+                "name": "City of Janesville",
+                "code": 1
+              },
+              {
+                "name": "Alliant Energy",
+                "code": 2
+              },
+              {
+                "name": "Rock County Electric",
+                "code": 3
+              },
+              {
+                "name": "WI DOT",
+                "code": 4
+              },
+              {
+                "name": "Private",
+                "code": -1
+              },
+              {
+                "name": "Other",
+                "code": -2
+              }
+            ]
+          },
+          "defaultValue": 1
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Shape__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "fieldDomains": {
+        "Source": {
+          "codedValues": [
+            {
+              "name": "Aerial",
+              "code": "Aerial"
+            },
+            {
+              "name": "Approximate",
+              "code": "Approximate"
+            },
+            {
+              "name": "Asbuilt",
+              "code": "Asbuilt"
+            },
+            {
+              "name": "Asbuilt City",
+              "code": "Asbuilt City"
+            },
+            {
+              "name": "Asbuilt Other",
+              "code": "Asbuilt Other"
+            },
+            {
+              "name": "GPS",
+              "code": "GPS"
+            },
+            {
+              "name": "Plans",
+              "code": "Plans"
+            },
+            {
+              "name": "Other",
+              "code": "Other"
+            },
+            {
+              "name": "Unknown",
+              "code": "Unknown"
+            }
+          ]
+        },
+        "Diameter": {
+          "codedValues": [
+            {
+              "name": "1-1/2\"",
+              "code": 1
+            },
+            {
+              "name": "2\"",
+              "code": 2
+            },
+            {
+              "name": "3\"",
+              "code": 3
+            },
+            {
+              "name": "4\"",
+              "code": 4
+            },
+            {
+              "name": "6\"",
+              "code": 6
+            },
+            {
+              "name": "8\"",
+              "code": 8
+            },
+            {
+              "name": "10\"",
+              "code": 10
+            },
+            {
+              "name": "12\"",
+              "code": 12
+            },
+            {
+              "name": "14\"",
+              "code": 14
+            },
+            {
+              "name": "15\"",
+              "code": 15
+            },
+            {
+              "name": "16\"",
+              "code": 16
+            },
+            {
+              "name": "18\"",
+              "code": 18
+            },
+            {
+              "name": "20\"",
+              "code": 20
+            },
+            {
+              "name": "21\"",
+              "code": 21
+            },
+            {
+              "name": "24\"",
+              "code": 24
+            },
+            {
+              "name": "30\"",
+              "code": 30
+            },
+            {
+              "name": "42\"",
+              "code": 42
+            },
+            {
+              "name": "48\"",
+              "code": 48
+            },
+            {
+              "name": "54\"",
+              "code": 54
+            },
+            {
+              "name": "72\"",
+              "code": 72
+            },
+            {
+              "name": "Unknown",
+              "code": 0
+            },
+            {
+              "name": "Other",
+              "code": -1
+            },
+            {
+              "name": "27\"",
+              "code": 27
+            },
+            {
+              "name": "33\"",
+              "code": 33
+            },
+            {
+              "name": "36\"",
+              "code": 36
+            },
+            {
+              "name": "56\"",
+              "code": 56
+            }
+          ]
+        },
+        "DownstreamDirection": {
+          "codedValues": [
+            {
+              "name": "N",
+              "code": "N"
+            },
+            {
+              "name": "S",
+              "code": "S"
+            },
+            {
+              "name": "E",
+              "code": "E"
+            },
+            {
+              "name": "W",
+              "code": "W"
+            },
+            {
+              "name": "NE",
+              "code": "NE"
+            },
+            {
+              "name": "NW",
+              "code": "NW"
+            },
+            {
+              "name": "SE",
+              "code": "SE"
+            },
+            {
+              "name": "SW",
+              "code": "SW"
+            }
+          ]
+        },
+        "IsLined": {
+          "codedValues": [
+            {
+              "name": "No",
+              "code": 0
+            },
+            {
+              "name": "Yes",
+              "code": 1
+            }
+          ]
+        },
+        "PipeMaterial": {
+          "codedValues": [
+            {
+              "name": "Acrylonitrile Butadiene Styrene (ABS)",
+              "code": "ABS"
+            },
+            {
+              "name": "Asbestos Cement (AC)",
+              "code": "AC"
+            },
+            {
+              "name": "Brick (BR)",
+              "code": "BR"
+            },
+            {
+              "name": "Cast Iron (CAS)",
+              "code": "CAS"
+            },
+            {
+              "name": "Clay-lined Concrete Pipe (CLC)",
+              "code": "CLC"
+            },
+            {
+              "name": "Corrugated Metal Pipe (CMP)",
+              "code": "CMP"
+            },
+            {
+              "name": "Concrete Pipe (non-reinforced) (CP)",
+              "code": "CP"
+            },
+            {
+              "name": "Concrete Segments (bolted) (CSB)",
+              "code": "CSB"
+            },
+            {
+              "name": "Concrete Segments (unbolted) (CSU)",
+              "code": "CSU"
+            },
+            {
+              "name": "Clay Tile (not vitrified clay) (CT)",
+              "code": "CT"
+            },
+            {
+              "name": "Ductile Iron Pipe (DIP)",
+              "code": "DIP"
+            },
+            {
+              "name": "Fiberglass Reinforced Pipe (FRP)",
+              "code": "FRP"
+            },
+            {
+              "name": "Pitch Fiber (Orangeburg) (OB)",
+              "code": "OB"
+            },
+            {
+              "name": "Pre-stressed Concrete Cylinder Pipe (PCCP)",
+              "code": "PCCP"
+            },
+            {
+              "name": "Polymer Concrete Pipe (PCP)",
+              "code": "PCP"
+            },
+            {
+              "name": "Polyethylene (PE)",
+              "code": "PE"
+            },
+            {
+              "name": "Polypropylene (PP)",
+              "code": "PP"
+            },
+            {
+              "name": "Plastic/Steel Composite (PSC)",
+              "code": "PSC"
+            },
+            {
+              "name": "Polyvinyl Chloride (PVC)",
+              "code": "PVC"
+            },
+            {
+              "name": "Reinforced Concrete Pipe (RCP)",
+              "code": "RCP"
+            },
+            {
+              "name": "Reinforced Plastic Pipe (Truss Pipe) (RPM)",
+              "code": "RPM"
+            },
+            {
+              "name": "Segmented Block (SB)",
+              "code": "SB"
+            },
+            {
+              "name": "Steel Pipe (SP)",
+              "code": "SP"
+            },
+            {
+              "name": "Vitrified Clay Pipe (VCP)",
+              "code": "VCP"
+            },
+            {
+              "name": "Wood (WD)",
+              "code": "WD"
+            },
+            {
+              "name": "Not Known (XXX)",
+              "code": "XXX"
+            },
+            {
+              "name": "Other (ZZZ)",
+              "code": "ZZZ"
+            }
+          ]
+        },
+        "MaterialLabel": {
+          "codedValues": [
+            {
+              "name": "CON SAN",
+              "code": "CON SAN"
+            },
+            {
+              "name": "CI SAN",
+              "code": "CI SAN"
+            },
+            {
+              "name": "CLAY SAN",
+              "code": "CLAY SAN"
+            },
+            {
+              "name": "DI SAN",
+              "code": "DI SAN"
+            },
+            {
+              "name": "HDPE SAN",
+              "code": "HDPE SAN"
+            },
+            {
+              "name": "PVC SAN",
+              "code": "PVC SAN"
+            },
+            {
+              "name": "SAN",
+              "code": "SAN"
+            },
+            {
+              "name": "CIPP SAN",
+              "code": "CIPP SAN"
+            },
+            {
+              "name": "RPM SAN",
+              "code": "RPM SAN"
+            }
+          ]
+        },
+        "OwnedBy": {
+          "codedValues": [
+            {
+              "name": "City of Janesville",
+              "code": 1
+            },
+            {
+              "name": "Alliant Energy",
+              "code": 2
+            },
+            {
+              "name": "Rock County Electric",
+              "code": 3
+            },
+            {
+              "name": "WI DOT",
+              "code": 4
+            },
+            {
+              "name": "Private",
+              "code": -1
+            },
+            {
+              "name": "Other",
+              "code": -2
+            }
+          ]
+        }
+      },
+      "geometryType": "esriGeometryPolyline",
+      "geometryTypes": [
+        "LineString"
+      ],
+      "validatedScope": "Complete bounded selected-area inventory",
+      "bounds": [
+        -89.035,
+        42.677,
+        -89.01,
+        42.694
+      ],
+      "validatedFeatureCount": 647,
+      "missingGeometry": 0,
+      "allRequestedFieldsRetained": true,
+      "rawOwnershipValues": [
+        null,
+        1
+      ],
+      "sourceInventoryStable": true,
+      "requestCount": 15,
+      "totalBytes": 628547,
+      "receipts": [
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4?f=json",
+          "bytes": 36982,
+          "sha256": "43ff70f7a49f06f9d0408eb54e1ceb4699c0db9917b74f4fa349661ebd92cbd2",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 14,
+          "sha256": "2eab54630a686cb91e9e6686deec5c7b147d20905cb9a5d6013b8e798c973c51",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 45138,
+          "sha256": "1ee66acd3984664ecad35d071e8b3d2cb32e5941b88300ba4fd771d4fd24163c",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4?f=json",
+          "bytes": 36982,
+          "sha256": "43ff70f7a49f06f9d0408eb54e1ceb4699c0db9917b74f4fa349661ebd92cbd2",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-89.03499999999997%2C42.677%2C-89.00999999999999%2C42.694&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 3928,
+          "sha256": "19bd6a55841c0b408a2661291ea455484054150798829ced9e4a7fbcc0f01d91",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=geojson&objectIds=38283%2C38361%2C38389%2C38390%2C38394%2C38395%2C38396%2C38397%2C38398%2C38399%2C38400%2C38401%2C38402%2C38403%2C38404%2C38405%2C38406%2C38407%2C38408%2C38409%2C38410%2C38411%2C38412%2C38413%2C38420%2C38421%2C38422%2C38442%2C38522%2C38536%2C38539%2C38540%2C38541%2C38563%2C38565%2C38584%2C38782%2C38783%2C38784%2C38785%2C38786%2C38788%2C38998%2C39089%2C39577%2C39581%2C39590%2C39591%2C39595%2C39596%2C39597%2C39598%2C39599%2C39612%2C39613%2C39716%2C39717%2C39718%2C39719%2C39720%2C39721%2C39722%2C39738%2C39748%2C39750%2C39751%2C39752%2C39753%2C39755%2C39756%2C39757%2C39758%2C39759%2C39760%2C39761%2C39762%2C39763%2C39764%2C39765%2C39766%2C39767%2C39768%2C39769%2C39770%2C39771%2C39772%2C39773%2C39774%2C39775%2C39776%2C39777%2C39778%2C39780%2C39782%2C39783%2C39784%2C39785%2C39786%2C39787%2C39788&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CIsLined%2CPipeMaterial%2CMaterialLabel%2CGNetTask%2CGNetDate%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 63593,
+          "sha256": "babbc293c8012f25319622ae66f5e26b43c2141af9e70e377cc9e9e00dfe193e",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=geojson&objectIds=39789%2C39790%2C39820%2C39821%2C39822%2C39823%2C39824%2C39825%2C39830%2C39833%2C39834%2C39835%2C39836%2C39837%2C39838%2C39839%2C39840%2C39892%2C39893%2C39895%2C39896%2C39897%2C39898%2C39899%2C39900%2C39901%2C39902%2C39903%2C39904%2C39905%2C39906%2C39907%2C39908%2C39909%2C39910%2C39912%2C39920%2C39921%2C39922%2C39923%2C39924%2C39925%2C39926%2C39927%2C39928%2C39929%2C39930%2C39931%2C39932%2C39933%2C39934%2C39935%2C39936%2C39937%2C39938%2C39939%2C39940%2C39941%2C39942%2C39943%2C39944%2C39945%2C39946%2C39947%2C39948%2C39949%2C39950%2C39951%2C39952%2C39953%2C39954%2C39955%2C39956%2C39958%2C39959%2C39977%2C40015%2C40016%2C40017%2C40018%2C40020%2C40021%2C40022%2C40023%2C40032%2C40049%2C40104%2C40105%2C40554%2C40555%2C40556%2C40557%2C40558%2C40559%2C40560%2C40561%2C40562%2C40748%2C40769%2C40770&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CIsLined%2CPipeMaterial%2CMaterialLabel%2CGNetTask%2CGNetDate%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 62492,
+          "sha256": "82603c6c107660a723fb7ddde742d64eba47dc133a8048275c60a35275683d1e",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=geojson&objectIds=40771%2C40812%2C40813%2C40939%2C40940%2C40941%2C40942%2C40943%2C40986%2C40988%2C41020%2C41021%2C41023%2C41147%2C41175%2C41194%2C41196%2C41197%2C41677%2C41678%2C41679%2C41776%2C41777%2C41788%2C41789%2C41790%2C41791%2C41856%2C41857%2C41858%2C41859%2C42028%2C42029%2C42174%2C42218%2C42224%2C42225%2C42226%2C42227%2C42230%2C42272%2C42273%2C42274%2C42276%2C42349%2C42355%2C42356%2C42357%2C42367%2C42368%2C42369%2C42370%2C42371%2C42372%2C42373%2C42374%2C42375%2C42376%2C42377%2C42378%2C42379%2C42380%2C42381%2C42382%2C42383%2C42501%2C42502%2C42587%2C42588%2C42627%2C42655%2C42656%2C42657%2C42658%2C42774%2C42777%2C42778%2C42779%2C42784%2C42785%2C42854%2C42855%2C42860%2C42861%2C42866%2C42942%2C42943%2C42944%2C42945%2C42975%2C42976%2C42982%2C42983%2C42984%2C42985%2C42986%2C42989%2C43003%2C43008%2C43009&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CIsLined%2CPipeMaterial%2CMaterialLabel%2CGNetTask%2CGNetDate%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 67157,
+          "sha256": "a5c201d77ece33bbaa2b81b0ffca5d948161977a40d510c1f5a6aa855c268fce",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=geojson&objectIds=43010%2C43013%2C43016%2C43020%2C43022%2C43024%2C43025%2C43026%2C43027%2C43028%2C43029%2C43030%2C43031%2C43032%2C43033%2C43034%2C43035%2C43036%2C43037%2C43038%2C43053%2C43054%2C43059%2C43062%2C43146%2C43155%2C43159%2C43174%2C43289%2C43290%2C43291%2C43296%2C43297%2C43341%2C43343%2C43344%2C43345%2C43346%2C43347%2C43349%2C43351%2C43353%2C43354%2C43388%2C43511%2C43512%2C43520%2C43524%2C43547%2C43548%2C43556%2C43587%2C43662%2C43709%2C43710%2C43711%2C43712%2C43713%2C43724%2C43725%2C43726%2C43727%2C43728%2C43729%2C43730%2C43731%2C43732%2C43733%2C43746%2C43751%2C43761%2C43762%2C43763%2C43767%2C43768%2C43769%2C43770%2C43771%2C43772%2C43776%2C43777%2C43790%2C43794%2C43796%2C43801%2C43811%2C43815%2C43816%2C43827%2C43828%2C43829%2C43830%2C43831%2C43842%2C43850%2C43857%2C43880%2C43881%2C43882%2C43883&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CIsLined%2CPipeMaterial%2CMaterialLabel%2CGNetTask%2CGNetDate%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 65785,
+          "sha256": "30e6d3f0a27bfc78920cda53e8960217a54b5c8535d65ba5062d29cfda4a47ff",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=geojson&objectIds=43884%2C43900%2C43901%2C43902%2C43903%2C43904%2C43905%2C43906%2C43980%2C43981%2C44003%2C44007%2C44017%2C44019%2C44046%2C44049%2C44050%2C44051%2C44052%2C44053%2C44054%2C44100%2C44138%2C44147%2C44155%2C44157%2C44158%2C44266%2C44267%2C44268%2C44278%2C44279%2C44280%2C44281%2C44312%2C44313%2C44314%2C44315%2C44316%2C44317%2C44318%2C44319%2C44334%2C44335%2C44336%2C44337%2C44338%2C44339%2C44340%2C44341%2C44342%2C44343%2C44351%2C44352%2C44353%2C44354%2C44355%2C44356%2C44357%2C44358%2C44359%2C44360%2C44361%2C44362%2C44363%2C44364%2C44365%2C44366%2C44367%2C44368%2C44369%2C44370%2C44386%2C44387%2C44388%2C44389%2C44390%2C44391%2C44392%2C44393%2C44418%2C44419%2C44420%2C44421%2C44422%2C44423%2C44424%2C44425%2C44426%2C44427%2C44479%2C44500%2C44501%2C44502%2C44509%2C44510%2C44511%2C44512%2C44513%2C44514&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CIsLined%2CPipeMaterial%2CMaterialLabel%2CGNetTask%2CGNetDate%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 65483,
+          "sha256": "17cb3cd1de4edf808d09be1270b3f8d6dd04d3156911dec4da0f473eae3b72d6",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=geojson&objectIds=44515%2C44830%2C44843%2C44847%2C44848%2C44888%2C44924%2C44938%2C44976%2C45130%2C45131%2C45158%2C45159%2C45171%2C45172%2C45173%2C45174%2C45175%2C45176%2C45177%2C45178%2C45179%2C45180%2C45181%2C45182%2C45183%2C45184%2C45185%2C45186%2C45187%2C45188%2C45192%2C45213%2C45228%2C45229%2C45256%2C45277%2C45280%2C45284%2C45285%2C45286%2C45300%2C45303%2C45304%2C45305%2C45314%2C45516%2C45517%2C45518%2C45530%2C45531%2C45532%2C45533%2C45534%2C45535%2C45536%2C45537%2C45538%2C45539%2C45540%2C45541%2C45542%2C45543%2C45544%2C45546%2C45549%2C45550%2C45551%2C45552%2C45553%2C45554%2C45555%2C45556%2C45557%2C45558%2C45565%2C45566%2C45575%2C45576%2C45577%2C45578%2C45601%2C45645%2C45649%2C45650%2C45651%2C45652%2C45653%2C45684%2C45685%2C45691%2C45695%2C45696%2C45697%2C45698%2C45699%2C45707%2C45709%2C45710%2C45713&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CIsLined%2CPipeMaterial%2CMaterialLabel%2CGNetTask%2CGNetDate%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 64989,
+          "sha256": "8c21f004e3c08140ab7ccae5ba20a15b5ba8a2059d2848bc1faf5e9ea3cb69a9",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=geojson&objectIds=45714%2C45717%2C45731%2C45732%2C45733%2C45734%2C45735%2C45736%2C45741%2C45743%2C45744%2C45745%2C45747%2C45754%2C45755%2C45756%2C45767%2C45768%2C45836%2C45837%2C45856%2C45857%2C45859%2C45861%2C45862%2C45864%2C45865%2C45866%2C45867%2C45876%2C45877%2C45878%2C45879%2C45880%2C45881%2C45882%2C45883%2C45885%2C45886%2C45887%2C45888%2C45889%2C45890%2C45950%2C45952%2C46377%2C46378&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CIsLined%2CPipeMaterial%2CMaterialLabel%2CGNetTask%2CGNetDate%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 29958,
+          "sha256": "ac45a9608ecfa31004e5a6140532197b3a10c69074e1a80d4fa5f8e9ba7f9132",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-89.03499999999997%2C42.677%2C-89.00999999999999%2C42.694&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 3928,
+          "sha256": "4f61644ea0c08af531b6c0aca79ab1a81bc886409e2b2ecfe4b1dd8058bc5f75",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4?f=json",
+          "bytes": 36982,
+          "sha256": "43ff70f7a49f06f9d0408eb54e1ceb4699c0db9917b74f4fa349661ebd92cbd2",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 45136,
+          "sha256": "95a110e16397f98217ed3aac2e6dccda6ac282802a53359e2a924e76f244e5de",
+          "cors": "*"
+        }
+      ]
+    },
+    {
+      "id": "us-wi-janesville-sanitary-force-mains-live",
+      "checkedAt": "2026-10-25T17:02:18.921Z",
+      "sourceUpdatedAt": "2026-10-01T12:44:43.273Z",
+      "endpoint": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5",
+      "fullInventoryCount": 18,
+      "fullInventorySha256": "21ce0b29a926ccb9db906a69e3687dd8de713f7e8b7d4ce316a83312cbf67022",
+      "allPublishedFields": [
+        "OBJECTID",
+        "FacilityID",
+        "InstallDate",
+        "StreetName",
+        "Source",
+        "Diameter",
+        "AsbuiltLength",
+        "DownstreamDirection",
+        "PipeMaterial",
+        "MaterialLabel",
+        "OwnedBy",
+        "GlobalID",
+        "Shape__Length"
+      ],
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "FacilityID",
+          "type": "esriFieldTypeString",
+          "alias": "Facility ID",
+          "sqlType": "sqlTypeOther",
+          "length": 25,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "InstallDate",
+          "type": "esriFieldTypeDate",
+          "alias": "Install Date",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "StreetName",
+          "type": "esriFieldTypeString",
+          "alias": "Street Name",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Source",
+          "type": "esriFieldTypeString",
+          "alias": "Location Source",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dLocationSources",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Location Sources",
+            "codedValues": [
+              {
+                "name": "Aerial",
+                "code": "Aerial"
+              },
+              {
+                "name": "Approximate",
+                "code": "Approximate"
+              },
+              {
+                "name": "Asbuilt",
+                "code": "Asbuilt"
+              },
+              {
+                "name": "Asbuilt City",
+                "code": "Asbuilt City"
+              },
+              {
+                "name": "Asbuilt Other",
+                "code": "Asbuilt Other"
+              },
+              {
+                "name": "GPS",
+                "code": "GPS"
+              },
+              {
+                "name": "Plans",
+                "code": "Plans"
+              },
+              {
+                "name": "Other",
+                "code": "Other"
+              },
+              {
+                "name": "Unknown",
+                "code": "Unknown"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "Diameter",
+          "type": "esriFieldTypeDouble",
+          "alias": "Diameter",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dSanitarySewerDiameter",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Sanitary Sewer Diameters",
+            "codedValues": [
+              {
+                "name": "1-1/2\"",
+                "code": 1
+              },
+              {
+                "name": "2\"",
+                "code": 2
+              },
+              {
+                "name": "3\"",
+                "code": 3
+              },
+              {
+                "name": "4\"",
+                "code": 4
+              },
+              {
+                "name": "6\"",
+                "code": 6
+              },
+              {
+                "name": "8\"",
+                "code": 8
+              },
+              {
+                "name": "10\"",
+                "code": 10
+              },
+              {
+                "name": "12\"",
+                "code": 12
+              },
+              {
+                "name": "14\"",
+                "code": 14
+              },
+              {
+                "name": "15\"",
+                "code": 15
+              },
+              {
+                "name": "16\"",
+                "code": 16
+              },
+              {
+                "name": "18\"",
+                "code": 18
+              },
+              {
+                "name": "20\"",
+                "code": 20
+              },
+              {
+                "name": "21\"",
+                "code": 21
+              },
+              {
+                "name": "24\"",
+                "code": 24
+              },
+              {
+                "name": "30\"",
+                "code": 30
+              },
+              {
+                "name": "42\"",
+                "code": 42
+              },
+              {
+                "name": "48\"",
+                "code": 48
+              },
+              {
+                "name": "54\"",
+                "code": 54
+              },
+              {
+                "name": "72\"",
+                "code": 72
+              },
+              {
+                "name": "Unknown",
+                "code": 0
+              },
+              {
+                "name": "Other",
+                "code": -1
+              },
+              {
+                "name": "27\"",
+                "code": 27
+              },
+              {
+                "name": "33\"",
+                "code": 33
+              },
+              {
+                "name": "36\"",
+                "code": 36
+              },
+              {
+                "name": "56\"",
+                "code": 56
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "AsbuiltLength",
+          "type": "esriFieldTypeDouble",
+          "alias": "Asbuilt Length",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DownstreamDirection",
+          "type": "esriFieldTypeString",
+          "alias": "Downstream Direction",
+          "sqlType": "sqlTypeOther",
+          "length": 2,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dStreetDirection",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Street Direction Prefix and Suffix",
+            "codedValues": [
+              {
+                "name": "N",
+                "code": "N"
+              },
+              {
+                "name": "S",
+                "code": "S"
+              },
+              {
+                "name": "E",
+                "code": "E"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "NE",
+                "code": "NE"
+              },
+              {
+                "name": "NW",
+                "code": "NW"
+              },
+              {
+                "name": "SE",
+                "code": "SE"
+              },
+              {
+                "name": "SW",
+                "code": "SW"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "PipeMaterial",
+          "type": "esriFieldTypeString",
+          "alias": "Pipe Material",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dSanitaryMaterial",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Sanitary Material Types",
+            "codedValues": [
+              {
+                "name": "Asbestos Cement",
+                "code": "AC"
+              },
+              {
+                "name": "Cast Ductile Iron",
+                "code": "CD"
+              },
+              {
+                "name": "Cast Iron",
+                "code": "CI"
+              },
+              {
+                "name": "Concrete",
+                "code": "CON"
+              },
+              {
+                "name": "Concrete Segment",
+                "code": "CSU"
+              },
+              {
+                "name": "Clay Tile",
+                "code": "CT"
+              },
+              {
+                "name": "Ductile Iron",
+                "code": "DI"
+              },
+              {
+                "name": "Concrete",
+                "code": "EXC"
+              },
+              {
+                "name": "Fiberglass Reinforced",
+                "code": "FRP"
+              },
+              {
+                "name": "High Density Polyethylene",
+                "code": "HDP"
+              },
+              {
+                "name": "Other",
+                "code": "OTH"
+              },
+              {
+                "name": "Polyethylene",
+                "code": "PE"
+              },
+              {
+                "name": "Polyvinyl Chloride",
+                "code": "PVC"
+              },
+              {
+                "name": "Reinforced Concrete",
+                "code": "RC"
+              },
+              {
+                "name": "Reinforced Plastic (truss)",
+                "code": "RP"
+              },
+              {
+                "name": "Truss",
+                "code": "TRS"
+              },
+              {
+                "name": "Transite",
+                "code": "TTE"
+              },
+              {
+                "name": "Unknown",
+                "code": "UNK"
+              },
+              {
+                "name": "Vitrified Clay",
+                "code": "VC"
+              },
+              {
+                "name": "Cured in Place Pipe",
+                "code": "CIPP"
+              },
+              {
+                "name": "Reinforced Plastic Mortar",
+                "code": "RPM"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "MaterialLabel",
+          "type": "esriFieldTypeString",
+          "alias": "Material Label",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dSanitaryMaterialLabel",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Sanitary Material Labels",
+            "codedValues": [
+              {
+                "name": "CON SAN",
+                "code": "CON SAN"
+              },
+              {
+                "name": "CI SAN",
+                "code": "CI SAN"
+              },
+              {
+                "name": "CLAY SAN",
+                "code": "CLAY SAN"
+              },
+              {
+                "name": "DI SAN",
+                "code": "DI SAN"
+              },
+              {
+                "name": "HDPE SAN",
+                "code": "HDPE SAN"
+              },
+              {
+                "name": "PVC SAN",
+                "code": "PVC SAN"
+              },
+              {
+                "name": "SAN",
+                "code": "SAN"
+              },
+              {
+                "name": "CIPP SAN",
+                "code": "CIPP SAN"
+              },
+              {
+                "name": "RPM SAN",
+                "code": "RPM SAN"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "OwnedBy",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Owned By",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dUtilityOwner",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Indicates the category/name of organization that owns the asset.",
+            "codedValues": [
+              {
+                "name": "City of Janesville",
+                "code": 1
+              },
+              {
+                "name": "Alliant Energy",
+                "code": 2
+              },
+              {
+                "name": "Rock County Electric",
+                "code": 3
+              },
+              {
+                "name": "WI DOT",
+                "code": 4
+              },
+              {
+                "name": "Private",
+                "code": -1
+              },
+              {
+                "name": "Other",
+                "code": -2
+              }
+            ]
+          },
+          "defaultValue": 1
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Shape__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "fieldDomains": {
+        "Source": {
+          "codedValues": [
+            {
+              "name": "Aerial",
+              "code": "Aerial"
+            },
+            {
+              "name": "Approximate",
+              "code": "Approximate"
+            },
+            {
+              "name": "Asbuilt",
+              "code": "Asbuilt"
+            },
+            {
+              "name": "Asbuilt City",
+              "code": "Asbuilt City"
+            },
+            {
+              "name": "Asbuilt Other",
+              "code": "Asbuilt Other"
+            },
+            {
+              "name": "GPS",
+              "code": "GPS"
+            },
+            {
+              "name": "Plans",
+              "code": "Plans"
+            },
+            {
+              "name": "Other",
+              "code": "Other"
+            },
+            {
+              "name": "Unknown",
+              "code": "Unknown"
+            }
+          ]
+        },
+        "Diameter": {
+          "codedValues": [
+            {
+              "name": "1-1/2\"",
+              "code": 1
+            },
+            {
+              "name": "2\"",
+              "code": 2
+            },
+            {
+              "name": "3\"",
+              "code": 3
+            },
+            {
+              "name": "4\"",
+              "code": 4
+            },
+            {
+              "name": "6\"",
+              "code": 6
+            },
+            {
+              "name": "8\"",
+              "code": 8
+            },
+            {
+              "name": "10\"",
+              "code": 10
+            },
+            {
+              "name": "12\"",
+              "code": 12
+            },
+            {
+              "name": "14\"",
+              "code": 14
+            },
+            {
+              "name": "15\"",
+              "code": 15
+            },
+            {
+              "name": "16\"",
+              "code": 16
+            },
+            {
+              "name": "18\"",
+              "code": 18
+            },
+            {
+              "name": "20\"",
+              "code": 20
+            },
+            {
+              "name": "21\"",
+              "code": 21
+            },
+            {
+              "name": "24\"",
+              "code": 24
+            },
+            {
+              "name": "30\"",
+              "code": 30
+            },
+            {
+              "name": "42\"",
+              "code": 42
+            },
+            {
+              "name": "48\"",
+              "code": 48
+            },
+            {
+              "name": "54\"",
+              "code": 54
+            },
+            {
+              "name": "72\"",
+              "code": 72
+            },
+            {
+              "name": "Unknown",
+              "code": 0
+            },
+            {
+              "name": "Other",
+              "code": -1
+            },
+            {
+              "name": "27\"",
+              "code": 27
+            },
+            {
+              "name": "33\"",
+              "code": 33
+            },
+            {
+              "name": "36\"",
+              "code": 36
+            },
+            {
+              "name": "56\"",
+              "code": 56
+            }
+          ]
+        },
+        "DownstreamDirection": {
+          "codedValues": [
+            {
+              "name": "N",
+              "code": "N"
+            },
+            {
+              "name": "S",
+              "code": "S"
+            },
+            {
+              "name": "E",
+              "code": "E"
+            },
+            {
+              "name": "W",
+              "code": "W"
+            },
+            {
+              "name": "NE",
+              "code": "NE"
+            },
+            {
+              "name": "NW",
+              "code": "NW"
+            },
+            {
+              "name": "SE",
+              "code": "SE"
+            },
+            {
+              "name": "SW",
+              "code": "SW"
+            }
+          ]
+        },
+        "PipeMaterial": {
+          "codedValues": [
+            {
+              "name": "Asbestos Cement",
+              "code": "AC"
+            },
+            {
+              "name": "Cast Ductile Iron",
+              "code": "CD"
+            },
+            {
+              "name": "Cast Iron",
+              "code": "CI"
+            },
+            {
+              "name": "Concrete",
+              "code": "CON"
+            },
+            {
+              "name": "Concrete Segment",
+              "code": "CSU"
+            },
+            {
+              "name": "Clay Tile",
+              "code": "CT"
+            },
+            {
+              "name": "Ductile Iron",
+              "code": "DI"
+            },
+            {
+              "name": "Concrete",
+              "code": "EXC"
+            },
+            {
+              "name": "Fiberglass Reinforced",
+              "code": "FRP"
+            },
+            {
+              "name": "High Density Polyethylene",
+              "code": "HDP"
+            },
+            {
+              "name": "Other",
+              "code": "OTH"
+            },
+            {
+              "name": "Polyethylene",
+              "code": "PE"
+            },
+            {
+              "name": "Polyvinyl Chloride",
+              "code": "PVC"
+            },
+            {
+              "name": "Reinforced Concrete",
+              "code": "RC"
+            },
+            {
+              "name": "Reinforced Plastic (truss)",
+              "code": "RP"
+            },
+            {
+              "name": "Truss",
+              "code": "TRS"
+            },
+            {
+              "name": "Transite",
+              "code": "TTE"
+            },
+            {
+              "name": "Unknown",
+              "code": "UNK"
+            },
+            {
+              "name": "Vitrified Clay",
+              "code": "VC"
+            },
+            {
+              "name": "Cured in Place Pipe",
+              "code": "CIPP"
+            },
+            {
+              "name": "Reinforced Plastic Mortar",
+              "code": "RPM"
+            }
+          ]
+        },
+        "MaterialLabel": {
+          "codedValues": [
+            {
+              "name": "CON SAN",
+              "code": "CON SAN"
+            },
+            {
+              "name": "CI SAN",
+              "code": "CI SAN"
+            },
+            {
+              "name": "CLAY SAN",
+              "code": "CLAY SAN"
+            },
+            {
+              "name": "DI SAN",
+              "code": "DI SAN"
+            },
+            {
+              "name": "HDPE SAN",
+              "code": "HDPE SAN"
+            },
+            {
+              "name": "PVC SAN",
+              "code": "PVC SAN"
+            },
+            {
+              "name": "SAN",
+              "code": "SAN"
+            },
+            {
+              "name": "CIPP SAN",
+              "code": "CIPP SAN"
+            },
+            {
+              "name": "RPM SAN",
+              "code": "RPM SAN"
+            }
+          ]
+        },
+        "OwnedBy": {
+          "codedValues": [
+            {
+              "name": "City of Janesville",
+              "code": 1
+            },
+            {
+              "name": "Alliant Energy",
+              "code": 2
+            },
+            {
+              "name": "Rock County Electric",
+              "code": 3
+            },
+            {
+              "name": "WI DOT",
+              "code": 4
+            },
+            {
+              "name": "Private",
+              "code": -1
+            },
+            {
+              "name": "Other",
+              "code": -2
+            }
+          ]
+        }
+      },
+      "geometryType": "esriGeometryPolyline",
+      "geometryTypes": [
+        "LineString"
+      ],
+      "validatedScope": "Complete source geometry inventory",
+      "bounds": [
+        -89.07614403726134,
+        42.6289647672906,
+        -89.0053010609113,
+        42.7670279547201
+      ],
+      "validatedFeatureCount": 18,
+      "missingGeometry": 0,
+      "allRequestedFieldsRetained": true,
+      "rawOwnershipValues": [
+        1
+      ],
+      "sourceInventoryStable": true,
+      "requestCount": 9,
+      "totalBytes": 53919,
+      "receipts": [
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5?f=json",
+          "bytes": 13432,
+          "sha256": "e47dd89e774fa12ee6622f909b5833bdc31e4c72f27a00ea0a06fd96c3d40938",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 12,
+          "sha256": "19f8817224a7a07445208b8738e329b10f123cce8737a134a2c1048911fa83cc",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 109,
+          "sha256": "4828ea179facd24e2b8e0aad20aaf73d23a734380202f06d9265caeaf227d876",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5?f=json",
+          "bytes": 13432,
+          "sha256": "e47dd89e774fa12ee6622f909b5833bdc31e4c72f27a00ea0a06fd96c3d40938",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-89.07614403726132%2C42.6289647672906%2C-89.00530106091128%2C42.7670279547201&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 107,
+          "sha256": "a46b4b62f0ef78fdc6fc2c0267a0cc110b87c8c296b5d8a5cfb0d3ec07ec55ff",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5/query?f=geojson&objectIds=89%2C90%2C91%2C92%2C93%2C94%2C95%2C96%2C97%2C98%2C99%2C100%2C101%2C102%2C103%2C104%2C105%2C106&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CDownstreamDirection%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 13181,
+          "sha256": "3a2d18592104a8cacd5c46f0b501def45f07cbfa3eb73080acfb810037c9df36",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-89.07614403726132%2C42.6289647672906%2C-89.00530106091128%2C42.7670279547201&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 107,
+          "sha256": "a46b4b62f0ef78fdc6fc2c0267a0cc110b87c8c296b5d8a5cfb0d3ec07ec55ff",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5?f=json",
+          "bytes": 13432,
+          "sha256": "e47dd89e774fa12ee6622f909b5833bdc31e4c72f27a00ea0a06fd96c3d40938",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/5/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 107,
+          "sha256": "5d49d81601e5d566a2a7a1dc6d317b6691416a7279e055fcb373bcf2ffc4f253",
+          "cors": "*"
+        }
+      ]
+    },
+    {
+      "id": "us-wi-janesville-storm-mains-live",
+      "checkedAt": "2026-10-25T17:02:19.938Z",
+      "sourceUpdatedAt": "2026-10-01T12:44:59.103Z",
+      "endpoint": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42",
+      "fullInventoryCount": 12810,
+      "fullInventorySha256": "51cacc6c6b1ebec6c72dc41fb4f6c43d4a2970ee1a7faf1e5a9d60b7dbf59abd",
+      "allPublishedFields": [
+        "OBJECTID",
+        "FacilityID",
+        "StormMainType",
+        "InstallDate",
+        "StreetName",
+        "Source",
+        "Diameter",
+        "AsbuiltLength",
+        "UpstreamElevation",
+        "DownstreamDirection",
+        "DownstreamElevation",
+        "Slope",
+        "PipeMaterial",
+        "MaterialLabel",
+        "OwnedBy",
+        "GlobalID",
+        "Shape__Length"
+      ],
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "FacilityID",
+          "type": "esriFieldTypeString",
+          "alias": "Facility ID",
+          "sqlType": "sqlTypeOther",
+          "length": 25,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "StormMainType",
+          "type": "esriFieldTypeInteger",
+          "alias": "Storm Main Type",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": 1
+        },
+        {
+          "name": "InstallDate",
+          "type": "esriFieldTypeDate",
+          "alias": "Install Date",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "StreetName",
+          "type": "esriFieldTypeString",
+          "alias": "Street Name",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Source",
+          "type": "esriFieldTypeString",
+          "alias": "Location Source",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dLocationSources",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Location Sources",
+            "codedValues": [
+              {
+                "name": "Aerial",
+                "code": "Aerial"
+              },
+              {
+                "name": "Approximate",
+                "code": "Approximate"
+              },
+              {
+                "name": "Asbuilt",
+                "code": "Asbuilt"
+              },
+              {
+                "name": "Asbuilt City",
+                "code": "Asbuilt City"
+              },
+              {
+                "name": "Asbuilt Other",
+                "code": "Asbuilt Other"
+              },
+              {
+                "name": "GPS",
+                "code": "GPS"
+              },
+              {
+                "name": "Plans",
+                "code": "Plans"
+              },
+              {
+                "name": "Other",
+                "code": "Other"
+              },
+              {
+                "name": "Unknown",
+                "code": "Unknown"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "Diameter",
+          "type": "esriFieldTypeInteger",
+          "alias": "Diameter",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dStormSewerDiameter",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Storm Sewer Diameters",
+            "codedValues": [
+              {
+                "name": "12\"",
+                "code": 12
+              },
+              {
+                "name": "18\"",
+                "code": 18
+              },
+              {
+                "name": "21\"",
+                "code": 21
+              },
+              {
+                "name": "24\"",
+                "code": 24
+              },
+              {
+                "name": "27\"",
+                "code": 27
+              },
+              {
+                "name": "30\"",
+                "code": 30
+              },
+              {
+                "name": "33\"",
+                "code": 33
+              },
+              {
+                "name": "36\"",
+                "code": 36
+              },
+              {
+                "name": "42\"",
+                "code": 42
+              },
+              {
+                "name": "48\"",
+                "code": 48
+              },
+              {
+                "name": "54\"",
+                "code": 54
+              },
+              {
+                "name": "60\"",
+                "code": 60
+              },
+              {
+                "name": "72\"",
+                "code": 72
+              },
+              {
+                "name": "10\"",
+                "code": 10
+              },
+              {
+                "name": "6\"",
+                "code": 6
+              },
+              {
+                "name": "8\"",
+                "code": 8
+              },
+              {
+                "name": "20\"",
+                "code": 20
+              },
+              {
+                "name": "32\"",
+                "code": 32
+              },
+              {
+                "name": "84\"",
+                "code": 84
+              },
+              {
+                "name": "52\"",
+                "code": 52
+              },
+              {
+                "name": "15\"",
+                "code": 15
+              },
+              {
+                "name": "39\"",
+                "code": 39
+              },
+              {
+                "name": "66\"",
+                "code": 66
+              },
+              {
+                "name": "Unknown",
+                "code": 0
+              },
+              {
+                "name": "Other",
+                "code": -1
+              },
+              {
+                "name": "95x67\"",
+                "code": 9567
+              },
+              {
+                "name": "42x60\"",
+                "code": 4260
+              },
+              {
+                "name": "48x42\"",
+                "code": 4842
+              },
+              {
+                "name": "128x83\"",
+                "code": 12883
+              },
+              {
+                "name": "49x79\"",
+                "code": 4979
+              },
+              {
+                "name": "49x45\"",
+                "code": 4945
+              },
+              {
+                "name": "96x276\"",
+                "code": 96276
+              },
+              {
+                "name": "32x30\"",
+                "code": 3230
+              },
+              {
+                "name": "36x30\"",
+                "code": 3630
+              },
+              {
+                "name": "36x19\"",
+                "code": 3619
+              },
+              {
+                "name": "60x72\"",
+                "code": 6072
+              },
+              {
+                "name": "54x60\"",
+                "code": 5460
+              },
+              {
+                "name": "52x77\"",
+                "code": 5277
+              },
+              {
+                "name": "36x48\"",
+                "code": 3648
+              },
+              {
+                "name": "36x72\"",
+                "code": 3672
+              },
+              {
+                "name": "18x24\"",
+                "code": 1824
+              },
+              {
+                "name": "19x30\"",
+                "code": 1930
+              },
+              {
+                "name": "38x60\"",
+                "code": 3860
+              },
+              {
+                "name": "43x68\"",
+                "code": 4368
+              },
+              {
+                "name": "55x73\"",
+                "code": 5573
+              },
+              {
+                "name": "58x91\"",
+                "code": 5891
+              },
+              {
+                "name": "71x103\"",
+                "code": 71103
+              },
+              {
+                "name": "24x54\"",
+                "code": 2454
+              },
+              {
+                "name": "29x45\"",
+                "code": 2945
+              },
+              {
+                "name": "14x23\"",
+                "code": 1423
+              },
+              {
+                "name": "53x83\"",
+                "code": 5383
+              },
+              {
+                "name": "24x38\"",
+                "code": 2438
+              },
+              {
+                "name": "34x53\"",
+                "code": 3453
+              },
+              {
+                "name": "4\"",
+                "code": 4
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "AsbuiltLength",
+          "type": "esriFieldTypeDouble",
+          "alias": "Asbuilt Length",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "UpstreamElevation",
+          "type": "esriFieldTypeDouble",
+          "alias": "Upstream Invert",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DownstreamDirection",
+          "type": "esriFieldTypeString",
+          "alias": "Downstream Direction",
+          "sqlType": "sqlTypeOther",
+          "length": 2,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dStreetDirection",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Street Direction Prefix and Suffix",
+            "codedValues": [
+              {
+                "name": "N",
+                "code": "N"
+              },
+              {
+                "name": "S",
+                "code": "S"
+              },
+              {
+                "name": "E",
+                "code": "E"
+              },
+              {
+                "name": "W",
+                "code": "W"
+              },
+              {
+                "name": "NE",
+                "code": "NE"
+              },
+              {
+                "name": "NW",
+                "code": "NW"
+              },
+              {
+                "name": "SE",
+                "code": "SE"
+              },
+              {
+                "name": "SW",
+                "code": "SW"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "DownstreamElevation",
+          "type": "esriFieldTypeDouble",
+          "alias": "Downstream Invert",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Slope",
+          "type": "esriFieldTypeDouble",
+          "alias": "Slope",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "PipeMaterial",
+          "type": "esriFieldTypeString",
+          "alias": "Pipe Material",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dStormMaterial",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Storm Material Types",
+            "codedValues": [
+              {
+                "name": "Asbestos Cement",
+                "code": "AC"
+              },
+              {
+                "name": "Brick",
+                "code": "BR"
+              },
+              {
+                "name": "Cast Ductile Iron",
+                "code": "CD"
+              },
+              {
+                "name": "Cast Iron",
+                "code": "CI"
+              },
+              {
+                "name": "Corrugated Metal",
+                "code": "CMP"
+              },
+              {
+                "name": "Concrete",
+                "code": "CON"
+              },
+              {
+                "name": "Concrete Segment Bolted",
+                "code": "CSB"
+              },
+              {
+                "name": "Concrete Segment Unbolted",
+                "code": "CSU"
+              },
+              {
+                "name": "Clay Tile",
+                "code": "CT"
+              },
+              {
+                "name": "Ductile Iron",
+                "code": "DI"
+              },
+              {
+                "name": "Fiberglass Reinforced",
+                "code": "FRP"
+              },
+              {
+                "name": "High Density Polyethylene",
+                "code": "HDP"
+              },
+              {
+                "name": "Other",
+                "code": "OTH"
+              },
+              {
+                "name": "Precast Concrete",
+                "code": "PRE"
+              },
+              {
+                "name": "Polyvinyl Chloride",
+                "code": "PVC"
+              },
+              {
+                "name": "Reinforced Concrete",
+                "code": "RC"
+              },
+              {
+                "name": "Reinforced Plastic (truss)",
+                "code": "RP"
+              },
+              {
+                "name": "Steel",
+                "code": "SP"
+              },
+              {
+                "name": "Unknown",
+                "code": "UNK"
+              },
+              {
+                "name": "Vitrified Clay",
+                "code": "VC"
+              },
+              {
+                "name": "Polypropylene",
+                "code": "PP"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "MaterialLabel",
+          "type": "esriFieldTypeString",
+          "alias": "Material Label",
+          "sqlType": "sqlTypeOther",
+          "length": 15,
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dStormMaterialLabel",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Storm Material Labels",
+            "codedValues": [
+              {
+                "name": "CI STM",
+                "code": "CI STM"
+              },
+              {
+                "name": "CMP STM",
+                "code": "CMP STM"
+              },
+              {
+                "name": "CON STM",
+                "code": "CON STM"
+              },
+              {
+                "name": "CLAY STM",
+                "code": "CLAY STM"
+              },
+              {
+                "name": "DI STM",
+                "code": "DI STM"
+              },
+              {
+                "name": "HDPE STM",
+                "code": "HDPE STM"
+              },
+              {
+                "name": "RCP STM",
+                "code": "RCP STM"
+              },
+              {
+                "name": "PVC STM",
+                "code": "PVC STM"
+              },
+              {
+                "name": "STM",
+                "code": "STM"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "OwnedBy",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Owned By",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": false,
+          "domain": {
+            "type": "codedValue",
+            "name": "dUtilityOwner",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Indicates the category/name of organization that owns the asset.",
+            "codedValues": [
+              {
+                "name": "City of Janesville",
+                "code": 1
+              },
+              {
+                "name": "Alliant Energy",
+                "code": 2
+              },
+              {
+                "name": "Rock County Electric",
+                "code": 3
+              },
+              {
+                "name": "WI DOT",
+                "code": 4
+              },
+              {
+                "name": "Private",
+                "code": -1
+              },
+              {
+                "name": "Other",
+                "code": -2
+              }
+            ]
+          },
+          "defaultValue": 1
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Shape__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape__Length",
+          "sqlType": "sqlTypeDouble",
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "fieldDomains": {
+        "Source": {
+          "codedValues": [
+            {
+              "name": "Aerial",
+              "code": "Aerial"
+            },
+            {
+              "name": "Approximate",
+              "code": "Approximate"
+            },
+            {
+              "name": "Asbuilt",
+              "code": "Asbuilt"
+            },
+            {
+              "name": "Asbuilt City",
+              "code": "Asbuilt City"
+            },
+            {
+              "name": "Asbuilt Other",
+              "code": "Asbuilt Other"
+            },
+            {
+              "name": "GPS",
+              "code": "GPS"
+            },
+            {
+              "name": "Plans",
+              "code": "Plans"
+            },
+            {
+              "name": "Other",
+              "code": "Other"
+            },
+            {
+              "name": "Unknown",
+              "code": "Unknown"
+            }
+          ]
+        },
+        "Diameter": {
+          "codedValues": [
+            {
+              "name": "12\"",
+              "code": 12
+            },
+            {
+              "name": "18\"",
+              "code": 18
+            },
+            {
+              "name": "21\"",
+              "code": 21
+            },
+            {
+              "name": "24\"",
+              "code": 24
+            },
+            {
+              "name": "27\"",
+              "code": 27
+            },
+            {
+              "name": "30\"",
+              "code": 30
+            },
+            {
+              "name": "33\"",
+              "code": 33
+            },
+            {
+              "name": "36\"",
+              "code": 36
+            },
+            {
+              "name": "42\"",
+              "code": 42
+            },
+            {
+              "name": "48\"",
+              "code": 48
+            },
+            {
+              "name": "54\"",
+              "code": 54
+            },
+            {
+              "name": "60\"",
+              "code": 60
+            },
+            {
+              "name": "72\"",
+              "code": 72
+            },
+            {
+              "name": "10\"",
+              "code": 10
+            },
+            {
+              "name": "6\"",
+              "code": 6
+            },
+            {
+              "name": "8\"",
+              "code": 8
+            },
+            {
+              "name": "20\"",
+              "code": 20
+            },
+            {
+              "name": "32\"",
+              "code": 32
+            },
+            {
+              "name": "84\"",
+              "code": 84
+            },
+            {
+              "name": "52\"",
+              "code": 52
+            },
+            {
+              "name": "15\"",
+              "code": 15
+            },
+            {
+              "name": "39\"",
+              "code": 39
+            },
+            {
+              "name": "66\"",
+              "code": 66
+            },
+            {
+              "name": "Unknown",
+              "code": 0
+            },
+            {
+              "name": "Other",
+              "code": -1
+            },
+            {
+              "name": "95x67\"",
+              "code": 9567
+            },
+            {
+              "name": "42x60\"",
+              "code": 4260
+            },
+            {
+              "name": "48x42\"",
+              "code": 4842
+            },
+            {
+              "name": "128x83\"",
+              "code": 12883
+            },
+            {
+              "name": "49x79\"",
+              "code": 4979
+            },
+            {
+              "name": "49x45\"",
+              "code": 4945
+            },
+            {
+              "name": "96x276\"",
+              "code": 96276
+            },
+            {
+              "name": "32x30\"",
+              "code": 3230
+            },
+            {
+              "name": "36x30\"",
+              "code": 3630
+            },
+            {
+              "name": "36x19\"",
+              "code": 3619
+            },
+            {
+              "name": "60x72\"",
+              "code": 6072
+            },
+            {
+              "name": "54x60\"",
+              "code": 5460
+            },
+            {
+              "name": "52x77\"",
+              "code": 5277
+            },
+            {
+              "name": "36x48\"",
+              "code": 3648
+            },
+            {
+              "name": "36x72\"",
+              "code": 3672
+            },
+            {
+              "name": "18x24\"",
+              "code": 1824
+            },
+            {
+              "name": "19x30\"",
+              "code": 1930
+            },
+            {
+              "name": "38x60\"",
+              "code": 3860
+            },
+            {
+              "name": "43x68\"",
+              "code": 4368
+            },
+            {
+              "name": "55x73\"",
+              "code": 5573
+            },
+            {
+              "name": "58x91\"",
+              "code": 5891
+            },
+            {
+              "name": "71x103\"",
+              "code": 71103
+            },
+            {
+              "name": "24x54\"",
+              "code": 2454
+            },
+            {
+              "name": "29x45\"",
+              "code": 2945
+            },
+            {
+              "name": "14x23\"",
+              "code": 1423
+            },
+            {
+              "name": "53x83\"",
+              "code": 5383
+            },
+            {
+              "name": "24x38\"",
+              "code": 2438
+            },
+            {
+              "name": "34x53\"",
+              "code": 3453
+            },
+            {
+              "name": "4\"",
+              "code": 4
+            }
+          ]
+        },
+        "DownstreamDirection": {
+          "codedValues": [
+            {
+              "name": "N",
+              "code": "N"
+            },
+            {
+              "name": "S",
+              "code": "S"
+            },
+            {
+              "name": "E",
+              "code": "E"
+            },
+            {
+              "name": "W",
+              "code": "W"
+            },
+            {
+              "name": "NE",
+              "code": "NE"
+            },
+            {
+              "name": "NW",
+              "code": "NW"
+            },
+            {
+              "name": "SE",
+              "code": "SE"
+            },
+            {
+              "name": "SW",
+              "code": "SW"
+            }
+          ]
+        },
+        "PipeMaterial": {
+          "codedValues": [
+            {
+              "name": "Asbestos Cement",
+              "code": "AC"
+            },
+            {
+              "name": "Brick",
+              "code": "BR"
+            },
+            {
+              "name": "Cast Ductile Iron",
+              "code": "CD"
+            },
+            {
+              "name": "Cast Iron",
+              "code": "CI"
+            },
+            {
+              "name": "Corrugated Metal",
+              "code": "CMP"
+            },
+            {
+              "name": "Concrete",
+              "code": "CON"
+            },
+            {
+              "name": "Concrete Segment Bolted",
+              "code": "CSB"
+            },
+            {
+              "name": "Concrete Segment Unbolted",
+              "code": "CSU"
+            },
+            {
+              "name": "Clay Tile",
+              "code": "CT"
+            },
+            {
+              "name": "Ductile Iron",
+              "code": "DI"
+            },
+            {
+              "name": "Fiberglass Reinforced",
+              "code": "FRP"
+            },
+            {
+              "name": "High Density Polyethylene",
+              "code": "HDP"
+            },
+            {
+              "name": "Other",
+              "code": "OTH"
+            },
+            {
+              "name": "Precast Concrete",
+              "code": "PRE"
+            },
+            {
+              "name": "Polyvinyl Chloride",
+              "code": "PVC"
+            },
+            {
+              "name": "Reinforced Concrete",
+              "code": "RC"
+            },
+            {
+              "name": "Reinforced Plastic (truss)",
+              "code": "RP"
+            },
+            {
+              "name": "Steel",
+              "code": "SP"
+            },
+            {
+              "name": "Unknown",
+              "code": "UNK"
+            },
+            {
+              "name": "Vitrified Clay",
+              "code": "VC"
+            },
+            {
+              "name": "Polypropylene",
+              "code": "PP"
+            }
+          ]
+        },
+        "MaterialLabel": {
+          "codedValues": [
+            {
+              "name": "CI STM",
+              "code": "CI STM"
+            },
+            {
+              "name": "CMP STM",
+              "code": "CMP STM"
+            },
+            {
+              "name": "CON STM",
+              "code": "CON STM"
+            },
+            {
+              "name": "CLAY STM",
+              "code": "CLAY STM"
+            },
+            {
+              "name": "DI STM",
+              "code": "DI STM"
+            },
+            {
+              "name": "HDPE STM",
+              "code": "HDPE STM"
+            },
+            {
+              "name": "RCP STM",
+              "code": "RCP STM"
+            },
+            {
+              "name": "PVC STM",
+              "code": "PVC STM"
+            },
+            {
+              "name": "STM",
+              "code": "STM"
+            }
+          ]
+        },
+        "OwnedBy": {
+          "codedValues": [
+            {
+              "name": "City of Janesville",
+              "code": 1
+            },
+            {
+              "name": "Alliant Energy",
+              "code": 2
+            },
+            {
+              "name": "Rock County Electric",
+              "code": 3
+            },
+            {
+              "name": "WI DOT",
+              "code": 4
+            },
+            {
+              "name": "Private",
+              "code": -1
+            },
+            {
+              "name": "Other",
+              "code": -2
+            }
+          ]
+        }
+      },
+      "geometryType": "esriGeometryPolyline",
+      "geometryTypes": [
+        "LineString"
+      ],
+      "validatedScope": "Complete bounded selected-area inventory",
+      "bounds": [
+        -89.035,
+        42.677,
+        -89.01,
+        42.694
+      ],
+      "validatedFeatureCount": 1563,
+      "missingGeometry": 0,
+      "allRequestedFieldsRetained": true,
+      "rawOwnershipValues": [
+        null,
+        1
+      ],
+      "sourceInventoryStable": true,
+      "requestCount": 24,
+      "totalBytes": 1228630,
+      "receipts": [
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42?f=json",
+          "bytes": 41182,
+          "sha256": "8589c911bb381d6ea13cae207891a210c1c842e6e476d335248f5c62cdb3d08d",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 15,
+          "sha256": "f32e03451058d1d4eb38b06157e60bb2ad32c4b4ce8d75112d2e817447372212",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 76908,
+          "sha256": "7908885f5780664f00cd6d7612cb6c24ae8a592de770b0104aa50e041376cf6f",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42?f=json",
+          "bytes": 41182,
+          "sha256": "8589c911bb381d6ea13cae207891a210c1c842e6e476d335248f5c62cdb3d08d",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-89.03499999999997%2C42.677%2C-89.00999999999999%2C42.694&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 9424,
+          "sha256": "fc3c9dd156397080fe7fc10c66e16d7b2348253eacce730264f8fb6758a089ac",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=73355%2C73361%2C73415%2C73446%2C73451%2C73452%2C73453%2C73454%2C73455%2C73456%2C73457%2C73458%2C73459%2C73460%2C73461%2C73462%2C73481%2C73570%2C73571%2C73574%2C73575%2C73576%2C73578%2C73579%2C73580%2C73581%2C73582%2C73633%2C73634%2C73638%2C73639%2C73732%2C73747%2C73752%2C73753%2C73754%2C73755%2C73768%2C73776%2C73793%2C73794%2C73795%2C73796%2C73824%2C73849%2C73850%2C73851%2C73895%2C73917%2C73918%2C73919%2C73920%2C73998%2C74000%2C74001%2C74011%2C74012%2C74017%2C74018%2C74019%2C74020%2C74021%2C74022%2C74023%2C74024%2C74037%2C74038%2C74048%2C74054%2C74063%2C74337%2C74338%2C74342%2C74343%2C74344%2C74345%2C74398%2C74399%2C74400%2C74401%2C74402%2C74403%2C74404%2C74405%2C74406%2C74407%2C74408%2C74409%2C74410%2C74411%2C74412%2C74413%2C74414%2C74415%2C74416%2C74417%2C74418%2C74419%2C74420%2C74421&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 60873,
+          "sha256": "8a11e2cba81eb44301e6fd443dcd0ba66230b0fe662fb0a599cc6c52207e7de1",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=74422%2C74423%2C74424%2C74425%2C74426%2C74427%2C74428%2C74429%2C74430%2C74431%2C74432%2C74433%2C74434%2C74435%2C74474%2C74475%2C74476%2C74477%2C74478%2C74479%2C74481%2C74482%2C74483%2C74484%2C74485%2C74486%2C74487%2C74488%2C74489%2C74490%2C74491%2C74876%2C74900%2C74903%2C75043%2C75044%2C75045%2C75046%2C75047%2C75125%2C75126%2C75230%2C75315%2C75317%2C75318%2C75348%2C75349%2C75350%2C75352%2C75356%2C75368%2C75369%2C75370%2C75371%2C75372%2C75373%2C75374%2C75420%2C75421%2C75505%2C75529%2C75530%2C75548%2C75549%2C75551%2C75552%2C75553%2C75554%2C75555%2C75556%2C75557%2C75559%2C75560%2C75561%2C75562%2C75563%2C75566%2C75567%2C75813%2C75841%2C75842%2C75843%2C75855%2C75856%2C75954%2C75971%2C75990%2C76025%2C76026%2C76027%2C76066%2C76067%2C76068%2C76069%2C76070%2C76071%2C76072%2C76073%2C76074%2C76082&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59532,
+          "sha256": "e58bcc6dd87208e10b96dcb1107c30fc30c2de2d1875b33d8b8021d8c87984e3",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=76084%2C76085%2C76086%2C76178%2C76184%2C76189%2C76190%2C76196%2C76197%2C76208%2C76209%2C76213%2C76214%2C76215%2C76216%2C76217%2C76218%2C76220%2C76665%2C76674%2C76675%2C76676%2C76677%2C76678%2C76679%2C76680%2C76681%2C76784%2C76785%2C76786%2C76787%2C76788%2C76790%2C76791%2C76792%2C76793%2C76794%2C76795%2C76796%2C76797%2C76798%2C76799%2C76800%2C76801%2C76802%2C76803%2C76804%2C76805%2C76806%2C76807%2C76808%2C76809%2C76810%2C76811%2C76812%2C76813%2C76814%2C76815%2C76816%2C76817%2C76818%2C76819%2C76820%2C76821%2C76822%2C76823%2C76824%2C76825%2C76826%2C76827%2C76828%2C76829%2C76830%2C76831%2C76832%2C76833%2C76834%2C76835%2C76836%2C76837%2C76838%2C76839%2C76840%2C76841%2C76842%2C76843%2C76844%2C76845%2C76900%2C76901%2C76904%2C76906%2C76911%2C76912%2C76913%2C76914%2C76915%2C76916%2C76917%2C76918&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 58364,
+          "sha256": "278730a1d032ea9208c7973a6bafcb7750ea7f498c27f826ed504f235b75995b",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=76919%2C76921%2C76922%2C76924%2C76925%2C76926%2C76927%2C76928%2C76929%2C76930%2C76931%2C76932%2C76933%2C76934%2C76935%2C77565%2C77566%2C77705%2C77718%2C77808%2C77809%2C77810%2C77811%2C77840%2C77932%2C77933%2C77934%2C77935%2C77936%2C77937%2C77955%2C77956%2C77957%2C78135%2C78139%2C78140%2C78141%2C78142%2C78143%2C78151%2C78152%2C78153%2C78154%2C78155%2C78156%2C78157%2C78158%2C78159%2C78160%2C78161%2C78162%2C78163%2C78164%2C78165%2C78166%2C78167%2C78176%2C78201%2C78202%2C78203%2C78204%2C78205%2C78206%2C78207%2C78208%2C78209%2C78210%2C78211%2C78212%2C78213%2C78214%2C78215%2C78216%2C78217%2C78218%2C78219%2C78220%2C78221%2C78222%2C78223%2C78224%2C78225%2C78226%2C78227%2C78228%2C78229%2C78230%2C78231%2C78232%2C78233%2C78234%2C78235%2C78236%2C78237%2C78238%2C78239%2C78240%2C78284%2C78285%2C78286&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59715,
+          "sha256": "622721967f365ff3ea1843fad0495611012f777b1b97bb6f7a26f7d59e511c46",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=78287%2C78288%2C78289%2C78290%2C78291%2C78292%2C78293%2C78294%2C78295%2C78296%2C78297%2C78298%2C78299%2C78300%2C78301%2C78302%2C78303%2C78304%2C78305%2C78306%2C78307%2C78308%2C78309%2C78310%2C78311%2C78312%2C78319%2C78320%2C78321%2C78322%2C78323%2C78329%2C78342%2C78384%2C78385%2C78386%2C78387%2C78388%2C78389%2C78525%2C78526%2C78527%2C78528%2C78529%2C78530%2C78551%2C78565%2C78566%2C78567%2C78568%2C78569%2C78570%2C78571%2C78572%2C78573%2C78574%2C78575%2C78576%2C78577%2C78578%2C78579%2C78580%2C78581%2C78582%2C78593%2C78619%2C78620%2C78621%2C78622%2C78627%2C78628%2C78629%2C78630%2C78641%2C78642%2C78661%2C78662%2C78663%2C78664%2C78665%2C78759%2C78760%2C78761%2C78762%2C78763%2C78845%2C78846%2C78847%2C78848%2C78849%2C78850%2C78851%2C78852%2C78853%2C78854%2C78855%2C78856%2C78857%2C78858%2C78859&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 58660,
+          "sha256": "991570dc94d9caaff8ce2fe3024e0cd275446481c1564b3edae6596f42877836",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=78860%2C79096%2C79209%2C79210%2C79274%2C79280%2C79281%2C79282%2C79283%2C79284%2C79400%2C79401%2C79402%2C79403%2C79404%2C79405%2C79406%2C79428%2C79454%2C79456%2C79457%2C79458%2C79459%2C79460%2C79461%2C79462%2C79463%2C79464%2C79466%2C79467%2C79472%2C79473%2C79474%2C79475%2C79476%2C79477%2C79478%2C79479%2C79533%2C79544%2C79647%2C79648%2C79658%2C79659%2C79660%2C79661%2C79662%2C79663%2C79664%2C79791%2C79792%2C79793%2C79794%2C79795%2C79796%2C79797%2C79798%2C79799%2C79800%2C79801%2C79802%2C79805%2C79814%2C79817%2C79818%2C79821%2C79822%2C79823%2C79824%2C79825%2C79826%2C79827%2C79828%2C79829%2C79839%2C79840%2C79851%2C79852%2C79853%2C79854%2C79979%2C79980%2C79981%2C79982%2C79983%2C79984%2C79985%2C79986%2C79987%2C79988%2C79989%2C79990%2C79991%2C79992%2C79993%2C79994%2C79995%2C79996%2C79997%2C79998&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59492,
+          "sha256": "c80dba301b2bbf315d0af0cce434098d07b71111fc7c65678dc17fca1105f50e",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=79999%2C80000%2C80001%2C80002%2C80003%2C80004%2C80005%2C80006%2C80007%2C80008%2C80009%2C80010%2C80011%2C80012%2C80013%2C80014%2C80015%2C80016%2C80017%2C80018%2C80019%2C80020%2C80021%2C80022%2C80023%2C80024%2C80025%2C80026%2C80027%2C80028%2C80029%2C80043%2C80044%2C80045%2C80046%2C80047%2C80065%2C80066%2C80067%2C80068%2C80069%2C80073%2C80074%2C80095%2C80113%2C80117%2C80118%2C80119%2C80120%2C80121%2C80122%2C80123%2C80124%2C80125%2C80126%2C80136%2C80137%2C80144%2C80145%2C80174%2C80175%2C80176%2C80177%2C80178%2C80179%2C80180%2C80181%2C80182%2C80183%2C80184%2C80191%2C80192%2C80193%2C80194%2C80196%2C80197%2C80198%2C80199%2C80200%2C80201%2C80202%2C80203%2C80204%2C80205%2C80206%2C80207%2C80208%2C80209%2C80210%2C80211%2C80212%2C80213%2C80214%2C80215%2C80216%2C80217%2C80218%2C80219%2C80220%2C80221&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 60151,
+          "sha256": "f294b4cf0dac976c73418d5ef6fced01f92a6437338b5c36a8a9253b779c6a9f",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=80222%2C80223%2C80224%2C80225%2C80234%2C80235%2C80236%2C80237%2C80238%2C80239%2C80240%2C80241%2C80242%2C80243%2C80244%2C80245%2C80246%2C80305%2C80306%2C80307%2C80308%2C80309%2C80333%2C80334%2C80337%2C80338%2C80341%2C80342%2C80343%2C80356%2C80357%2C80358%2C80410%2C80414%2C80415%2C80416%2C80417%2C80418%2C80419%2C80420%2C80421%2C80422%2C80423%2C80424%2C80425%2C80426%2C80427%2C80428%2C80429%2C80431%2C80494%2C80495%2C80496%2C80497%2C80498%2C80499%2C80500%2C80501%2C80502%2C80503%2C80504%2C80505%2C80506%2C80507%2C80508%2C80509%2C80512%2C80550%2C80551%2C80552%2C80553%2C80554%2C80578%2C80594%2C80701%2C80770%2C80771%2C80772%2C80773%2C80774%2C80775%2C80776%2C80777%2C80778%2C80779%2C80780%2C80781%2C80782%2C80783%2C80784%2C80785%2C80786%2C80787%2C80826%2C80827%2C80921%2C80922%2C80985%2C80986%2C80987&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59464,
+          "sha256": "48a67c5cf645293d7fb07adc9e1bd0163e8b014229bfaf2151f99d4934b6cb63",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=80997%2C80998%2C80999%2C81000%2C81001%2C81002%2C81003%2C81004%2C81005%2C81006%2C81007%2C81008%2C81009%2C81010%2C81011%2C81012%2C81013%2C81014%2C81015%2C81016%2C81017%2C81018%2C81019%2C81020%2C81021%2C81022%2C81023%2C81024%2C81073%2C81103%2C81121%2C81122%2C81143%2C81144%2C81145%2C81146%2C81147%2C81149%2C81151%2C81189%2C81218%2C81241%2C81242%2C81257%2C81260%2C81261%2C81262%2C81263%2C81264%2C81265%2C81266%2C81267%2C81268%2C81271%2C81272%2C81273%2C81274%2C81275%2C81276%2C81277%2C81278%2C81279%2C81280%2C81282%2C81323%2C81324%2C81325%2C81326%2C81350%2C81351%2C81352%2C81353%2C81358%2C81359%2C81360%2C81361%2C81382%2C81383%2C81384%2C81385%2C81413%2C81414%2C81415%2C81416%2C81417%2C81427%2C81428%2C81429%2C81430%2C81431%2C81432%2C81433%2C81434%2C81435%2C81436%2C81437%2C81438%2C81439%2C81440%2C81441&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59657,
+          "sha256": "484bcee59742fb7b58465213850c26c70bffd9c0dd788dbfce254b854f5c5b9d",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=81442%2C81443%2C81444%2C81445%2C81446%2C81447%2C81448%2C81453%2C81454%2C81455%2C81456%2C81457%2C81461%2C81462%2C81463%2C81464%2C81465%2C81466%2C81467%2C81468%2C81469%2C81470%2C81471%2C81472%2C81473%2C81474%2C81475%2C81476%2C81477%2C81478%2C81479%2C81480%2C81481%2C81485%2C81486%2C81487%2C81488%2C81489%2C81490%2C81491%2C81492%2C81493%2C81494%2C81500%2C81502%2C81503%2C81504%2C81505%2C81512%2C81513%2C81514%2C81515%2C81516%2C81559%2C81560%2C81565%2C81566%2C81567%2C81568%2C81569%2C81570%2C81571%2C81572%2C81578%2C81609%2C81610%2C81752%2C81753%2C81754%2C81755%2C81756%2C81797%2C81798%2C81834%2C81835%2C81851%2C81852%2C81853%2C81854%2C81879%2C81933%2C81934%2C81935%2C81936%2C81937%2C81940%2C81941%2C82016%2C82017%2C82018%2C82019%2C82020%2C82021%2C82022%2C82023%2C82024%2C82025%2C82026%2C82027%2C82028&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59001,
+          "sha256": "5422f3eda4d9a47ed6f6ac99c84b3e50d902a6c571e697b48d6b4ec4a8971b43",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=82029%2C82030%2C82031%2C82032%2C82033%2C82034%2C82100%2C82101%2C82102%2C82103%2C82104%2C82105%2C82106%2C82107%2C82108%2C82109%2C82110%2C82111%2C82112%2C82117%2C82118%2C82119%2C82120%2C82121%2C82122%2C82123%2C82124%2C82125%2C82126%2C82198%2C82267%2C82278%2C82279%2C82280%2C82281%2C82282%2C82283%2C82284%2C82285%2C82286%2C82303%2C82304%2C82313%2C82319%2C82323%2C82427%2C82435%2C82436%2C82437%2C82438%2C82439%2C82440%2C82441%2C82442%2C82443%2C82444%2C82445%2C82446%2C82447%2C82448%2C82717%2C82718%2C82719%2C82720%2C82721%2C82722%2C82723%2C82724%2C82725%2C82726%2C82727%2C82728%2C82729%2C82730%2C82731%2C82732%2C82853%2C82854%2C82855%2C82921%2C82922%2C82923%2C82924%2C82925%2C82926%2C82927%2C82928%2C82929%2C82930%2C82931%2C82932%2C82933%2C82934%2C82935%2C82936%2C82937%2C82938%2C82939%2C82940%2C82941&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59980,
+          "sha256": "672c7fa3ef4655c702bf660c1ad202f00d6ea0c8df96026696661034dd0a08f7",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=82942%2C82943%2C82944%2C82945%2C82946%2C82947%2C82948%2C82949%2C82950%2C82951%2C82952%2C82953%2C82954%2C82955%2C82956%2C82957%2C82958%2C82959%2C82960%2C82961%2C82962%2C82963%2C82965%2C82966%2C82999%2C83000%2C83001%2C83002%2C83003%2C83004%2C83005%2C83006%2C83007%2C83008%2C83009%2C83010%2C83011%2C83012%2C83013%2C83014%2C83015%2C83016%2C83017%2C83018%2C83019%2C83020%2C83021%2C83022%2C83027%2C83028%2C83029%2C83030%2C83031%2C83032%2C83039%2C83040%2C83041%2C83042%2C83043%2C83044%2C83045%2C83046%2C83048%2C83049%2C83050%2C83051%2C83052%2C83053%2C83115%2C83116%2C83117%2C83118%2C83119%2C83120%2C83121%2C83122%2C83123%2C83124%2C83125%2C83126%2C83127%2C83128%2C83129%2C83130%2C83131%2C83132%2C83133%2C83134%2C83135%2C83220%2C83221%2C83224%2C83225%2C83277%2C83598%2C83599%2C83600%2C83601%2C83602%2C83603&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 60209,
+          "sha256": "4131a57c43b2e94a76125de33663cdc81d241ea1b75ab801c0009b62fb68cab9",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=83604%2C83793%2C83794%2C83795%2C83796%2C83797%2C83958%2C83959%2C83960%2C83968%2C83969%2C84438%2C84439%2C84442%2C84472%2C84478%2C84480%2C84484%2C84676%2C84677%2C84678%2C84679%2C84680%2C84681%2C84686%2C84687%2C84688%2C84689%2C84690%2C84691%2C84692%2C84693%2C84694%2C84695%2C84696%2C84697%2C84698%2C84699%2C84702%2C84703%2C84752%2C84753%2C84754%2C84755%2C84756%2C84759%2C85647%2C85648%2C85649%2C85650%2C85651%2C85652%2C85653%2C85654%2C85655%2C85656%2C85657%2C85658%2C85659%2C85660%2C85661%2C85662%2C85663%2C85664%2C85665%2C85666%2C85667%2C85668%2C85669%2C85670%2C85671%2C85672%2C85673%2C85674%2C85675%2C85677%2C85828%2C85829%2C85830%2C85831%2C85844%2C85845%2C85846%2C86173%2C86174%2C86175%2C86176%2C86177%2C86178%2C86179%2C86351%2C86378%2C86379%2C86380%2C86381%2C86441%2C86442%2C86443%2C86444%2C86445&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59504,
+          "sha256": "a8341f659a5c4f731e3ddc64a1101bea5baf46cb96cd137747e7d44fc2e240b4",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=86446%2C87123%2C87124%2C87125%2C87126%2C87127%2C87128%2C87129%2C87130%2C87131%2C87132%2C87133%2C87135%2C87137%2C87138%2C87139%2C87140%2C87141%2C87286%2C87287%2C87294%2C87295%2C87316%2C87317%2C87318%2C87319%2C87320%2C87321%2C87322%2C87323%2C87324%2C87337%2C87338%2C87339%2C87340%2C87341%2C87342%2C87343%2C87366%2C87367%2C87368%2C87369%2C87370%2C87377%2C87378%2C87379%2C87381%2C87416%2C87417%2C87418%2C87419%2C87420%2C87421%2C87422%2C87423%2C87424%2C87454%2C87455%2C87456%2C87457%2C87458%2C87459%2C87460%2C87461%2C87462%2C87463%2C87464%2C87465%2C87466%2C87467%2C87468%2C87469%2C87470%2C87471%2C87472%2C87473%2C87474%2C87475%2C87476%2C87477%2C87478%2C87479%2C87480%2C87481%2C87482%2C87483%2C87484%2C87485%2C87486%2C87487%2C87488%2C87489%2C87490%2C87821%2C87823%2C87824%2C87825%2C87826%2C87827%2C87828&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 60104,
+          "sha256": "f666685e182fd65459d3a5e998c06f71b16ccb13d32306ffb5bd2d3fbfe3c11f",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=87829%2C87830%2C87831%2C87832%2C87833%2C87849%2C87850%2C87854%2C87855%2C87856%2C87857%2C87864%2C87865%2C87866%2C87867%2C87868%2C87869%2C87870%2C87924%2C87925%2C87927%2C87928%2C87929%2C87930%2C87931%2C87932%2C87933%2C87934%2C87935%2C87936%2C87937%2C87938%2C87940%2C87949%2C87950%2C87951%2C87952%2C87954%2C87956%2C87957%2C87958%2C87959%2C87999%2C88000%2C88001%2C88002%2C88003%2C88004%2C88005%2C88012%2C88013%2C88036%2C88037%2C88038%2C88040%2C88041%2C88093%2C88094%2C88096%2C88097%2C88098%2C88099%2C88102%2C88103%2C88191%2C88192%2C88193%2C88194%2C88195%2C88196%2C88197%2C88198%2C88199%2C88200%2C88201%2C88202%2C88203%2C88204%2C88205%2C88206%2C88229%2C88230%2C88231%2C88233%2C88262%2C88263%2C88264%2C88265%2C88332%2C88333%2C88334%2C88415%2C88519%2C88520%2C88521%2C88522%2C88523%2C88524%2C88526%2C88527&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 59725,
+          "sha256": "2f601d7c7c77f3ada28e4b71941535f7cc997d66a9bda8f354db888eff16b54e",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=geojson&objectIds=91005%2C91006%2C91107%2C91108%2C91523%2C91525%2C91531%2C91951%2C91952%2C91954%2C91955%2C91956%2C91957%2C91958%2C91959%2C91961%2C91962%2C91963%2C91964%2C91965%2C91966%2C91967%2C91968%2C91969%2C91970%2C91971%2C91972%2C91973%2C91974%2C91975%2C91976%2C91978%2C91979%2C91980%2C91981%2C91982%2C91983%2C91984%2C91985%2C91986%2C91987%2C91988%2C91989%2C91990%2C91991%2C91992%2C91993%2C91994%2C91995%2C91996%2C91997%2C91998%2C91999%2C92000%2C92001%2C92002%2C92008%2C92009%2C92812%2C92814%2C92854%2C92856%2C92866&where=1%3D1&outFields=OBJECTID%2CFacilityID%2CStormMainType%2CInstallDate%2CStreetName%2CSource%2CDiameter%2CAsbuiltLength%2CUpstreamElevation%2CDownstreamDirection%2CDownstreamElevation%2CSlope%2CPipeMaterial%2CMaterialLabel%2COwnedBy%2CGlobalID%2CShape__Length&outSR=4326&returnGeometry=true",
+          "bytes": 37976,
+          "sha256": "12827232f60eee4489d6d92597de684129cb90880a5ae576fffd6af9e16a9b02",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-89.03499999999997%2C42.677%2C-89.00999999999999%2C42.694&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 9424,
+          "sha256": "4a58d4322a977a09b69ddeb88ca60c0b8e4566200bcc4aeae7b023d1f01de5c3",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42?f=json",
+          "bytes": 41182,
+          "sha256": "8589c911bb381d6ea13cae207891a210c1c842e6e476d335248f5c62cdb3d08d",
+          "cors": "*"
+        },
+        {
+          "url": "https://services2.arcgis.com/i52vmcFqzIWK9plW/arcgis/rest/services/OpenDataHub_Utility/FeatureServer/42/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 76906,
+          "sha256": "650bb911e382a0d152d2222da73bec3910f982288588c55d830372e65657f224",
+          "cors": "*"
+        }
+      ]
+    }
+  ],
+  "dailyHealthVerification": {
+    "checkedAt": "2026-10-25T17:07:49.305Z",
+    "results": [
+      {
+        "id": "us-wa-utc-electric-service-areas-live",
+        "checkedAt": "2026-10-25T17:07:49.305Z",
+        "sourceUpdatedAt": "2023-11-07T21:11:51.774Z",
+        "sourceRecordCount": 3,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T17:07:49.305Z"
+      },
+      {
+        "id": "us-wi-janesville-water-mains-live",
+        "checkedAt": "2026-10-25T17:07:49.305Z",
+        "sourceUpdatedAt": "2026-10-01T12:44:53.526Z",
+        "sourceRecordCount": 5873,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T17:07:49.305Z"
+      },
+      {
+        "id": "us-wi-janesville-sanitary-mains-live",
+        "checkedAt": "2026-10-25T17:07:49.305Z",
+        "sourceUpdatedAt": "2026-10-01T12:44:43.132Z",
+        "sourceRecordCount": 7515,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T17:07:49.305Z"
+      },
+      {
+        "id": "us-wi-janesville-sanitary-force-mains-live",
+        "checkedAt": "2026-10-25T17:07:49.305Z",
+        "sourceUpdatedAt": "2026-10-01T12:44:43.273Z",
+        "sourceRecordCount": 18,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T17:07:49.305Z"
+      },
+      {
+        "id": "us-wi-janesville-storm-mains-live",
+        "checkedAt": "2026-10-25T17:07:49.305Z",
+        "sourceUpdatedAt": "2026-10-01T12:44:59.103Z",
+        "sourceRecordCount": 12810,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T17:07:49.305Z"
+      }
+    ]
+  }
+}

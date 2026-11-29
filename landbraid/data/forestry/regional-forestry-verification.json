@@ -1,0 +1,1758 @@
+{
+  "checkedAt": "2026-10-25T13:19:29.632715+00:00",
+  "method": "Full filtered record count reconciled with full unique object-ID inventory; first/last returned IDs tested as full WGS84 polygons. Geometry samples validate transport, not every source feature. All eight services permit the public website Origin. No geometry sample is published as the map dataset.",
+  "sources": [
+    {
+      "id": "qc-abitibi-pran-commercial-2026",
+      "endpoint": "https://operationsregionales.mrnf.gouv.qc.ca/server/rest/services/Activit%C3%A9s_planifi%C3%A9es_2026_2027/MapServer/5",
+      "where": "1=1",
+      "checkedAt": "2026-10-25T13:19:26.170499+00:00",
+      "sourceRecordCount": 779,
+      "objectIdField": "OBJECTID",
+      "uniqueIdCount": 779,
+      "inventorySha256": "3c4f6b56baf839f439003b4dd991aefe1e29f2c8024282f03f3f6c987071d445",
+      "metadataSha256": "becf433dfcc584fe689b035930e7d2f0e5d82ff0cf41501c553199ee95eebcf4",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "NO_UA",
+          "type": "esriFieldTypeString",
+          "alias": "Unité d'aménagement",
+          "length": 6,
+          "domain": null
+        },
+        {
+          "name": "TY_TR_OPE",
+          "type": "esriFieldTypeString",
+          "alias": "TY_TR_OPE",
+          "length": 20,
+          "domain": null
+        },
+        {
+          "name": "FA_TRAIT",
+          "type": "esriFieldTypeString",
+          "alias": "FA_TRAIT",
+          "length": 4,
+          "domain": null
+        },
+        {
+          "name": "CHANTIER",
+          "type": "esriFieldTypeString",
+          "alias": "CHANTIER",
+          "length": 40,
+          "domain": null
+        },
+        {
+          "name": "SUPERFICIE",
+          "type": "esriFieldTypeSingle",
+          "alias": "Superficie(ha)",
+          "domain": null
+        },
+        {
+          "name": "Shape_Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Length",
+          "domain": null
+        },
+        {
+          "name": "Shape_Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Area",
+          "domain": null
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryCount": 2,
+      "sampleGeometryIds": [
+        1,
+        779
+      ],
+      "sampleBounds": [
+        -79.4664100471228,
+        48.507255200359694,
+        -78.19005073500114,
+        49.24684481446427
+      ],
+      "previewCenter": [
+        49.245445,
+        -78.193272
+      ],
+      "allowOrigin": "https://gostrogis.github.io",
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "qc-abitibi-pran-auction-2026",
+      "endpoint": "https://operationsregionales.mrnf.gouv.qc.ca/server/rest/services/Activit%C3%A9s_planifi%C3%A9es_2026_2027/MapServer/6",
+      "where": "1=1",
+      "checkedAt": "2026-10-25T13:19:26.165171+00:00",
+      "sourceRecordCount": 341,
+      "objectIdField": "OBJECTID",
+      "uniqueIdCount": 341,
+      "inventorySha256": "a62689cad5247289c8034d0774a14997cca244e82349a99d8cf006f80bca4b22",
+      "metadataSha256": "d0180430ebf243bba74ef7a33d4cf3997a7e70b3bdfefcb40e0414de097ddd4b",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "NO_UA",
+          "type": "esriFieldTypeString",
+          "alias": "Unité d'aménagement",
+          "length": 6,
+          "domain": null
+        },
+        {
+          "name": "TY_TR_OPE",
+          "type": "esriFieldTypeString",
+          "alias": "TY_TR_OPE",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "CHANTIER",
+          "type": "esriFieldTypeString",
+          "alias": "CHANTIER",
+          "length": 40,
+          "domain": null
+        },
+        {
+          "name": "SUPERFICIE",
+          "type": "esriFieldTypeDouble",
+          "alias": "Superficie (ha)",
+          "domain": null
+        },
+        {
+          "name": "Shape_Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Length",
+          "domain": null
+        },
+        {
+          "name": "Shape_Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Area",
+          "domain": null
+        },
+        {
+          "name": "FA_TRAIT",
+          "type": "esriFieldTypeString",
+          "alias": "FA_TRAIT",
+          "length": 4,
+          "domain": null
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryCount": 2,
+      "sampleGeometryIds": [
+        1,
+        341
+      ],
+      "sampleBounds": [
+        -79.14088962472378,
+        47.947664089937405,
+        -77.86674136436613,
+        48.59527644829255
+      ],
+      "previewCenter": [
+        47.948688,
+        -79.139367
+      ],
+      "allowOrigin": "https://gostrogis.github.io",
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "qc-abitibi-pran-noncommercial-2026",
+      "endpoint": "https://operationsregionales.mrnf.gouv.qc.ca/server/rest/services/Activit%C3%A9s_planifi%C3%A9es_2026_2027/MapServer/7",
+      "where": "1=1",
+      "checkedAt": "2026-10-25T13:19:26.349762+00:00",
+      "sourceRecordCount": 5975,
+      "objectIdField": "OBJECTID",
+      "uniqueIdCount": 5975,
+      "inventorySha256": "c97e3ca95693f40cd6abef4e9ecc67c4da2980fe98aa65d7bd48d36245cca9e6",
+      "metadataSha256": "bb5b0d98a3f2a293d392f134689d10e3fdfd2e20882a43fab425ffa856ccbb97",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "NO_UA",
+          "type": "esriFieldTypeString",
+          "alias": "Unité d'aménagement",
+          "length": 6,
+          "domain": null
+        },
+        {
+          "name": "TY_TR_OPE",
+          "type": "esriFieldTypeString",
+          "alias": "TY_TR_OPE",
+          "length": 20,
+          "domain": null
+        },
+        {
+          "name": "CHANTIER",
+          "type": "esriFieldTypeString",
+          "alias": "CHANTIER",
+          "length": 40,
+          "domain": null
+        },
+        {
+          "name": "FA_TRAIT",
+          "type": "esriFieldTypeString",
+          "alias": "Traitement",
+          "length": 4,
+          "domain": null
+        },
+        {
+          "name": "SUPERFICIE",
+          "type": "esriFieldTypeSingle",
+          "alias": "Superficie(ha)",
+          "domain": null
+        },
+        {
+          "name": "Shape_Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Length",
+          "domain": null
+        },
+        {
+          "name": "Shape_Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Area",
+          "domain": null
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryCount": 2,
+      "sampleGeometryIds": [
+        1,
+        5975
+      ],
+      "sampleBounds": [
+        -78.54585574337871,
+        47.48177899295409,
+        -77.71173221772686,
+        48.546190935294455
+      ],
+      "previewCenter": [
+        48.544024,
+        -77.714663
+      ],
+      "allowOrigin": "https://gostrogis.github.io",
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "qc-abitibi-pafio-commercial",
+      "endpoint": "https://operationsregionales.mrnf.gouv.qc.ca/server/rest/services/PAFIO_en_vigueur/MapServer/1",
+      "where": "1=1",
+      "checkedAt": "2026-10-25T13:19:28.191583+00:00",
+      "sourceRecordCount": 6945,
+      "objectIdField": "OBJECTID",
+      "uniqueIdCount": 6945,
+      "inventorySha256": "7549d9e136e9fd49cf00bef4a8bceb2bce7646853d294a6400342f268cd13072",
+      "metadataSha256": "159e7acd4ab26629c2b5d0a2d583a92c4d68085f8b7f5a8725994d7ef0ace307",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "NO_UA",
+          "type": "esriFieldTypeString",
+          "alias": "Unité d'aménagement",
+          "length": 6,
+          "domain": null
+        },
+        {
+          "name": "NO_SIP",
+          "type": "esriFieldTypeString",
+          "alias": "Secteur d'intervention potentiel",
+          "length": 15,
+          "domain": null
+        },
+        {
+          "name": "FA_TRAIT",
+          "type": "esriFieldTypeString",
+          "alias": "Traitement",
+          "length": 4,
+          "domain": {
+            "type": "codedValue",
+            "name": "WS1_FAMILLE_TRAITEMENT",
+            "description": "Traitement",
+            "codedValues": [
+              {
+                "name": "Coupe partielle",
+                "code": "CP"
+              },
+              {
+                "name": "Traitements culturaux de peuplements régénérés",
+                "code": "TCPR"
+              },
+              {
+                "name": "Traitements culturaux de remise en production",
+                "code": "TCRP"
+              },
+              {
+                "name": "Drainage",
+                "code": "DR"
+              },
+              {
+                "name": "Coupe de régénération",
+                "code": "CR"
+              },
+              {
+                "name": "Éclaircie commerciale",
+                "code": "EC"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "SUPERFICIE",
+          "type": "esriFieldTypeSingle",
+          "alias": "Superficie (ha)",
+          "domain": null
+        },
+        {
+          "name": "CHANTIER",
+          "type": "esriFieldTypeString",
+          "alias": "Chantier",
+          "length": 40,
+          "domain": null
+        },
+        {
+          "name": "DATE",
+          "type": "esriFieldTypeString",
+          "alias": "Date début consultation",
+          "length": 10,
+          "domain": null
+        },
+        {
+          "name": "RAPPORT",
+          "type": "esriFieldTypeString",
+          "alias": "Rapport consultation",
+          "length": 255,
+          "domain": null
+        },
+        {
+          "name": "Shape_Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Length",
+          "domain": null
+        },
+        {
+          "name": "Shape_Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Area",
+          "domain": null
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryCount": 2,
+      "sampleGeometryIds": [
+        1,
+        20711
+      ],
+      "sampleBounds": [
+        -78.43462908027195,
+        46.916960889764056,
+        -78.14428944465956,
+        49.282131349385864
+      ],
+      "previewCenter": [
+        46.922271,
+        -78.426287
+      ],
+      "allowOrigin": "https://gostrogis.github.io",
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "qc-abitibi-pafio-noncommercial",
+      "endpoint": "https://operationsregionales.mrnf.gouv.qc.ca/server/rest/services/PAFIO_en_vigueur/MapServer/2",
+      "where": "1=1",
+      "checkedAt": "2026-10-25T13:19:28.242693+00:00",
+      "sourceRecordCount": 2809,
+      "objectIdField": "OBJECTID",
+      "uniqueIdCount": 2809,
+      "inventorySha256": "b4530037f22c0a81bb3d3bee298c7ad5d17f523dac8e3d4b03115085035dff6b",
+      "metadataSha256": "d6c844fac4332478ba1bd83cf54c72d8782b7a99423c202d15d64145af4fd15c",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "NO_UA",
+          "type": "esriFieldTypeString",
+          "alias": "Unité d'aménagement",
+          "length": 6,
+          "domain": null
+        },
+        {
+          "name": "NO_SIP",
+          "type": "esriFieldTypeString",
+          "alias": "Secteur d'intervention potentiel",
+          "length": 15,
+          "domain": null
+        },
+        {
+          "name": "FA_TRAIT",
+          "type": "esriFieldTypeString",
+          "alias": "Traitement",
+          "length": 4,
+          "domain": {
+            "type": "codedValue",
+            "name": "WS2_FAMILLE_TRAITEMENT",
+            "description": "Traitement",
+            "codedValues": [
+              {
+                "name": "Coupe partielle",
+                "code": "CP"
+              },
+              {
+                "name": "Traitements culturaux de peuplements régénérés",
+                "code": "TCPR"
+              },
+              {
+                "name": "Traitements culturaux de remise en production",
+                "code": "TCRP"
+              },
+              {
+                "name": "Drainage",
+                "code": "DR"
+              },
+              {
+                "name": "Coupe de régénération",
+                "code": "CR"
+              },
+              {
+                "name": "Éclaircie commerciale",
+                "code": "EC"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "SUPERFICIE",
+          "type": "esriFieldTypeSingle",
+          "alias": "Superficie (ha)",
+          "domain": null
+        },
+        {
+          "name": "CHANTIER",
+          "type": "esriFieldTypeString",
+          "alias": "Chantier",
+          "length": 40,
+          "domain": null
+        },
+        {
+          "name": "Shape_Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Length",
+          "domain": null
+        },
+        {
+          "name": "Shape_Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Area",
+          "domain": null
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryCount": 2,
+      "sampleGeometryIds": [
+        6220,
+        10560
+      ],
+      "sampleBounds": [
+        -79.11182298985608,
+        47.47427575231303,
+        -76.45088883070949,
+        48.616336543235775
+      ],
+      "previewCenter": [
+        47.474666,
+        -79.111543
+      ],
+      "allowOrigin": "https://gostrogis.github.io",
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "sk-sakaw-proposed-harvest-2026",
+      "endpoint": "https://maps.forsite.ca/server/rest/services/Hosted/PATSA_Sakaw_Operating_Plan_2026_v2_Approved_Public/FeatureServer/43",
+      "where": "tfm_tfm_plannedharvest_opplanye = '2026'",
+      "checkedAt": "2026-10-25T13:19:27.059571+00:00",
+      "sourceRecordCount": 923,
+      "objectIdField": "objectid",
+      "uniqueIdCount": 923,
+      "inventorySha256": "aab45b227ba130beec737487706915b9704591c2b4ad8be22228797c0efd11ab",
+      "metadataSha256": "f1dda38b9c4a1c3b5b572328126ad54f7fb48491ee11ebf56a7831e6ffcab4d7",
+      "fields": [
+        {
+          "nullable": false,
+          "defaultValue": null,
+          "editable": false,
+          "length": 4,
+          "type": "esriFieldTypeOID",
+          "modelName": "OBJECTID",
+          "domain": null,
+          "name": "objectid",
+          "alias": "OBJECTID"
+        },
+        {
+          "nullable": false,
+          "editable": true,
+          "defaultValue": null,
+          "length": 30,
+          "type": "esriFieldTypeString",
+          "modelName": "MODIFIEDBY",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_modified",
+          "alias": "Modified On"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "type": "esriFieldTypeDouble",
+          "modelName": "AREAGIS",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_areagis",
+          "alias": "Area GIS"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "type": "esriFieldTypeInteger",
+          "modelName": "BLOCKOID",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_blockoid",
+          "alias": "BLOCKOID"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 8,
+          "type": "esriFieldTypeString",
+          "modelName": "STATUS",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_status",
+          "alias": "Status"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "CATEGORY",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_category",
+          "alias": "Category"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "METHODCODE",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_methodco",
+          "alias": "Method Code"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "HARVESTTYPE",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_harvestt",
+          "alias": "Harvest Type"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4,
+          "type": "esriFieldTypeString",
+          "modelName": "FMPBASEYEAR",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_fmpbasey",
+          "alias": "FMP Base Year"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4,
+          "type": "esriFieldTypeString",
+          "modelName": "OPPLANYEAR",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_opplanye",
+          "alias": "Operating Plan Year"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "HARVSEASON",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_harvseas",
+          "alias": "Harvest Season"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 15,
+          "type": "esriFieldTypeString",
+          "modelName": "EVENTREFERENCE",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_eventref",
+          "alias": "Event Reference Number"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 1,
+          "type": "esriFieldTypeString",
+          "modelName": "HERITAGESCREENED",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_heritage",
+          "alias": "Heritage Screened"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 1,
+          "type": "esriFieldTypeString",
+          "modelName": "VISUALLYSENSITIVE",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_visually",
+          "alias": "Visually Sensitive"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 1,
+          "type": "esriFieldTypeString",
+          "modelName": "MISTLETOECONTROL",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_mistleto",
+          "alias": "Mistletoe Control"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "SLASHMANAGEMENT",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_slashman",
+          "alias": "Slash Management"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "precision": 1,
+          "length": 29,
+          "type": "esriFieldTypeDate",
+          "modelName": "ARCHIVEDATE",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_archived",
+          "alias": "Archive Date"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "VOLUME_SOURCE",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_volume_s",
+          "alias": "Volume Source"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "type": "esriFieldTypeDouble",
+          "modelName": "NETAREA",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_netarea",
+          "alias": "Net Area"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4,
+          "type": "esriFieldTypeString",
+          "modelName": "UTILIZATION",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_utilizat",
+          "alias": "Utilization"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 2,
+          "type": "esriFieldTypeString",
+          "modelName": "HARVEST_SYSTEM",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_harvest_",
+          "alias": "Harvest System"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 1,
+          "type": "esriFieldTypeString",
+          "modelName": "SEVERITY",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_severity",
+          "alias": "Severity"
+        },
+        {
+          "nullable": false,
+          "editable": true,
+          "defaultValue": null,
+          "length": 30,
+          "type": "esriFieldTypeString",
+          "modelName": "MODIFIEDUSING",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_modifi_2",
+          "alias": "MODIFIEDUSING"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 20,
+          "type": "esriFieldTypeString",
+          "modelName": "DATASOURCE",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_datasour",
+          "alias": "DATASOURCE"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "LICENCEE",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_licencee",
+          "alias": "LICENCEE"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "HERITAGERISK",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_herita_1",
+          "alias": "HERITAGERISK"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 1,
+          "type": "esriFieldTypeString",
+          "modelName": "HERITAGESURVEYED",
+          "domain": null,
+          "name": "tfm_tfm_plannedharvest_herita_2",
+          "alias": "HERITAGESURVEYED"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 20,
+          "type": "esriFieldTypeString",
+          "modelName": "DATASOURCE",
+          "domain": null,
+          "name": "tfm_tfm_block_datasource",
+          "alias": "DATASOURCE"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4000,
+          "type": "esriFieldTypeString",
+          "modelName": "COMMENTS",
+          "domain": null,
+          "name": "tfm_tfm_block_comments",
+          "alias": "COMMENTS"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "type": "esriFieldTypeDouble",
+          "modelName": "AREAESTIMATED",
+          "domain": null,
+          "name": "tfm_tfm_block_areaestimated",
+          "alias": "AREAESTIMATED"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "type": "esriFieldTypeDouble",
+          "modelName": "AREAGIS",
+          "domain": null,
+          "name": "tfm_tfm_block_areagis",
+          "alias": "AREAGIS"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 30,
+          "type": "esriFieldTypeString",
+          "modelName": "SECONDARYBLOCKNUM",
+          "domain": null,
+          "name": "tfm_tfm_block_secondaryblocknum",
+          "alias": "SECONDARYBLOCKNUM"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4,
+          "type": "esriFieldTypeString",
+          "modelName": "QUOTAHOLDER",
+          "domain": null,
+          "name": "tfm_tfm_block_quotaholder",
+          "alias": "QUOTAHOLDER"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 3,
+          "type": "esriFieldTypeString",
+          "modelName": "PLANAPPROVAL",
+          "domain": null,
+          "name": "tfm_tfm_block_planapproval",
+          "alias": "PLANAPPROVAL"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 3,
+          "type": "esriFieldTypeString",
+          "modelName": "HARVESTSTATUS",
+          "domain": null,
+          "name": "tfm_tfm_block_harveststatus",
+          "alias": "HARVESTSTATUS"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 15,
+          "type": "esriFieldTypeString",
+          "modelName": "SHAREHOLDER",
+          "domain": null,
+          "name": "tfm_tfm_block_shareholder",
+          "alias": "SHAREHOLDER"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 100,
+          "type": "esriFieldTypeString",
+          "modelName": "THIRD_PARTY_OPERATOR",
+          "domain": null,
+          "name": "tfm_tfm_block_third_party_opera",
+          "alias": "THIRD_PARTY_OPERATOR"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 15,
+          "type": "esriFieldTypeString",
+          "modelName": "SHAREHOLDER_SOFT",
+          "domain": null,
+          "name": "tfm_tfm_block_shareholder_soft",
+          "alias": "SHAREHOLDER_SOFT"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 15,
+          "type": "esriFieldTypeString",
+          "modelName": "SHAREHOLDER_HARD",
+          "domain": null,
+          "name": "tfm_tfm_block_shareholder_hard",
+          "alias": "SHAREHOLDER_HARD"
+        },
+        {
+          "virtual": true,
+          "nullable": true,
+          "editable": false,
+          "defaultValue": null,
+          "domain": null,
+          "name": "SHAPE__Length",
+          "alias": "SHAPE__Length",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "virtual": true,
+          "nullable": true,
+          "editable": false,
+          "defaultValue": null,
+          "domain": null,
+          "name": "SHAPE__Area",
+          "alias": "SHAPE__Area",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "nullable": false,
+          "editable": false,
+          "defaultValue": null,
+          "length": 38,
+          "type": "esriFieldTypeGlobalID",
+          "domain": null,
+          "name": "globalid",
+          "alias": "globalid"
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryCount": 2,
+      "sampleGeometryIds": [
+        1695,
+        6157
+      ],
+      "sampleBounds": [
+        -107.19449596620896,
+        53.63181330572607,
+        -105.15733367698205,
+        53.74999180084146
+      ],
+      "previewCenter": [
+        53.64591,
+        -105.174672
+      ],
+      "allowOrigin": "https://gostrogis.github.io",
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "sk-sakaw-actual-harvest-2026-map",
+      "endpoint": "https://maps.forsite.ca/server/rest/services/Hosted/PATSA_Sakaw_Operating_Plan_2026_v2_Approved_Public/FeatureServer/44",
+      "where": "1=1",
+      "checkedAt": "2026-10-25T13:19:27.854661+00:00",
+      "sourceRecordCount": 13941,
+      "objectIdField": "objectid_12",
+      "uniqueIdCount": 13941,
+      "inventorySha256": "0acfe4f796718ddda5369a66afd3602038123fae701d2700eb4b89c756c4ff15",
+      "metadataSha256": "a76300e9c4449e724179827f3c1c12d8138ab99f19989be53803b053e3056c01",
+      "fields": [
+        {
+          "nullable": false,
+          "defaultValue": null,
+          "editable": false,
+          "length": 4,
+          "type": "esriFieldTypeOID",
+          "modelName": "objectid_12",
+          "domain": null,
+          "name": "objectid_12",
+          "alias": "OBJECTID_12"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 20,
+          "type": "esriFieldTypeString",
+          "modelName": "datasource",
+          "domain": null,
+          "name": "datasource",
+          "alias": "DATASOURCE"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4000,
+          "type": "esriFieldTypeString",
+          "modelName": "comments",
+          "domain": null,
+          "name": "comments",
+          "alias": "COMMENTS"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "type": "esriFieldTypeInteger",
+          "modelName": "blockoid",
+          "domain": null,
+          "name": "blockoid",
+          "alias": "BLOCKOID"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 8,
+          "type": "esriFieldTypeString",
+          "modelName": "status",
+          "domain": null,
+          "name": "status",
+          "alias": "STATUS"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "precision": 1,
+          "length": 29,
+          "type": "esriFieldTypeDate",
+          "modelName": "startdate",
+          "domain": null,
+          "name": "startdate",
+          "alias": "STARTDATE"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "precision": 1,
+          "length": 29,
+          "type": "esriFieldTypeDate",
+          "modelName": "enddate",
+          "domain": null,
+          "name": "enddate",
+          "alias": "ENDDATE"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "category",
+          "domain": null,
+          "name": "category",
+          "alias": "CATEGORY"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4,
+          "type": "esriFieldTypeString",
+          "modelName": "harvyear",
+          "domain": null,
+          "name": "harvyear",
+          "alias": "HARVYEAR"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "harvseason",
+          "domain": null,
+          "name": "harvseason",
+          "alias": "HARVSEASON"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "dataagency",
+          "domain": null,
+          "name": "dataagency",
+          "alias": "DATAAGENCY"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4,
+          "type": "esriFieldTypeString",
+          "modelName": "fmpbaseyear",
+          "domain": null,
+          "name": "fmpbaseyear",
+          "alias": "FMPBASEYEAR"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 10,
+          "type": "esriFieldTypeString",
+          "modelName": "slashmanagement",
+          "domain": null,
+          "name": "slashmanagement",
+          "alias": "SLASHMANAGEMENT"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 2,
+          "type": "esriFieldTypeString",
+          "modelName": "harvest_system",
+          "domain": null,
+          "name": "harvest_system",
+          "alias": "HARVEST_SYSTEM"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "precision": 1,
+          "length": 29,
+          "type": "esriFieldTypeDate",
+          "modelName": "modifiedon_1",
+          "domain": null,
+          "name": "modifiedon_1",
+          "alias": "MODIFIEDON"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 20,
+          "type": "esriFieldTypeString",
+          "modelName": "datasource_1",
+          "domain": null,
+          "name": "datasource_1",
+          "alias": "DATASOURCE"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 4000,
+          "type": "esriFieldTypeString",
+          "modelName": "comments_1",
+          "domain": null,
+          "name": "comments_1",
+          "alias": "COMMENTS"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "type": "esriFieldTypeDouble",
+          "modelName": "areagis_1",
+          "domain": null,
+          "name": "areagis_1",
+          "alias": "AREAGIS"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 1,
+          "type": "esriFieldTypeString",
+          "modelName": "isapproved",
+          "domain": null,
+          "name": "isapproved",
+          "alias": "ISAPPROVED"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 30,
+          "type": "esriFieldTypeString",
+          "modelName": "secondaryblocknum",
+          "domain": null,
+          "name": "secondaryblocknum",
+          "alias": "SECONDARYBLOCKNUM"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 15,
+          "type": "esriFieldTypeString",
+          "modelName": "shareholder",
+          "domain": null,
+          "name": "shareholder",
+          "alias": "SHAREHOLDER"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 100,
+          "type": "esriFieldTypeString",
+          "modelName": "third_party_operator",
+          "domain": null,
+          "name": "third_party_operator",
+          "alias": "THIRD_PARTY_OPERATOR"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 15,
+          "type": "esriFieldTypeString",
+          "modelName": "shareholder_soft",
+          "domain": null,
+          "name": "shareholder_soft",
+          "alias": "SHAREHOLDER_SOFT"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 15,
+          "type": "esriFieldTypeString",
+          "modelName": "shareholder_hard",
+          "domain": null,
+          "name": "shareholder_hard",
+          "alias": "SHAREHOLDER_HARD"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "length": 50,
+          "type": "esriFieldTypeString",
+          "modelName": "symbol",
+          "domain": null,
+          "name": "symbol",
+          "alias": "Symbol"
+        },
+        {
+          "nullable": true,
+          "editable": true,
+          "defaultValue": null,
+          "type": "esriFieldTypeInteger",
+          "modelName": "harvestoid",
+          "domain": null,
+          "name": "harvestoid",
+          "alias": "HarvestOID"
+        },
+        {
+          "virtual": true,
+          "nullable": true,
+          "editable": false,
+          "defaultValue": null,
+          "domain": null,
+          "name": "SHAPE__Length",
+          "alias": "SHAPE__Length",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "virtual": true,
+          "nullable": true,
+          "editable": false,
+          "defaultValue": null,
+          "domain": null,
+          "name": "SHAPE__Area",
+          "alias": "SHAPE__Area",
+          "type": "esriFieldTypeDouble"
+        },
+        {
+          "nullable": false,
+          "editable": false,
+          "defaultValue": null,
+          "length": 38,
+          "type": "esriFieldTypeGlobalID",
+          "domain": null,
+          "name": "globalid",
+          "alias": "globalid"
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryCount": 2,
+      "sampleGeometryIds": [
+        1,
+        13941
+      ],
+      "sampleBounds": [
+        -107.07590242786343,
+        53.37608953419133,
+        -104.21798946282114,
+        54.690256764271176
+      ],
+      "previewCenter": [
+        53.377962,
+        -104.219569
+      ],
+      "allowOrigin": "https://gostrogis.github.io",
+      "sourceUpdatedAt": null
+    },
+    {
+      "id": "ns-current-crown-harvest-plans",
+      "endpoint": "https://nsgiwa.novascotia.ca/arcgis/rest/services/PLAN/PLAN_CrownHarvestPlans_WM84/MapServer/0",
+      "where": "1=1",
+      "checkedAt": "2026-10-25T13:19:29.632715+00:00",
+      "sourceRecordCount": 0,
+      "objectIdField": "OBJECTID",
+      "uniqueIdCount": 0,
+      "inventorySha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "metadataSha256": "f513bd47f95283b025f832ca2461d8c64f5025a207d5a1da9d3bfa787e6fee59",
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "Licen_ID",
+          "type": "esriFieldTypeString",
+          "alias": "Licen_ID",
+          "length": 20,
+          "domain": null
+        },
+        {
+          "name": "DNR_ID",
+          "type": "esriFieldTypeString",
+          "alias": "DNR_ID",
+          "length": 10,
+          "domain": null
+        },
+        {
+          "name": "Section",
+          "type": "esriFieldTypeString",
+          "alias": "Section",
+          "length": 3,
+          "domain": null
+        },
+        {
+          "name": "County",
+          "type": "esriFieldTypeString",
+          "alias": "County",
+          "length": 15,
+          "domain": {
+            "type": "codedValue",
+            "name": "County",
+            "description": "County",
+            "codedValues": [
+              {
+                "name": "Annapolis",
+                "code": "Annapolis"
+              },
+              {
+                "name": "Antigonish",
+                "code": "Antigonish"
+              },
+              {
+                "name": "Cape Breton",
+                "code": "Cape Breton"
+              },
+              {
+                "name": "Colchester",
+                "code": "Colchester"
+              },
+              {
+                "name": "Cumberland",
+                "code": "Cumberland"
+              },
+              {
+                "name": "Digby",
+                "code": "Digby"
+              },
+              {
+                "name": "Guysborough",
+                "code": "Guysborough"
+              },
+              {
+                "name": "St.Marys",
+                "code": "St.Marys"
+              },
+              {
+                "name": "Halifax",
+                "code": "Halifax"
+              },
+              {
+                "name": "Hants",
+                "code": "Hants"
+              },
+              {
+                "name": "Inverness",
+                "code": "Inverness"
+              },
+              {
+                "name": "Kings",
+                "code": "Kings"
+              },
+              {
+                "name": "Lunenburg",
+                "code": "Lunenburg"
+              },
+              {
+                "name": "Pictou",
+                "code": "Pictou"
+              },
+              {
+                "name": "Queens",
+                "code": "Queens"
+              },
+              {
+                "name": "Richmond",
+                "code": "Richmond"
+              },
+              {
+                "name": "Shelburne",
+                "code": "Shelburne"
+              },
+              {
+                "name": "Victoria",
+                "code": "Victoria"
+              },
+              {
+                "name": "Yarmouth",
+                "code": "Yarmouth"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "Area_Ha",
+          "type": "esriFieldTypeDouble",
+          "alias": "Area_Ha",
+          "domain": null
+        },
+        {
+          "name": "Presc_Type",
+          "type": "esriFieldTypeString",
+          "alias": "Presc_Type",
+          "length": 60,
+          "domain": {
+            "type": "codedValue",
+            "name": "SGEM",
+            "description": "SGEM",
+            "codedValues": [
+              {
+                "name": "High Retention Continuous Cover Irregular Shelterwood",
+                "code": "High Retention Continuous Cover Irregular Shelterwood"
+              },
+              {
+                "name": "High Retention Gap Irregular Shelterwood",
+                "code": "High Retention Gap Irregular Shelterwood"
+              },
+              {
+                "name": "Medium Retention Continuous Cover Irregular Shelterwood",
+                "code": "Medium Retention Continuous Cover Irregular Shelterwood"
+              },
+              {
+                "name": "Medium Retention Gap Irregular Shelterwood",
+                "code": "Medium Retention Gap Irregular Shelterwood"
+              },
+              {
+                "name": "Commercial Thinning",
+                "code": "Commercial Thinning"
+              },
+              {
+                "name": "Uniform Shelterwood with Reserves",
+                "code": "Uniform Shelterwood with Reserves"
+              },
+              {
+                "name": "Strip Shelterwood with Reserves",
+                "code": "Strip Shelterwood with Reserves"
+              },
+              {
+                "name": "Gap Shelterwood with Reserves",
+                "code": "Gap Shelterwood with Reserves"
+              },
+              {
+                "name": "Single Tree Selection",
+                "code": "Single Tree Selection"
+              },
+              {
+                "name": "Salvage with Retention",
+                "code": "Salvage with Retention"
+              },
+              {
+                "name": "Group Selection",
+                "code": "Group Selection"
+              },
+              {
+                "name": "Partial Overstory Removal",
+                "code": "Partial Overstory Removal"
+              },
+              {
+                "name": "Partial Overstory Removal and Underplant",
+                "code": "Partial Overstory Removal and Underplant"
+              },
+              {
+                "name": "Crop Tree Release",
+                "code": "Crop Tree Release"
+              },
+              {
+                "name": "Variable Retention - 10%",
+                "code": "Variable Retention - 10%"
+              },
+              {
+                "name": "Variable Retention - 20%",
+                "code": "Variable Retention - 20%"
+              },
+              {
+                "name": "Variable Retention - 30%",
+                "code": "Variable Retention - 30%"
+              },
+              {
+                "name": "Final Felling",
+                "code": "Final Felling"
+              },
+              {
+                "name": "Research Trial",
+                "code": "Research Trial"
+              },
+              {
+                "name": "Early Tending",
+                "code": "Early Tending"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "Rev_Days",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Rev_Days",
+          "domain": null
+        },
+        {
+          "name": "Rev_Date",
+          "type": "esriFieldTypeDate",
+          "alias": "Rev_Date",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "Sub_Date",
+          "type": "esriFieldTypeDate",
+          "alias": "Sub_Date",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "Sub_Release",
+          "type": "esriFieldTypeDate",
+          "alias": "Sub_Release",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "Status",
+          "type": "esriFieldTypeString",
+          "alias": "Status",
+          "length": 25,
+          "domain": {
+            "type": "codedValue",
+            "name": "Status",
+            "description": "Status",
+            "codedValues": [
+              {
+                "name": "Archived",
+                "code": "Archived"
+              },
+              {
+                "name": "Open for Comment",
+                "code": "Open for Comment"
+              },
+              {
+                "name": "Comment Period Expired",
+                "code": "Comment Period Expired"
+              },
+              {
+                "name": "NEW - Open for Comment",
+                "code": "NEW - Open for Comment"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "Licen_No",
+          "type": "esriFieldTypeInteger",
+          "alias": "Licen_No",
+          "domain": null
+        },
+        {
+          "name": "Ecosite_Group",
+          "type": "esriFieldTypeString",
+          "alias": "Ecosite_Group",
+          "length": 30,
+          "domain": {
+            "type": "codedValue",
+            "name": "Ecosite",
+            "description": "Ecosite",
+            "codedValues": [
+              {
+                "name": "Acadian",
+                "code": "Acadian"
+              },
+              {
+                "name": "Maritime Boreal",
+                "code": "Maritime Boreal"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "Triadzn",
+          "type": "esriFieldTypeString",
+          "alias": "Triadzn",
+          "length": 24,
+          "domain": {
+            "type": "codedValue",
+            "name": "Triadzn",
+            "description": "Triad Zone",
+            "codedValues": [
+              {
+                "name": "Ecological Matrix",
+                "code": "Ecological Matrix"
+              },
+              {
+                "name": "High Production Forestry",
+                "code": "High Production Forestry"
+              },
+              {
+                "name": "Ecological Matrix OBF",
+                "code": "Ecological Matrix OBF"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "Shape_Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Length",
+          "domain": null
+        },
+        {
+          "name": "Shape_Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Area",
+          "domain": null
+        }
+      ],
+      "geometryType": "esriGeometryPolygon",
+      "sampleGeometryCount": 0,
+      "sampleGeometryIds": [],
+      "sampleBounds": null,
+      "previewCenter": [
+        45,
+        -63
+      ],
+      "allowOrigin": "https://gostrogis.github.io",
+      "sourceUpdatedAt": null
+    }
+  ],
+  "runtimeSmokeChecks": [
+    {
+      "id": "qc-abitibi-pran-commercial-2026",
+      "status": "passed",
+      "checkedAt": "2026-10-25T13:24:11.958Z",
+      "viewRecordCount": 1,
+      "missingGeometry": 0
+    },
+    {
+      "id": "qc-abitibi-pran-auction-2026",
+      "status": "passed",
+      "checkedAt": "2026-10-25T13:24:13.203Z",
+      "viewRecordCount": 2,
+      "missingGeometry": 0
+    },
+    {
+      "id": "qc-abitibi-pran-noncommercial-2026",
+      "status": "passed",
+      "checkedAt": "2026-10-25T13:24:13.913Z",
+      "viewRecordCount": 1,
+      "missingGeometry": 0
+    },
+    {
+      "id": "qc-abitibi-pafio-commercial",
+      "status": "passed",
+      "checkedAt": "2026-10-25T13:24:14.622Z",
+      "viewRecordCount": 1,
+      "missingGeometry": 0
+    },
+    {
+      "id": "qc-abitibi-pafio-noncommercial",
+      "status": "passed",
+      "checkedAt": "2026-10-25T13:24:15.394Z",
+      "viewRecordCount": 3,
+      "missingGeometry": 0
+    },
+    {
+      "id": "sk-sakaw-proposed-harvest-2026",
+      "status": "passed",
+      "checkedAt": "2026-10-25T13:24:16.141Z",
+      "viewRecordCount": 1,
+      "missingGeometry": 0
+    },
+    {
+      "id": "sk-sakaw-actual-harvest-2026-map",
+      "status": "passed",
+      "checkedAt": "2026-10-25T13:24:16.620Z",
+      "viewRecordCount": 1,
+      "missingGeometry": 0
+    },
+    {
+      "id": "ns-current-crown-harvest-plans",
+      "status": "passed",
+      "checkedAt": "2026-10-25T13:24:16.905Z",
+      "viewRecordCount": 0,
+      "missingGeometry": 0
+    }
+  ]
+}

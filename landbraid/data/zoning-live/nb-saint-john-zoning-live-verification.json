@@ -1,0 +1,69 @@
+{
+  "id": "nb-saint-john-zoning-live",
+  "endpoint": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning/FeatureServer/0",
+  "checkedAt": "2026-10-25T13:57:39.473223+00:00",
+  "sourceFeatureCount": 2434,
+  "verifiedPolygonCount": 2434,
+  "uniqueObjectIds": 2434,
+  "objectIdField": "OBJECTID",
+  "nativeSpatialReference": {
+    "wkid": 2036,
+    "latestWkid": 2953
+  },
+  "requestedOutputCRS": "EPSG:4326",
+  "geometryTypes": {
+    "Polygon": 2432,
+    "MultiPolygon": 2
+  },
+  "bounds": [
+    -66.2391931740371,
+    45.1415107406668,
+    -65.8388633935514,
+    45.3769360551472
+  ],
+  "verticesChecked": 210314,
+  "responseBytesChecked": 9153152,
+  "missingGeometryCount": 0,
+  "sourceMissingGeometryRecords": [],
+  "fieldNames": [
+    "OBJECTID",
+    "ZoningCode",
+    "Description",
+    "ZoningGroup",
+    "Description_Fr",
+    "Link",
+    "Link_Fr",
+    "GlobalID",
+    "Shape__Area",
+    "Shape__Length"
+  ],
+  "nullOrEmptyAttributeCounts": {
+    "Link": 3,
+    "Link_Fr": 3
+  },
+  "examplePublishedAttributes": {
+    "OBJECTID": 123,
+    "ZoningCode": "P",
+    "Description": "Park",
+    "ZoningGroup": "Other Zones",
+    "Description_Fr": "Parc",
+    "Link": "https://saintjohn.maps.arcgis.com/sharing/rest/content/items/f8ae5887ff644f6f8f8c07970b3c3f68/data",
+    "Link_Fr": "https://saintjohn.maps.arcgis.com/sharing/rest/content/items/63d4c86774e94996a68c2bdf5d59a2e6/data",
+    "GlobalID": "38de861b-4c86-4dc9-b8fe-bed84376ec7c",
+    "Shape__Area": 80855.35546875,
+    "Shape__Length": 2093.606154377065
+  },
+  "metadataSha256": "d6ce084db9e53d780bc785ffca135900a4d7aab6874f1f2ccaee53202d1e9e0e",
+  "sortedObjectIdsSha256": "0683ed98f6ff3b1ee81d21cbb5ab9203c0774cda80d88daad708de7101491e16",
+  "batchResponseHashesSha256": "dee3e52726a0c34d166e24d93d859b97d9f7d936a21bcbf2e8fd813ecda5868d",
+  "editingInfo": {
+    "lastEditDate": 1792524934145,
+    "schemaLastEditDate": 1792524934145,
+    "dataLastEditDate": 1792524934145
+  },
+  "responseHeaders": {
+    "Access-Control-Allow-Origin": "*",
+    "Last-Modified": "Tue, 20 Oct 2026 19:35:34 GMT"
+  },
+  "method": "All published IDs queried in batches of 100; exact inventory/count before and after; every returned polygon part/ring/vertex checked, no geometry rounding/simplification requested; full requested attributes retained. Only this compact report is saved, no polygon files."
+}

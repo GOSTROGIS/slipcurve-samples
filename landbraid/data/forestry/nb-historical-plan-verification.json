@@ -1,0 +1,747 @@
+{
+  "checkedAt": "2026-10-26T02:13:42.858625+00:00",
+  "sourceId": "nb-historical-harvest-plan-native",
+  "endpoint": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0",
+  "layerSchema": {
+    "currentVersion": 10.91,
+    "cimVersion": "2.9.0",
+    "id": 0,
+    "name": "Planned Harvest Activity",
+    "type": "Feature Layer",
+    "description": "Spatial location of all harvesting identified in the first 10 years of 2012 Forest Management Plans for Crown timber licenses.  Blocks are identified by broad treatment category and by the period (2012-2016 and 2017-2022) they are available for harvest.",
+    "geometryType": "esriGeometryPolygon",
+    "sourceSpatialReference": {
+      "wkid": 2036,
+      "latestWkid": 2953,
+      "xyTolerance": 0.02,
+      "zTolerance": 0.02,
+      "mTolerance": 0.01,
+      "falseX": -28216700,
+      "falseY": -23260100,
+      "xyUnits": 100,
+      "falseZ": 0,
+      "zUnits": 1,
+      "falseM": 0,
+      "mUnits": 1
+    },
+    "copyrightText": "DNRED",
+    "parentLayer": null,
+    "subLayers": [],
+    "minScale": 0,
+    "maxScale": 0,
+    "referenceScale": 0.0,
+    "drawingInfo": {
+      "renderer": {
+        "type": "uniqueValue",
+        "field1": "PRESCRIPTION",
+        "uniqueValueInfos": [
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSForwardDiagonal",
+              "color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Clearcut and final fellings",
+            "label": "Clearcut and final fellings/Coupe à blanc et coupes definitives"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSBackwardDiagonal",
+              "color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Commercial thinning",
+            "label": "Commercial thinning/Éclaircissage commercial"
+          },
+          {
+            "symbol": {
+              "type": "esriPFS",
+              "url": "77ef3dc656a49e4df00ccf94766d43d4",
+              "imageData": "iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAYAAABWdVznAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAJklEQVQokWNhIBGwUKLhPwMDAyMhPrIGZEmcfIqcRLKGUT/g4gMAoAgJOrP5iw4AAAAASUVORK5CYII=",
+              "contentType": "image/png",
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              },
+              "width": 9,
+              "height": 9,
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "xscale": 1,
+              "yscale": 1
+            },
+            "value": "Partial harvesting",
+            "label": "Partial harvesting/Récolte partielle"
+          }
+        ],
+        "fieldDelimiter": ",",
+        "authoringInfo": {
+          "colorRamp": {
+            "type": "multipart",
+            "colorRamps": [
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  0,
+                  112,
+                  6,
+                  255
+                ],
+                "toColor": [
+                  241,
+                  252,
+                  30,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  241,
+                  252,
+                  30,
+                  255
+                ],
+                "toColor": [
+                  250,
+                  58,
+                  10,
+                  255
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "scaleSymbols": true,
+      "transparency": 0,
+      "labelingInfo": null
+    },
+    "defaultVisibility": true,
+    "extent": {
+      "xmin": 2314620.39,
+      "ymin": 7344707.07,
+      "xmax": 2687677.13,
+      "ymax": 7667954.95,
+      "spatialReference": {
+        "wkid": 2036,
+        "latestWkid": 2953,
+        "xyTolerance": 0.02,
+        "zTolerance": 2,
+        "mTolerance": 0.01,
+        "falseX": -28216700,
+        "falseY": -23260100,
+        "xyUnits": 146555990.15834904,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "hasAttachments": false,
+    "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+    "displayField": "BLOCKID",
+    "typeIdField": null,
+    "subtypeFieldName": null,
+    "subtypeField": null,
+    "defaultSubtypeCode": null,
+    "fields": [
+      {
+        "name": "SHAPE.AREA",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE.AREA",
+        "domain": null
+      },
+      {
+        "name": "SHAPE.LEN",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE.LEN",
+        "domain": null
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "domain": null
+      },
+      {
+        "name": "PRESCRIPTION",
+        "type": "esriFieldTypeString",
+        "alias": "PRESCRIPTION",
+        "length": 50,
+        "domain": null
+      },
+      {
+        "name": "PERIOD",
+        "type": "esriFieldTypeString",
+        "alias": "PERIOD",
+        "length": 50,
+        "domain": null
+      },
+      {
+        "name": "SHAPE",
+        "type": "esriFieldTypeGeometry",
+        "alias": "SHAPE",
+        "domain": null
+      }
+    ],
+    "geometryField": {
+      "name": "SHAPE",
+      "type": "esriFieldTypeGeometry",
+      "alias": "SHAPE"
+    },
+    "indexes": [
+      {
+        "name": "R82413_SDE_ROWID_UK",
+        "fields": "OBJECTID",
+        "isAscending": true,
+        "isUnique": true,
+        "description": ""
+      },
+      {
+        "name": "A1334_IX1",
+        "fields": "SHAPE",
+        "isAscending": true,
+        "isUnique": true,
+        "description": ""
+      }
+    ],
+    "subtypes": [],
+    "relationships": [],
+    "canModifyLayer": true,
+    "canScaleSymbols": false,
+    "hasLabels": false,
+    "capabilities": "Map,Query,Data",
+    "maxRecordCount": 40000,
+    "supportsStatistics": true,
+    "supportsExceedsLimitStatistics": true,
+    "supportsAdvancedQueries": true,
+    "supportedQueryFormats": "JSON, geoJSON, PBF",
+    "isDataVersioned": false,
+    "ownershipBasedAccessControlForFeatures": {
+      "allowOthersToQuery": true
+    },
+    "useStandardizedQueries": true,
+    "supportedSpatialRelationships": [
+      "esriSpatialRelIntersects",
+      "esriSpatialRelContains",
+      "esriSpatialRelCrosses",
+      "esriSpatialRelEnvelopeIntersects",
+      "esriSpatialRelIndexIntersects",
+      "esriSpatialRelOverlaps",
+      "esriSpatialRelTouches",
+      "esriSpatialRelWithin",
+      "esriSpatialRelRelation"
+    ],
+    "advancedQueryCapabilities": {
+      "useStandardizedQueries": true,
+      "supportsStatistics": true,
+      "supportsPercentileStatistics": true,
+      "supportsHavingClause": true,
+      "supportsOrderBy": true,
+      "supportsDistinct": true,
+      "supportsCountDistinct": true,
+      "supportsPagination": true,
+      "supportsLod": false,
+      "supportsQueryWithLodSR": false,
+      "supportsTrueCurve": true,
+      "supportsQueryWithDatumTransformation": true,
+      "supportsReturningQueryExtent": true,
+      "supportsQueryWithDistance": true,
+      "supportsSqlExpression": true,
+      "supportsTimeRelation": true,
+      "supportsSqlFormat": false,
+      "supportsQueryAnalytic": true
+    },
+    "supportsDatumTransformation": true,
+    "advancedQueryAnalyticCapabilities": {
+      "supportsLinearRegression": true,
+      "supportsAsync": false,
+      "supportsPercentileAnalytic": true
+    },
+    "dateFieldsTimeReference": null,
+    "preferredTimeReference": null,
+    "datesInUnknownTimezone": false,
+    "hasGeometryProperties": true,
+    "geometryProperties": {
+      "shapeAreaFieldName": "SHAPE.AREA",
+      "shapeLengthFieldName": "SHAPE.LEN",
+      "units": "esriMeters"
+    },
+    "hasMetadata": false,
+    "isDataArchived": false,
+    "archivingInfo": {
+      "supportsQueryWithHistoricMoment": false,
+      "startArchivingMoment": -1
+    },
+    "supportsCoordinatesQuantization": true,
+    "supportsDynamicLegends": true
+  },
+  "item": {
+    "id": "64988a566a11414b8d8684c1c7d66570",
+    "owner": "clark.langridge",
+    "ownerId": "e55bcf3a3c0afcf9fd5dbbee185558e6",
+    "orgId": "FL5mK6SaHgaNtxWY",
+    "created": 1580405759000,
+    "modified": 1698325666000,
+    "guid": null,
+    "name": null,
+    "title": "Crown Forest Management Plan Harvest Blocks/Parcelles de récolte visées par le plan d'aménagement des forêts de la Couronne de 2012",
+    "type": "Map Service",
+    "typeKeywords": [
+      "ArcGIS Server",
+      "Data",
+      "Dynamic",
+      "Map Service",
+      "Service",
+      "Singlelayer"
+    ],
+    "description": "Spatial location of all harvesting identified in the first 10 years of 2012 Forest Management Plans for Crown timber licenses.  Blocks are identified by broad treatment category and by the period (2012-2016 and 2017-2022) they are available for harvest.<div><br /></div><div><span style='color:rgb(0, 0, 0); font-family:Arial, Helvetica, sans-serif; font-size:13.3px;'>Positionnement spatial de toutes les récoltes repérées lors des dix premiers ans du plan d'aménagement des forêts de la Couronne de 2012 pour des permis de coupe sur les terres de la Couronne. Les parcelles sont identifiées par catégorie générale de traitement et par période (2012-2016 et 2017-2022) pour laquelle elles sont disponibles pour la récolte.</span><br /></div>",
+    "tags": [
+      "Open Data",
+      "New Brunswick",
+      "Forestry",
+      "Nouveau-Brunswick",
+      "Management Plan",
+      "DNRED"
+    ],
+    "snippet": "Spatial location of all harvesting identified in the first 10 years of 2012 Forest Management Plans for Crown timber licenses.  Positionnement spatial de toutes les récoltes repérées lors des dix premiers ans du plan d'aménagement des forêts de la Couronne de 2012 pour des permis de coupe sur les terres de la Couronne.",
+    "thumbnail": "thumbnail/ago_downloaded.png",
+    "documentation": null,
+    "extent": [
+      [
+        -68.9834,
+        45.0776
+      ],
+      [
+        -63.9858,
+        48.0108
+      ]
+    ],
+    "categories": [],
+    "spatialReference": "2036",
+    "accessInformation": "New Brunswick Department of Natural Resources and Energy Development/\nMinistère des Ressources naturelles et du Développement de l’énergie ",
+    "classification": null,
+    "licenseInfo": "<p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>For Terms of Use and additional data access options, please refer to the Department of Natural Resources and Energy Development’s GIS Open Data Page at <a href='https://www2.gnb.ca/content/gnb/en/departments/erd/open-data.html' style='color:rgb(0, 121, 193); text-decoration-line:none;' rel='nofollow ugc'>https://www2.gnb.ca/content/gnb/en/departments/erd/open-data.html</a></p><p style='margin-top:0px; margin-bottom:1.5rem; font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>Pour les conditions d’utilisation et les options d’accès aux données supplémentaires, veuillez consulter la page Données ouvertes du SIG du ministère des Ressources naturelles et du Développement de l’énergie à <a href='https://www2.gnb.ca/content/gnb/fr/ministeres/der/donnees_ouvertes.html' style='color:rgb(0, 121, 193); text-decoration-line:none;' rel='nofollow ugc'>https://www2.gnb.ca/content/gnb/fr/ministeres/der/donnees_ouvertes.html</a></p>",
+    "culture": "en-us",
+    "properties": null,
+    "advancedSettings": null,
+    "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer",
+    "proxyFilter": null,
+    "access": "public",
+    "size": 95,
+    "subInfo": 0,
+    "appCategories": [],
+    "industries": [],
+    "languages": [],
+    "largeThumbnail": null,
+    "banner": null,
+    "screenshots": [],
+    "listed": false,
+    "commentsEnabled": true,
+    "numComments": 0,
+    "numRatings": 0,
+    "avgRating": 0,
+    "numViews": 2067,
+    "scoreCompleteness": 100,
+    "groupDesignations": null,
+    "apiToken1ExpirationDate": -1,
+    "apiToken2ExpirationDate": -1,
+    "lastViewed": 1792922400000
+  },
+  "itemModifiedAt": "2023-10-26T13:07:46+00:00",
+  "publishedCount": 33960,
+  "uniqueIds": 33960,
+  "worldSpatialCount": 33960,
+  "bounds": [
+    -68.98342309799294,
+    45.07759411600029,
+    -63.985822425140846,
+    48.01077025312499
+  ],
+  "fullGeometryInventoryDownloaded": false,
+  "fullGeometryInventoryValidated": false,
+  "periods": [
+    {
+      "PERIOD": "2017 - 2022",
+      "N": 14917
+    },
+    {
+      "PERIOD": "2012 - 2016",
+      "N": 19043
+    }
+  ],
+  "prescriptions": [
+    {
+      "PRESCRIPTION": "Partial harvesting",
+      "N": 7330
+    },
+    {
+      "PRESCRIPTION": "Commercial thinning",
+      "N": 1433
+    },
+    {
+      "PRESCRIPTION": "Clearcut and final fellings",
+      "N": 25197
+    }
+  ],
+  "receipts": [
+    {
+      "name": "layer",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0?f=pjson",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 7061,
+      "sha256": "418444504b0e3ba1220ca429e47f0641d59ee8a6d1540316ce48df440feb3b46",
+      "sourceError": null
+    },
+    {
+      "name": "service",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer?f=pjson",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 3219,
+      "sha256": "82648303aa164f50604164594306b2c9cc5e05dbd2f54fdf68dd192c27ca80a5",
+      "sourceError": null
+    },
+    {
+      "name": "count",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 15,
+      "sha256": "4370ebf7b1e4b2294f1d3deb98a740d7ce95b1b5ece67aed7889f9b93bb58eab",
+      "sourceError": null
+    },
+    {
+      "name": "empty-geojson",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0/query?f=geojson&where=1%3D0&outFields=%2A&returnGeometry=true&outSR=4326",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 42,
+      "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
+      "sourceError": null
+    },
+    {
+      "name": "item",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/64988a566a11414b8d8684c1c7d66570?f=json",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 3877,
+      "sha256": "76b5a7595077dc3654d3d7a4ebcf3e68562b6a6f04e6227c4af29dbb9007d846",
+      "sourceError": null
+    },
+    {
+      "name": "ids",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 192700,
+      "sha256": "012618be3aaf489fc49d8ec6a416e31c3713662983fbf39854c68ee4b9a8964a",
+      "sourceError": null
+    },
+    {
+      "name": "extent",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 168,
+      "sha256": "5285a3d705c4dc050d778192bc115adfb7937e1d2c0b03de632d099d0489561d",
+      "sourceError": null
+    },
+    {
+      "name": "periods",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0/query?f=json&where=1%3D1&groupByFieldsForStatistics=PERIOD&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&returnGeometry=false",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 321,
+      "sha256": "b193e7143e24c0400ed70027c0b5c9ecdfeb405580ad99858f31679478b9376d",
+      "sourceError": null
+    },
+    {
+      "name": "prescriptions",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0/query?f=json&where=1%3D1&groupByFieldsForStatistics=PRESCRIPTION&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&returnGeometry=false",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 442,
+      "sha256": "3a2253427475fb9065b586fcc40c9a5e15becb8737375cd988698176e8366099",
+      "sourceError": null
+    },
+    {
+      "name": "world-count",
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0/query?f=json&where=1%3D1&returnCountOnly=true&geometry=-180%2C-90%2C180%2C90&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "bytes": 15,
+      "sha256": "4370ebf7b1e4b2294f1d3deb98a740d7ce95b1b5ece67aed7889f9b93bb58eab",
+      "sourceError": null
+    }
+  ],
+  "licence": {
+    "url": "https://www2.gnb.ca/content/gnb/en/departments/erd/open-data.html",
+    "itemSpecificLinkVerified": true,
+    "standardOpenGovernmentLicenceClaimed": false,
+    "publicDirectAccessAndDownloadExplicit": true,
+    "forestryPageLinksVectorServices": true,
+    "sourceDateWarning": "Publisher says download-page dates do not represent data currency."
+  },
+  "contactEvidence": {
+    "url": "https://www.gnb.ca/en/org/natural-resources.html",
+    "checkedAt": "2026-10-26T02:15:42.691033+00:00",
+    "bytes": 46039,
+    "sha256": "0f3a15d7e90ce06153722661efe7e1dd20453e3eedbac2ae287e79b19e6ecf4f",
+    "phone": "506-453-3826",
+    "email": "dnr_mrnweb@gnb.ca",
+    "emailMethod": "Published email link decoded from the page public Cloudflare contact encoding."
+  },
+  "existingSourcesSuperseded": [
+    "nb-historical-harvest-plan-wms",
+    "nb-crown-forest-plan-historical"
+  ],
+  "archivedFilesDeleted": false,
+  "currentAnnualPlanGap": {
+    "status": "not-filled",
+    "officialProcessUrl": "https://www.gnb.ca/en/topic/environment-resources/forestry-conservation/forest-operations-crown-lands.html",
+    "officialLicenseeDirectoryUrl": "https://www.gnb.ca/en/topic/environment-resources/forestry-conservation/timber-sub-licensees.html",
+    "officialContactUrl": "https://www.gnb.ca/en/org/natural-resources.html",
+    "directoryCheckedAt": "2026-10-26T02:15:42.691033+00:00",
+    "reviewedDirectory": {
+      "url": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData?f=json",
+      "bytes": 7758,
+      "sha256": "e045ce4744f7fbf5c6bafc909fa6a18b38c639b84be46092993420641f7c795d",
+      "folders": [],
+      "services": [
+        {
+          "name": "OpenData/Crown_Forest_Management_Plan",
+          "type": "FeatureServer"
+        },
+        {
+          "name": "OpenData/Crown_Forest_Management_Plan",
+          "type": "MapServer"
+        },
+        {
+          "name": "OpenData/Crown_Lands",
+          "type": "FeatureServer"
+        },
+        {
+          "name": "OpenData/Crown_Lands",
+          "type": "MapServer"
+        },
+        {
+          "name": "OpenData/ForestRoads",
+          "type": "FeatureServer"
+        },
+        {
+          "name": "OpenData/ForestRoads",
+          "type": "MapServer"
+        },
+        {
+          "name": "OpenData/Non_Forest",
+          "type": "FeatureServer"
+        },
+        {
+          "name": "OpenData/Non_Forest",
+          "type": "MapServer"
+        },
+        {
+          "name": "OpenData/Reforestation",
+          "type": "FeatureServer"
+        },
+        {
+          "name": "OpenData/Reforestation",
+          "type": "MapServer"
+        }
+      ]
+    },
+    "finding": "The reviewed OpenData directory exposes the historical Crown_Forest_Management_Plan service, but no current annual-operating-plan polygon service was verified. This limited directory review does not establish that no such service exists elsewhere. Current process and licensee links are references only; no current holder join or permit approval inference."
+  },
+  "dailyHealthCheck": {
+    "checkedAt": "2026-10-26T02:22:43.116Z",
+    "results": [
+      {
+        "id": "nb-historical-harvest-plan-native",
+        "checkedAt": "2026-10-26T02:22:43.116Z",
+        "sourceUpdatedAt": null,
+        "sourceRecordCount": 33960,
+        "status": "checked",
+        "lastSuccess": "2026-10-26T02:22:43.116Z"
+      }
+    ]
+  },
+  "candidateBrowserVerification": {
+    "mode": "Candidate catalogue overlay on published map; real official polygons in browser memory. Not yet published.",
+    "checkedAt": "2026-10-26T02:22:45.256Z",
+    "substitutions": [
+      "one New Brunswick historical-plan native catalogue definition replacing its two historical references"
+    ],
+    "errors": [],
+    "sources": [
+      {
+        "coordinateCount": 41620,
+        "id": "nb-historical-harvest-plan-native",
+        "viewPolygons": 259,
+        "fields": 5,
+        "geometryTypes": [
+          "Polygon",
+          "MultiPolygon"
+        ],
+        "zoom": 13,
+        "nulls": 0,
+        "originalGeometryAndPropertiesExact": true,
+        "sourceBytes": 1758537,
+        "outsideAreaExcludesAll": true,
+        "clearAreaRestoresAll": true,
+        "repeatExtentStable": true,
+        "broadViewGuard": {
+          "requests": 2,
+          "featureRequests": 0,
+          "refused": true,
+          "lastGoodRetained": true
+        }
+      }
+    ],
+    "sourceContactDisplayed": true,
+    "popupChecks": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "publishedFields": 5,
+        "naturalClose": true,
+        "lastFieldReachable": true
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "publishedFields": 5,
+        "naturalClose": true,
+        "lastFieldReachable": true
+      }
+    ],
+    "status": "passed",
+    "checks": [
+      "Real official CORS requests and default preview viewport",
+      "All source fields and native geometry",
+      "Area filter/reset retains original geometry",
+      "Clear removes all features",
+      "390px fits"
+    ]
+  },
+  "previousCatalogueSources": [
+    {
+      "path": "data/catalog-land.json",
+      "source": {
+        "id": "nb-crown-forest-plan-historical",
+        "title": "New Brunswick planned Crown harvest areas (historical plan)",
+        "category": "permits",
+        "scope": "Crown blocks from the published 2012 forest management plan",
+        "sourceUrl": "https://www.gnb.ca/en/topic/environment-resources/forestry-conservation/forest-operations-crown-lands.html",
+        "endpoint": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0",
+        "format": "ArcGIS REST vector; GeoJSON query",
+        "license": "No open-data licence verified; link to the authority and confirm reuse rights before redistribution.",
+        "status": "partial",
+        "notes": "Service metadata describes blocks for 2012–2016 and 2017–2022. This is historical planned harvest, not a current permit register. Obtain current annual operating plans from the authority.",
+        "updateFrequency": "Historical plan; current operational schedules separate",
+        "coverageJurisdictions": [
+          "NB"
+        ],
+        "checkedAt": "2026-10-24"
+      }
+    },
+    {
+      "path": "data/catalog-canada-expansion.json",
+      "source": {
+        "id": "nb-historical-harvest-plan-wms",
+        "title": "New Brunswick Crown harvest blocks — historical 2012 plan",
+        "category": "permits",
+        "country": "CA",
+        "coverageCountries": [
+          "CA"
+        ],
+        "scope": "Crown timber licence plan blocks scheduled for 2012–2016 and 2017–2022 in the published 2012 plan",
+        "sourceUrl": "https://www2.gnb.ca/content/gnb/en/departments/erd/open-data/forestry.html",
+        "endpoint": "https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Crown_Forest_Management_Plan/MapServer/0",
+        "format": "Live WMS polygon imagery",
+        "license": "New Brunswick DNRED GIS Open Data terms",
+        "licenseUrl": "https://www2.gnb.ca/content/gnb/en/departments/erd/open-data.html",
+        "status": "partial",
+        "notes": "Officially offered public WMS for historical planned harvest blocks, not a current issued permit layer and not evidence harvesting occurred. Publication item explicitly points to DNRED GIS Open Data terms; no standardized OGL claim is made. Full published service, no spatial sample and no local vector cache. Current annual operating plans remain separate.",
+        "updateFrequency": "Historical plan; daily service availability checks do not make plan current",
+        "coverageJurisdictions": [
+          "NB"
+        ],
+        "geometryTypes": [
+          "Polygon",
+          "MultiPolygon"
+        ],
+        "checkedAt": "2026-10-25T06:41:38.939741+00:00",
+        "updatedAt": "2026-10-25T06:41:38.939741+00:00",
+        "sourceUpdatedAt": null,
+        "supersedes": [
+          "nb-crown-forest-plan-historical"
+        ],
+        "visualization": {
+          "type": "wms",
+          "url": "https://gis-erd-der.gnb.ca/server/services/OpenData/Crown_Forest_Management_Plan/MapServer/WMSServer",
+          "layers": "0",
+          "styles": "",
+          "version": "1.3.0",
+          "format": "image/png",
+          "transparent": true,
+          "attribution": "New Brunswick DNRED — GIS Open Data; historical 2012 forest plan",
+          "previewCenter": [
+            46.355,
+            -66.34
+          ],
+          "previewZoom": 9
+        },
+        "metadataPath": "data/canada-expansion/nb-historical-harvest-plan-wms.metadata.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "us-ca-ntmp",
+  "title": "California nonindustrial timber management plan units - published inventory",
+  "output": "data/us-expansion/us-ca-ntmp.geojson",
+  "sourceUrl": "https://www.arcgis.com/home/item.html?id=d48588db2c9545c480cac9bfc709c96d",
+  "license": "Creative Commons Attribution - California Open Data dataset catalog; CAL FIRE disclaimer",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 6352,
+  "requestedObjectIds": 6352,
+  "returnedObjectIds": 6352,
+  "skippedRows": 0,
+  "featureCount": 6352,
+  "bounds": [
+    -124.383966,
+    36.085133,
+    -118.64732,
+    41.973377
+  ],
+  "sourceUpdatedAt": "2026-10-29T18:56:39.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 9426161,
+  "etag": "sd72923_1436616462",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "df684e1299c61745f1adb9ebc4c37e4c7a818709229abc2098edb18a0efe5a73",
+  "byteSize": 9392162
+}

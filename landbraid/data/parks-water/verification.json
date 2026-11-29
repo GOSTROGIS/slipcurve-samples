@@ -1,0 +1,1349 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-25T15:59:27.136002Z",
+  "method": "Bounded official service metadata, exact complete ID/count inventory for native layers, native polygon samples, and actual nonblank 512px rendered map images. No full geometry capture.",
+  "results": [
+    {
+      "id": "us-padus-protection-live",
+      "checkedAt": "2026-10-25T15:59:27.136002Z",
+      "type": "arcgis-feature",
+      "sourceUrl": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-web-services",
+      "licenceUrl": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+      "endpoint": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/PADUS_Protection_Status_by_GAP_Status_Code/FeatureServer/0",
+      "recordCount": 306082,
+      "uniqueIdCount": 306082,
+      "idSha256": "501020488b52f07a985211619d601d3f7d35ecc3d82e6fd236c40f066fb0376c",
+      "objectIdField": "OBJECTID",
+      "geometryType": "esriGeometryPolygon",
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      },
+      "publishedFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "Category",
+          "type": "esriFieldTypeString",
+          "alias": "Category of protection mechanism"
+        },
+        {
+          "name": "FeatClass",
+          "type": "esriFieldTypeString",
+          "alias": "Feature Class"
+        },
+        {
+          "name": "Unit_Nm",
+          "type": "esriFieldTypeString",
+          "alias": "Unit Name "
+        },
+        {
+          "name": "Pub_Access",
+          "type": "esriFieldTypeString",
+          "alias": "Public Access"
+        },
+        {
+          "name": "GAP_Sts",
+          "type": "esriFieldTypeString",
+          "alias": "GAP Status Code"
+        },
+        {
+          "name": "IUCN_Cat",
+          "type": "esriFieldTypeString",
+          "alias": "IUCN Category"
+        },
+        {
+          "name": "IUCN_Cat_Reclass",
+          "type": "esriFieldTypeString",
+          "alias": "IUCN Category Reclass"
+        },
+        {
+          "name": "MngTp_Desc",
+          "type": "esriFieldTypeString",
+          "alias": "Manager Type Description"
+        },
+        {
+          "name": "MngTp_Reclass",
+          "type": "esriFieldTypeString",
+          "alias": "Manager Type Description Reclass"
+        },
+        {
+          "name": "MngNm_Desc",
+          "type": "esriFieldTypeString",
+          "alias": "Manager Name Description"
+        },
+        {
+          "name": "DesTp_Desc",
+          "type": "esriFieldTypeString",
+          "alias": "Designation Type Description"
+        },
+        {
+          "name": "BndryName",
+          "type": "esriFieldTypeString",
+          "alias": "Boundary Name"
+        },
+        {
+          "name": "BndryExten",
+          "type": "esriFieldTypeString",
+          "alias": "Boundary Extent"
+        },
+        {
+          "name": "BndryID",
+          "type": "esriFieldTypeString",
+          "alias": "Boundary ID"
+        },
+        {
+          "name": "GIS_AcrsDb",
+          "type": "esriFieldTypeDouble",
+          "alias": "Total Acres"
+        },
+        {
+          "name": "GIS_Acres",
+          "type": "esriFieldTypeInteger",
+          "alias": "GIS Acres"
+        },
+        {
+          "name": "ST_Name",
+          "type": "esriFieldTypeString",
+          "alias": "State"
+        },
+        {
+          "name": "Shape__Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape__Area"
+        },
+        {
+          "name": "Shape__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape__Length"
+        }
+      ],
+      "sourceEditingInfo": {
+        "lastEditDate": 1776880296847,
+        "schemaLastEditDate": 1776880296847,
+        "dataLastEditDate": 1749568875089
+      },
+      "cors": "*",
+      "sampleObjectIds": [
+        623,
+        676,
+        765
+      ],
+      "sampleGeometryCount": 3,
+      "sampleCRS": "RFC 7946 WGS84 longitude/latitude",
+      "viewportIdCount": 491,
+      "sampleBBox4326": [
+        -122.38,
+        47.56,
+        -122.22,
+        47.66
+      ],
+      "status": "verified",
+      "bounds4326": [
+        -179.23110125208717,
+        -14.601806016382577,
+        179.8596657280956,
+        71.4397857060874
+      ],
+      "boundsSourceUrl": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/PADUS_Protection_Status_by_GAP_Status_Code/FeatureServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+      "boundsNote": "Publisher-reported WGS84 service extent, not a coverage-completeness or ownership boundary; broad global envelopes can include large empty areas.",
+      "corsRequestOrigin": "https://gostrogis.github.io"
+    },
+    {
+      "id": "ca-aquatic-critical-habitat-live",
+      "checkedAt": "2026-10-25T15:59:27.136002Z",
+      "type": "arcgis-feature",
+      "sourceUrl": "https://open.canada.ca/data/en/dataset/db177a8c-5d7d-49eb-8290-31e6a45d786c",
+      "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+      "endpoint": "https://egisp.dfo-mpo.gc.ca/arcgis/rest/services/open_data_donnees_ouvertes/dfo_sara_critical_habitat/MapServer/0",
+      "recordCount": 1492,
+      "uniqueIdCount": 1492,
+      "idSha256": "e8bf07ef2cb8da73b2dac82bf0e39b6271a91006561a1e4da7014d41ef637957",
+      "objectIdField": "OBJECTID",
+      "geometryType": "esriGeometryPolygon",
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 148923141.92838538,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "publishedFields": [
+        {
+          "name": "CH_STATUS_E",
+          "type": "esriFieldTypeString",
+          "alias": "Critical Habitat Status"
+        },
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "Shape",
+          "type": "esriFieldTypeGeometry",
+          "alias": "Shape"
+        },
+        {
+          "name": "COMMON_E",
+          "type": "esriFieldTypeString",
+          "alias": "Common Name EN"
+        },
+        {
+          "name": "POP_E",
+          "type": "esriFieldTypeString",
+          "alias": "Population EN"
+        },
+        {
+          "name": "COMMON_F",
+          "type": "esriFieldTypeString",
+          "alias": "Common Name FR"
+        },
+        {
+          "name": "POP_F",
+          "type": "esriFieldTypeString",
+          "alias": "Population FR"
+        },
+        {
+          "name": "SCIENTIFIC",
+          "type": "esriFieldTypeString",
+          "alias": "Scientific Name"
+        },
+        {
+          "name": "TAXON_E",
+          "type": "esriFieldTypeString",
+          "alias": "Taxon"
+        },
+        {
+          "name": "ECO_TYPE_E",
+          "type": "esriFieldTypeString",
+          "alias": "Ecology Type"
+        },
+        {
+          "name": "Waterbody",
+          "type": "esriFieldTypeString",
+          "alias": "Waterbody"
+        },
+        {
+          "name": "SARASTAT_E",
+          "type": "esriFieldTypeString",
+          "alias": "SARA Status"
+        },
+        {
+          "name": "COMMENT_E",
+          "type": "esriFieldTypeString",
+          "alias": "Comment"
+        },
+        {
+          "name": "LEAD_REG_E",
+          "type": "esriFieldTypeString",
+          "alias": "Lead Region"
+        },
+        {
+          "name": "SUP_REG_E",
+          "type": "esriFieldTypeString",
+          "alias": "Support Region"
+        },
+        {
+          "name": "PROFILE_E",
+          "type": "esriFieldTypeString",
+          "alias": "Species Link"
+        },
+        {
+          "name": "Area_Km2",
+          "type": "esriFieldTypeDouble",
+          "alias": "AREA_KM2"
+        },
+        {
+          "name": "Shape_Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Length"
+        },
+        {
+          "name": "Shape_Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Area"
+        }
+      ],
+      "sourceEditingInfo": null,
+      "cors": "https://gostrogis.github.io",
+      "sampleObjectIds": [
+        149
+      ],
+      "sampleGeometryCount": 1,
+      "sampleCRS": "RFC 7946 WGS84 longitude/latitude",
+      "viewportIdCount": 1,
+      "sampleBBox4326": [
+        -123.38,
+        48.95,
+        -123.22,
+        49.05
+      ],
+      "status": "verified",
+      "bounds4326": [
+        -133.05828319055703,
+        41.67655556002856,
+        -47.73560184503728,
+        66.74998814881509
+      ],
+      "boundsSourceUrl": "https://egisp.dfo-mpo.gc.ca/arcgis/rest/services/open_data_donnees_ouvertes/dfo_sara_critical_habitat/MapServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+      "boundsNote": "Publisher-reported WGS84 service extent, not a coverage-completeness or ownership boundary; broad global envelopes can include large empty areas.",
+      "representativeViewportMeasurement": {
+        "id": "dfo-aquatic",
+        "bbox4326": [
+          -123.25,
+          48.85,
+          -122.75,
+          49.15
+        ],
+        "recordCount": 1,
+        "responseBytes": [
+          167232
+        ],
+        "totalBytes": 167232
+      },
+      "corsRequestOrigin": "https://gostrogis.github.io"
+    },
+    {
+      "id": "us-noaa-marine-protected-live",
+      "checkedAt": "2026-10-25T15:59:27.136002Z",
+      "type": "arcgis-feature",
+      "sourceUrl": "https://www.fisheries.noaa.gov/inport/item/69506",
+      "licenceUrl": "https://www.fisheries.noaa.gov/inport/item/69506",
+      "endpoint": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/NOAA_MPA_Inventory_2023/FeatureServer/0",
+      "recordCount": 981,
+      "uniqueIdCount": 981,
+      "idSha256": "920b9da4cdd8e010094ae6848935e273a2368891498f1e2a7479b375529d347c",
+      "objectIdField": "FID",
+      "geometryType": "esriGeometryPolygon",
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+      },
+      "publishedFields": [
+        {
+          "name": "FID",
+          "type": "esriFieldTypeOID",
+          "alias": "Feature ID"
+        },
+        {
+          "name": "Site_ID",
+          "type": "esriFieldTypeString",
+          "alias": "Site ID"
+        },
+        {
+          "name": "Site_Name",
+          "type": "esriFieldTypeString",
+          "alias": "Site Name"
+        },
+        {
+          "name": "Gov_Level",
+          "type": "esriFieldTypeString",
+          "alias": "Government Level"
+        },
+        {
+          "name": "State",
+          "type": "esriFieldTypeString",
+          "alias": "State/Territory"
+        },
+        {
+          "name": "Prot_Lvl",
+          "type": "esriFieldTypeString",
+          "alias": "Protection Level"
+        },
+        {
+          "name": "Mgmt_Agen",
+          "type": "esriFieldTypeString",
+          "alias": "Management Agency"
+        },
+        {
+          "name": "Mgmt_Plan",
+          "type": "esriFieldTypeString",
+          "alias": "Management Plan"
+        },
+        {
+          "name": "Pri_Con_Fo",
+          "type": "esriFieldTypeString",
+          "alias": "Primary Conservation Focus"
+        },
+        {
+          "name": "Cons_Focus",
+          "type": "esriFieldTypeString",
+          "alias": "Conservation Focus"
+        },
+        {
+          "name": "Fish_Rstr",
+          "type": "esriFieldTypeString",
+          "alias": "Fishing Restrictions"
+        },
+        {
+          "name": "Prot_Focus",
+          "type": "esriFieldTypeString",
+          "alias": "Protection Focus"
+        },
+        {
+          "name": "Permanence",
+          "type": "esriFieldTypeString",
+          "alias": "Permanence"
+        },
+        {
+          "name": "Constancy",
+          "type": "esriFieldTypeString",
+          "alias": "Constancy"
+        },
+        {
+          "name": "Estab_Yr",
+          "type": "esriFieldTypeInteger",
+          "alias": "Establishment Year"
+        },
+        {
+          "name": "Anchor",
+          "type": "esriFieldTypeString",
+          "alias": "Anchoring Restrictions"
+        },
+        {
+          "name": "Vessel",
+          "type": "esriFieldTypeString",
+          "alias": "Vessel Restrictions"
+        },
+        {
+          "name": "IUCN_MPA",
+          "type": "esriFieldTypeInteger",
+          "alias": "IUCN MPA Indicator"
+        },
+        {
+          "name": "IUCNcat",
+          "type": "esriFieldTypeString",
+          "alias": "IUCN Category"
+        },
+        {
+          "name": "Category",
+          "type": "esriFieldTypeString",
+          "alias": "Category"
+        },
+        {
+          "name": "Marine",
+          "type": "esriFieldTypeString",
+          "alias": "Marine Environment Type"
+        },
+        {
+          "name": "URL",
+          "type": "esriFieldTypeString",
+          "alias": "Information URL"
+        },
+        {
+          "name": "WDPA_Cd",
+          "type": "esriFieldTypeInteger",
+          "alias": "WDPA Code"
+        },
+        {
+          "name": "ProSeasID",
+          "type": "esriFieldTypeString",
+          "alias": "ProSeas ID"
+        },
+        {
+          "name": "Design",
+          "type": "esriFieldTypeString",
+          "alias": "Designation Type"
+        },
+        {
+          "name": "AreaKm",
+          "type": "esriFieldTypeSingle",
+          "alias": "Area (kmÂ²)"
+        },
+        {
+          "name": "AreaMar",
+          "type": "esriFieldTypeDouble",
+          "alias": "Marine Area (kmÂ²)"
+        },
+        {
+          "name": "MarPercent",
+          "type": "esriFieldTypeInteger",
+          "alias": "Marine Area Percentage"
+        },
+        {
+          "name": "AreaNT",
+          "type": "esriFieldTypeDouble",
+          "alias": "No-Take Area (kmÂ²)"
+        },
+        {
+          "name": "Longitude",
+          "type": "esriFieldTypeDouble",
+          "alias": "Longitude"
+        },
+        {
+          "name": "Latitude",
+          "type": "esriFieldTypeDouble",
+          "alias": "Latitude"
+        },
+        {
+          "name": "VxCount",
+          "type": "esriFieldTypeInteger",
+          "alias": "Vertex Count"
+        },
+        {
+          "name": "SHAPE_Leng",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape Length"
+        },
+        {
+          "name": "Shape__Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape Area"
+        },
+        {
+          "name": "Shape__Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape Boundary Length"
+        }
+      ],
+      "sourceEditingInfo": {
+        "lastEditDate": 1792690017680,
+        "schemaLastEditDate": 1792690017680,
+        "dataLastEditDate": 1736965735105
+      },
+      "cors": "*",
+      "sampleObjectIds": [
+        42,
+        137,
+        281
+      ],
+      "sampleGeometryCount": 3,
+      "sampleCRS": "RFC 7946 WGS84 longitude/latitude",
+      "viewportIdCount": 6,
+      "sampleBBox4326": [
+        -80.58,
+        25.05,
+        -80.42,
+        25.150000000000002
+      ],
+      "status": "verified",
+      "bounds4326": [
+        -179.99998854118687,
+        -15.386142388115019,
+        179.99998854118684,
+        70.16978017889382
+      ],
+      "boundsSourceUrl": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/NOAA_MPA_Inventory_2023/FeatureServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+      "boundsNote": "Publisher-reported WGS84 service extent, not a coverage-completeness or ownership boundary; broad global envelopes can include large empty areas.",
+      "corsRequestOrigin": "https://gostrogis.github.io"
+    },
+    {
+      "id": "bc-mapped-aquifers-live",
+      "checkedAt": "2026-10-25T15:59:27.136002Z",
+      "type": "wms",
+      "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/099d69c5-1401-484d-9e19-c121ccb7977c",
+      "licenceUrl": "https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61",
+      "endpoint": "https://openmaps.gov.bc.ca/geo/pub/WHSE_WATER_MANAGEMENT.GW_AQUIFERS_CLASSIFICATION_SVW/ows",
+      "publishedLayerName": "pub:WHSE_WATER_MANAGEMENT.GW_AQUIFERS_CLASSIFICATION_SVW",
+      "supportedCRS": "EPSG:3857",
+      "imageFormat": "image/png",
+      "recordCount": 1166,
+      "renderedImage": {
+        "width": 512,
+        "height": 512,
+        "visiblePixels": 201247,
+        "sha256": "f8d636e23ec36b699a54ee236c277830e4a6ecdc8d103875a0ba2f0e28352c21",
+        "requestUrl": "https://openmaps.gov.bc.ca/geo/pub/WHSE_WATER_MANAGEMENT.GW_AQUIFERS_CLASSIFICATION_SVW/ows?service=WMS&request=GetMap&version=1.3.0&layers=pub%3AWHSE_WATER_MANAGEMENT.GW_AQUIFERS_CLASSIFICATION_SVW&styles=&crs=EPSG%3A3857&bbox=-13617713.306845557%2C6278255.656286763%2C-13599902.188321112%2C6295247.465557568&width=512&height=512&format=image%2Fpng&transparent=true",
+        "bytes": 46470
+      },
+      "status": "verified",
+      "bounds4326": [
+        -139.1782824917356,
+        47.60393449638617,
+        -110.35337939457779,
+        60.593907018763396
+      ],
+      "boundsSourceUrl": "https://openmaps.gov.bc.ca/geo/pub/WHSE_WATER_MANAGEMENT.GW_AQUIFERS_CLASSIFICATION_SVW/ows?service=WMS&request=GetCapabilities&version=1.3.0",
+      "boundsNote": "Publisher-advertised service envelope covers a broad BC region; it is not the actual union of mapped features or a claim of complete coverage."
+    },
+    {
+      "id": "bc-crown-tenures-live",
+      "checkedAt": "2026-10-25T15:59:27.136002Z",
+      "type": "wms",
+      "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/3544ad91-0cf2-4926-a08a-bfe42d9a031d",
+      "licenceUrl": "https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61",
+      "endpoint": "https://openmaps.gov.bc.ca/geo/pub/WHSE_TANTALIS.TA_CROWN_TENURES_SVW/ows",
+      "publishedLayerName": "pub:WHSE_TANTALIS.TA_CROWN_TENURES_SVW",
+      "supportedCRS": "EPSG:3857",
+      "imageFormat": "image/png",
+      "recordCount": 66849,
+      "renderedImage": {
+        "width": 512,
+        "height": 512,
+        "visiblePixels": 36922,
+        "sha256": "dfeee6f444c0a54c1a757907e6f3d28147448cb0687b93d316832b91a3675543",
+        "requestUrl": "https://openmaps.gov.bc.ca/geo/pub/WHSE_TANTALIS.TA_CROWN_TENURES_SVW/ows?service=WMS&request=GetMap&version=1.3.0&layers=pub%3AWHSE_TANTALIS.TA_CROWN_TENURES_SVW&styles=&crs=EPSG%3A3857&bbox=-13589883.434151111%2C6437621.219440082%2C-13572072.315626666%2C6454939.466301704&width=512&height=512&format=image%2Fpng&transparent=true",
+        "bytes": 18566
+      },
+      "status": "verified",
+      "bounds4326": [
+        -139.1782824917356,
+        47.60393449638617,
+        -110.35337939457779,
+        60.593907018763396
+      ],
+      "boundsSourceUrl": "https://openmaps.gov.bc.ca/geo/pub/WHSE_TANTALIS.TA_CROWN_TENURES_SVW/ows?service=WMS&request=GetCapabilities&version=1.3.0",
+      "boundsNote": "Publisher-advertised service envelope covers a broad BC region; it is not the actual union of mapped features or a claim of complete coverage."
+    },
+    {
+      "id": "bc-dnv-parks-live",
+      "checkedAt": "2026-10-25T15:59:27.136002Z",
+      "type": "arcgis-feature",
+      "sourceUrl": "https://geoweb.dnv.org/data/metadata.php?dataset=PrkPark",
+      "licenceUrl": "https://geoweb.dnv.org/data/",
+      "endpoint": "https://geoweb.dnv.org/arcgis/rest/services/Basemap_ParksAppV2/MapServer/0",
+      "recordCount": 214,
+      "uniqueIdCount": 214,
+      "idSha256": "130eb3c4674a91dbea46ea8b7df5b710d9c678718204d26446c00b6e747d8cf8",
+      "objectIdField": "OBJECTID",
+      "geometryType": "esriGeometryPolygon",
+      "spatialReference": {
+        "wkid": 26910,
+        "latestWkid": 26910,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -5120900,
+        "falseY": -9998100,
+        "xyUnits": 10000,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "publishedFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "Asset_Id",
+          "type": "esriFieldTypeString",
+          "alias": "Asset ID"
+        },
+        {
+          "name": "Park_Id",
+          "type": "esriFieldTypeString",
+          "alias": "Park ID"
+        },
+        {
+          "name": "Park_Name",
+          "type": "esriFieldTypeString",
+          "alias": "Park Name"
+        },
+        {
+          "name": "Maintained",
+          "type": "esriFieldTypeInteger",
+          "alias": "Maintained"
+        },
+        {
+          "name": "Baseball",
+          "type": "esriFieldTypeInteger",
+          "alias": "BASKETBALL"
+        },
+        {
+          "name": "Backstop",
+          "type": "esriFieldTypeInteger",
+          "alias": "BATTERS CAGE"
+        },
+        {
+          "name": "Basketball",
+          "type": "esriFieldTypeInteger",
+          "alias": "BASEBALL"
+        },
+        {
+          "name": "Cricket_Pitch",
+          "type": "esriFieldTypeInteger",
+          "alias": "Cricket Pitch"
+        },
+        {
+          "name": "Lacrosse",
+          "type": "esriFieldTypeInteger",
+          "alias": "LACROSSE"
+        },
+        {
+          "name": "Multi_Purpose",
+          "type": "esriFieldTypeInteger",
+          "alias": "Multi Purpose"
+        },
+        {
+          "name": "Pitch_N_Putt",
+          "type": "esriFieldTypeInteger",
+          "alias": "Pitch N Putt"
+        },
+        {
+          "name": "Soccer",
+          "type": "esriFieldTypeInteger",
+          "alias": "Soccer"
+        },
+        {
+          "name": "Skateboard",
+          "type": "esriFieldTypeInteger",
+          "alias": "SKATEBOARD"
+        },
+        {
+          "name": "Tennis",
+          "type": "esriFieldTypeInteger",
+          "alias": "TENNIS"
+        },
+        {
+          "name": "Practice_Court",
+          "type": "esriFieldTypeInteger",
+          "alias": "Practice Court"
+        },
+        {
+          "name": "Rec_Pool",
+          "type": "esriFieldTypeInteger",
+          "alias": "Recreation Pool"
+        },
+        {
+          "name": "Amphitheatre",
+          "type": "esriFieldTypeInteger",
+          "alias": "AMPHITHEATRE"
+        },
+        {
+          "name": "BBQ_Area",
+          "type": "esriFieldTypeInteger",
+          "alias": "BBQ Area"
+        },
+        {
+          "name": "Bench_Memorial",
+          "type": "esriFieldTypeInteger",
+          "alias": "Memorial Bench"
+        },
+        {
+          "name": "Bench_Standard",
+          "type": "esriFieldTypeInteger",
+          "alias": "Standard Bench"
+        },
+        {
+          "name": "Boat_Launch",
+          "type": "esriFieldTypeInteger",
+          "alias": "Boat Launch"
+        },
+        {
+          "name": "Fitness_Trail",
+          "type": "esriFieldTypeInteger",
+          "alias": "Fitness Trail"
+        },
+        {
+          "name": "Interpretive_Platform",
+          "type": "esriFieldTypeInteger",
+          "alias": "Interpretive Platform"
+        },
+        {
+          "name": "Ornament_Plant",
+          "type": "esriFieldTypeInteger",
+          "alias": "Ornamental Planting"
+        },
+        {
+          "name": "Picnic_Shelter",
+          "type": "esriFieldTypeInteger",
+          "alias": "Picnic Shelter"
+        },
+        {
+          "name": "Picnic_Table",
+          "type": "esriFieldTypeInteger",
+          "alias": "Picnic Table"
+        },
+        {
+          "name": "Playground",
+          "type": "esriFieldTypeInteger",
+          "alias": "PLAYGROUND"
+        },
+        {
+          "name": "Seating_Area",
+          "type": "esriFieldTypeInteger",
+          "alias": "Seating Area"
+        },
+        {
+          "name": "Swings",
+          "type": "esriFieldTypeInteger",
+          "alias": "Swings"
+        },
+        {
+          "name": "Tot_Lot",
+          "type": "esriFieldTypeInteger",
+          "alias": "Tot Lot"
+        },
+        {
+          "name": "View_Tower",
+          "type": "esriFieldTypeInteger",
+          "alias": "View Tower"
+        },
+        {
+          "name": "Water_Park",
+          "type": "esriFieldTypeInteger",
+          "alias": "Water Park"
+        },
+        {
+          "name": "Batters_Cage",
+          "type": "esriFieldTypeInteger",
+          "alias": "Batters Cage"
+        },
+        {
+          "name": "Bench_Players",
+          "type": "esriFieldTypeInteger",
+          "alias": "Players Bench"
+        },
+        {
+          "name": "Dugout",
+          "type": "esriFieldTypeInteger",
+          "alias": "Dugout"
+        },
+        {
+          "name": "Field_Lighting",
+          "type": "esriFieldTypeInteger",
+          "alias": "Field Lighting"
+        },
+        {
+          "name": "Goal_Posts",
+          "type": "esriFieldTypeInteger",
+          "alias": "Goal Posts"
+        },
+        {
+          "name": "Irrigation_System",
+          "type": "esriFieldTypeInteger",
+          "alias": "Irrigation System"
+        },
+        {
+          "name": "Scorekeeper_Box",
+          "type": "esriFieldTypeInteger",
+          "alias": "Scorekeeper Box"
+        },
+        {
+          "name": "Spectator_Stands",
+          "type": "esriFieldTypeInteger",
+          "alias": "Spectator Stands"
+        },
+        {
+          "name": "Dogwalk",
+          "type": "esriFieldTypeString",
+          "alias": "Dogwalk"
+        },
+        {
+          "name": "Boating",
+          "type": "esriFieldTypeInteger",
+          "alias": "Boating"
+        },
+        {
+          "name": "Equestrian",
+          "type": "esriFieldTypeInteger",
+          "alias": "Equestrian"
+        },
+        {
+          "name": "Hiking",
+          "type": "esriFieldTypeInteger",
+          "alias": "Hiking"
+        },
+        {
+          "name": "Picnicking",
+          "type": "esriFieldTypeInteger",
+          "alias": "Picnicking"
+        },
+        {
+          "name": "Swimming",
+          "type": "esriFieldTypeInteger",
+          "alias": "Swimming"
+        },
+        {
+          "name": "View_Area",
+          "type": "esriFieldTypeInteger",
+          "alias": "Viewing Area"
+        },
+        {
+          "name": "Change_Rooms",
+          "type": "esriFieldTypeInteger",
+          "alias": "Change Rooms"
+        },
+        {
+          "name": "Concession",
+          "type": "esriFieldTypeInteger",
+          "alias": "Concession"
+        },
+        {
+          "name": "Ecology_Centre",
+          "type": "esriFieldTypeInteger",
+          "alias": "Ecology Center"
+        },
+        {
+          "name": "Portable_Toilet",
+          "type": "esriFieldTypeInteger",
+          "alias": "Portable Toilet"
+        },
+        {
+          "name": "Washrooms",
+          "type": "esriFieldTypeInteger",
+          "alias": "Washrooms"
+        },
+        {
+          "name": "Bridge",
+          "type": "esriFieldTypeInteger",
+          "alias": "Bridge"
+        },
+        {
+          "name": "Gate",
+          "type": "esriFieldTypeInteger",
+          "alias": "Gate"
+        },
+        {
+          "name": "Parking",
+          "type": "esriFieldTypeInteger",
+          "alias": "Parking"
+        },
+        {
+          "name": "Stairs",
+          "type": "esriFieldTypeInteger",
+          "alias": "Stairs"
+        },
+        {
+          "name": "AM_Owner",
+          "type": "esriFieldTypeString",
+          "alias": "Owner"
+        },
+        {
+          "name": "AM_Dept",
+          "type": "esriFieldTypeString",
+          "alias": "Dept"
+        },
+        {
+          "name": "AM_Date",
+          "type": "esriFieldTypeInteger",
+          "alias": "Date"
+        },
+        {
+          "name": "AM_Type",
+          "type": "esriFieldTypeInteger",
+          "alias": "Type"
+        },
+        {
+          "name": "Met_Input",
+          "type": "esriFieldTypeString",
+          "alias": "Met_Input"
+        },
+        {
+          "name": "Met_Tech",
+          "type": "esriFieldTypeString",
+          "alias": "Met_Tech"
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID"
+        },
+        {
+          "name": "CreatedUser",
+          "type": "esriFieldTypeString",
+          "alias": "CreatedUser"
+        },
+        {
+          "name": "CreatedDate",
+          "type": "esriFieldTypeDate",
+          "alias": "CreatedDate"
+        },
+        {
+          "name": "LastEditor",
+          "type": "esriFieldTypeString",
+          "alias": "LastEditor"
+        },
+        {
+          "name": "LastEditDate",
+          "type": "esriFieldTypeDate",
+          "alias": "LastEditDate"
+        },
+        {
+          "name": "AM_Location",
+          "type": "esriFieldTypeString",
+          "alias": "Location"
+        },
+        {
+          "name": "Shape",
+          "type": "esriFieldTypeGeometry",
+          "alias": "Shape"
+        },
+        {
+          "name": "Shape.STArea()",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape.STArea()"
+        },
+        {
+          "name": "Shape.STLength()",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape.STLength()"
+        }
+      ],
+      "sourceEditingInfo": null,
+      "cors": "https://gostrogis.github.io",
+      "sampleObjectIds": [
+        2,
+        3,
+        4
+      ],
+      "sampleGeometryCount": 3,
+      "sampleCRS": "RFC 7946 WGS84 longitude/latitude",
+      "viewportIdCount": 187,
+      "sampleBBox4326": [
+        -123.12,
+        49.290000000000006,
+        -122.96000000000001,
+        49.39
+      ],
+      "status": "verified",
+      "bounds4326": [
+        -123.1245027967944,
+        49.298442278869416,
+        -122.87967727622136,
+        49.41269613311648
+      ],
+      "boundsSourceUrl": "https://geoweb.dnv.org/arcgis/rest/services/Basemap_ParksAppV2/MapServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+      "boundsNote": "Publisher-reported WGS84 service extent, not a coverage-completeness or ownership boundary; broad global envelopes can include large empty areas.",
+      "corsRequestOrigin": "https://gostrogis.github.io"
+    },
+    {
+      "id": "ca-protected-conserved-areas",
+      "checkedAt": "2026-10-25T15:59:27.136002Z",
+      "type": "arcgis-feature",
+      "sourceUrl": "https://open.canada.ca/data/en/dataset/6c343726-1e92-451a-876a-76e17d398a1c",
+      "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+      "endpoint": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0",
+      "recordCount": 22438,
+      "uniqueIdCount": 22438,
+      "idSha256": "c105e1690686d613c23db3497f87e120440074e1de24b7a543744f158e8cedc1",
+      "objectIdField": "OBJECTID",
+      "geometryType": "esriGeometryPolygon",
+      "spatialReference": {
+        "wkid": 3978,
+        "latestWkid": 3978,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -34655800,
+        "falseY": -30001600,
+        "xyUnits": 10000,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "publishedFields": [
+        {
+          "name": "NAME_E",
+          "type": "esriFieldTypeString",
+          "alias": "Name â€“ English"
+        },
+        {
+          "name": "NAME_F",
+          "type": "esriFieldTypeString",
+          "alias": "Name â€“ French"
+        },
+        {
+          "name": "NAME_IND",
+          "type": "esriFieldTypeString",
+          "alias": "Name â€“ Indigenous Languages"
+        },
+        {
+          "name": "PA_OECM_DF",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "PA / OECM Definition"
+        },
+        {
+          "name": "IPCA",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Indigenous Protected and Conserved Area"
+        },
+        {
+          "name": "IUCN_CAT",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "IUCN Protected Area Management Category "
+        },
+        {
+          "name": "STATUS",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Status"
+        },
+        {
+          "name": "QUALYEAR",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Qualifying Year"
+        },
+        {
+          "name": "ESTYEAR",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Establishment / Securement Year"
+        },
+        {
+          "name": "BIOME",
+          "type": "esriFieldTypeString",
+          "alias": "Biome"
+        },
+        {
+          "name": "LOC",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Location"
+        },
+        {
+          "name": "O_AREA_HA",
+          "type": "esriFieldTypeDouble",
+          "alias": "Official Area (ha)"
+        },
+        {
+          "name": "PARENT_ID",
+          "type": "esriFieldTypeInteger",
+          "alias": "Parent Identification Number"
+        },
+        {
+          "name": "ZONE_ID",
+          "type": "esriFieldTypeInteger",
+          "alias": "Zone Identification Number "
+        },
+        {
+          "name": "ZONEDESC_E",
+          "type": "esriFieldTypeString",
+          "alias": "Zone Description â€“ English"
+        },
+        {
+          "name": "IND_TERM",
+          "type": "esriFieldTypeString",
+          "alias": "Indigenous-led Conservation Terminology"
+        },
+        {
+          "name": "MECH_E",
+          "type": "esriFieldTypeString",
+          "alias": "Enabling Mechanisms â€“ English"
+        },
+        {
+          "name": "TYPE_E",
+          "type": "esriFieldTypeString",
+          "alias": "Designation Type â€“ English"
+        },
+        {
+          "name": "OWNER_TYPE",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Ownership Type"
+        },
+        {
+          "name": "OWNER_E",
+          "type": "esriFieldTypeString",
+          "alias": "Owner â€“ English"
+        },
+        {
+          "name": "GOV_TYPE",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Governance Type"
+        },
+        {
+          "name": "MGMT_E",
+          "type": "esriFieldTypeString",
+          "alias": "Managing Authority â€“ English"
+        },
+        {
+          "name": "SUBSRIGHT",
+          "type": "esriFieldTypeString",
+          "alias": "Sub-surface Right Status"
+        },
+        {
+          "name": "NO_TAKE",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Marine Resource Use"
+        },
+        {
+          "name": "NO_TAKE_HA",
+          "type": "esriFieldTypeDouble",
+          "alias": "No Take Area (ha)"
+        },
+        {
+          "name": "CONS_OBJ",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Conservation Objectives"
+        },
+        {
+          "name": "AUDITYEAR",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Audit Year"
+        },
+        {
+          "name": "AUDITRES",
+          "type": "esriFieldTypeString",
+          "alias": "Audit Outcome"
+        },
+        {
+          "name": "PROVIDER",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Data Provider"
+        },
+        {
+          "name": "JUR_ID",
+          "type": "esriFieldTypeString",
+          "alias": "Reporting Jurisdiction Identification Number"
+        },
+        {
+          "name": "MPLAN",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Management Plan"
+        },
+        {
+          "name": "MPLAN_REF",
+          "type": "esriFieldTypeString",
+          "alias": "Management Plan Reference"
+        },
+        {
+          "name": "M_EFF",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Management Effectiveness Evaluation"
+        },
+        {
+          "name": "Shape",
+          "type": "esriFieldTypeGeometry",
+          "alias": "Shape"
+        },
+        {
+          "name": "Shape_Length",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Length"
+        },
+        {
+          "name": "Shape_Area",
+          "type": "esriFieldTypeDouble",
+          "alias": "Shape_Area"
+        },
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID"
+        },
+        {
+          "name": "PA_BIOME",
+          "type": "esriFieldTypeString",
+          "alias": "PA_BIOME"
+        }
+      ],
+      "sourceEditingInfo": null,
+      "cors": "https://gostrogis.github.io",
+      "sampleObjectIds": [
+        19670,
+        19840
+      ],
+      "sampleGeometryCount": 2,
+      "sampleCRS": "RFC 7946 WGS84 longitude/latitude",
+      "viewportIdCount": 2,
+      "sampleBBox4326": [
+        -119.08,
+        50.95,
+        -118.92,
+        51.05
+      ],
+      "status": "verified",
+      "bounds4326": [
+        -180,
+        34.57542023550931,
+        180,
+        86.91772921362035
+      ],
+      "boundsSourceUrl": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+      "boundsNote": "Publisher-reported WGS84 service extent, not a coverage-completeness or ownership boundary; broad global envelopes can include large empty areas.",
+      "representativeViewportMeasurement": {
+        "id": "cpcad",
+        "bbox4326": [
+          -119.25,
+          50.85,
+          -118.75,
+          51.15
+        ],
+        "recordCount": 10,
+        "responseBytes": [
+          569996
+        ],
+        "totalBytes": 569996
+      },
+      "corsRequestOrigin": "https://gostrogis.github.io",
+      "displayGeometryValidation": {
+        "checkedAt": "2026-10-25T16:23:14.465Z",
+        "bounds": {
+          "west": -119.4,
+          "east": -118.6,
+          "south": 50.8,
+          "north": 51.2
+        },
+        "recordCount": 25,
+        "objectIds": [
+          19607,
+          19666,
+          19670,
+          19673,
+          19734,
+          19767,
+          19822,
+          19840,
+          19957,
+          19959,
+          19963,
+          19969,
+          19970,
+          20024,
+          20246,
+          20247,
+          20252,
+          20411,
+          20526,
+          21143,
+          21144,
+          21145,
+          21146,
+          21563,
+          21565
+        ],
+        "attributeCount": 37,
+        "allRequestedFieldsPresent": true,
+        "allPolygonsClosedValid": true,
+        "missingGeometry": 0,
+        "geometryProcessing": {
+          "method": "publisher-display-generalization",
+          "maxAllowableOffset": 0.0002,
+          "units": "degrees",
+          "outputCRS": "EPSG:4326",
+          "note": "Publisher rendering tolerance; not positional accuracy or survey-grade geometry."
+        },
+        "requests": [
+          {
+            "url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0?f=json",
+            "status": 200,
+            "bytes": 21957
+          },
+          {
+            "url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-119.39999999999998%2C50.8%2C-118.60000000000002%2C51.2&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+            "status": 200,
+            "bytes": 196
+          },
+          {
+            "url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0/query?f=geojson&objectIds=19607%2C19666%2C19670%2C19673%2C19734%2C19767%2C19822%2C19840%2C19957%2C19959%2C19963%2C19969%2C19970%2C20024%2C20246%2C20247%2C20252%2C20411%2C20526%2C21143%2C21144%2C21145%2C21146%2C21563%2C21565&where=1%3D1&outFields=NAME_E%2CNAME_F%2CNAME_IND%2CPA_OECM_DF%2CIPCA%2CIUCN_CAT%2CSTATUS%2CQUALYEAR%2CESTYEAR%2CBIOME%2CLOC%2CO_AREA_HA%2CPARENT_ID%2CZONE_ID%2CZONEDESC_E%2CIND_TERM%2CMECH_E%2CTYPE_E%2COWNER_TYPE%2COWNER_E%2CGOV_TYPE%2CMGMT_E%2CSUBSRIGHT%2CNO_TAKE%2CNO_TAKE_HA%2CCONS_OBJ%2CAUDITYEAR%2CAUDITRES%2CPROVIDER%2CJUR_ID%2CMPLAN%2CMPLAN_REF%2CM_EFF%2CShape_Length%2CShape_Area%2COBJECTID%2CPA_BIOME&outSR=4326&returnGeometry=true&maxAllowableOffset=0.0002",
+            "status": 200,
+            "bytes": 23182952
+          },
+          {
+            "url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-119.39999999999998%2C50.8%2C-118.60000000000002%2C51.2&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+            "status": 200,
+            "bytes": 196
+          },
+          {
+            "url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/CWS_SCF/CPCAD/MapServer/0?f=json",
+            "status": 200,
+            "bytes": 21957
+          }
+        ]
+      },
+      "displayGeometryNote": "Original narrow sample and full source ID inventory above remain dated evidence. Operational CPCAD now requests publisher display generalization 0.0002 degrees; the wider strict viewport validation below includes the previously failing province-wide multipart feature. This rendering tolerance is not positional accuracy."
+    }
+  ]
+}

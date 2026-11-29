@@ -1,0 +1,32 @@
+{
+  "id": "us-hi-land-use-districts",
+  "title": "Hawaii state land-use districts - full published layer",
+  "output": "data/us-expansion/us-hi-land-use-districts.geojson",
+  "sourceUrl": "https://www.arcgis.com/home/item.html?id=7b6e118ffe5d4370923dde14ed1ea6e3",
+  "license": "Public domain - Hawaii Statewide GIS Program",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 906,
+  "requestedObjectIds": 906,
+  "returnedObjectIds": 906,
+  "skippedRows": 0,
+  "featureCount": 906,
+  "bounds": [
+    -160.247075,
+    18.910691,
+    -154.80662,
+    22.235141
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 4849809,
+  "etag": "\"IRDHLQJxRXGXbOxf_70e18d19\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "0ec18aacc8c8daec8316ddabcb67e97aa0e45883af0bd21cd77d0a8f92972c4e",
+  "byteSize": 4842652
+}

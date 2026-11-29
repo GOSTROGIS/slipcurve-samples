@@ -1,0 +1,1832 @@
+{
+  "checkedAt": "2026-10-25T21:31:09.767754+00:00",
+  "sources": [
+    {
+      "key": "height",
+      "endpoint": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0",
+      "layerSchema": {
+        "currentVersion": 12,
+        "id": 0,
+        "name": "Zoning Height",
+        "type": "Feature Layer",
+        "serviceItemId": "625d013de14a43db86d4e6f3fcbdd829",
+        "cacheMaxAge": 30,
+        "sourceSchemaChangesAllowed": true,
+        "hasViews": true,
+        "displayField": "Min_Height",
+        "description": "",
+        "copyrightText": "",
+        "defaultVisibility": true,
+        "editingInfo": {
+          "lastEditDate": 1655474161406,
+          "schemaLastEditDate": 1655474161406,
+          "dataLastEditDate": 1655474161406
+        },
+        "relationships": [],
+        "isDataVersioned": false,
+        "hasContingentValuesDefinition": false,
+        "supportsAppend": true,
+        "supportsCalculate": true,
+        "supportsASyncCalculate": true,
+        "supportsTruncate": true,
+        "supportsAttachmentsByUploadId": true,
+        "supportsAttachmentsResizing": true,
+        "supportsRollbackOnFailureParameter": true,
+        "supportsStatistics": true,
+        "supportsExceedsLimitStatistics": true,
+        "supportsAdvancedQueries": true,
+        "supportsValidateSql": true,
+        "supportsCoordinatesQuantization": true,
+        "supportsLayerOverrides": true,
+        "supportsTilesAndBasicQueriesMode": true,
+        "supportsFieldDescriptionProperty": true,
+        "supportsQuantizationEditMode": true,
+        "supportsColumnStoreIndex": true,
+        "supportsApplyEditsWithGlobalIds": false,
+        "supportsMultiScaleGeometry": true,
+        "supportsReturningQueryGeometry": true,
+        "enableNullGeometry": false,
+        "hasGeometryProperties": true,
+        "geometryProperties": {
+          "shapeAreaFieldName": "Shape__Area",
+          "shapeLengthFieldName": "Shape__Length",
+          "units": "esriMeters"
+        },
+        "advancedQueryCapabilities": {
+          "supportsPagination": true,
+          "supportsPaginationOnAggregatedQueries": true,
+          "supportsQueryRelatedPagination": true,
+          "supportsQueryWithDistance": true,
+          "supportsOutDistance": true,
+          "supportsReturningQueryExtent": true,
+          "supportsStatistics": true,
+          "supportsOrderBy": true,
+          "supportsDistinct": true,
+          "supportsQueryWithResultType": true,
+          "supportsSqlExpression": true,
+          "supportsTimeRelation": true,
+          "supportsAdvancedQueryRelated": true,
+          "supportsCountDistinct": true,
+          "supportsPercentileStatistics": true,
+          "supportsApproxPercentileStatistics": true,
+          "supportsSpatialAggregationStatistics": true,
+          "supportsTrueCurve": true,
+          "supportedSpatialAggregationStatistics": [
+            "EnvelopeAggregate",
+            "CentroidAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportsLod": true,
+          "supportsQueryWithLodSR": false,
+          "supportedLodTypes": [
+            "geohash"
+          ],
+          "supportsReturningGeometryCentroid": true,
+          "supportsReturningGeometryEnvelope": true,
+          "supportsReturningGeometryProperties": true,
+          "supportsQueryWithDatumTransformation": true,
+          "supportsCurrentUserQueries": true,
+          "supportsHavingClause": true,
+          "supportsOutFieldSQLExpression": true,
+          "supportsMaxRecordCountFactor": true,
+          "supportsTopFeaturesQuery": true,
+          "supportsDisjointSpatialRel": true,
+          "supportsQueryWithCacheHint": true,
+          "supportedOperationsWithCacheHint": [
+            "query",
+            "queryTopFilter",
+            "queryAnalytics",
+            "queryAttachments",
+            "queryRelated",
+            "queryBins",
+            "queryPivot"
+          ],
+          "supportsQueryAnalytic": true,
+          "supportsQueryPivot": true,
+          "supportsQueryBins": true,
+          "supportsDefaultSR": true,
+          "supportsTranslations": false,
+          "supportsAggIds": true,
+          "supportsQueryWithCollation": true,
+          "supportsISODOW": true,
+          "supportsISOWeek": true,
+          "supportsFullTextSearch": true,
+          "fullTextSearchCapabilities": {
+            "supportsAccentSensitivity": true,
+            "supportsStopWords": true,
+            "supportsSearchOperator": true,
+            "supportsOperator": true
+          }
+        },
+        "advancedQueryAnalyticCapabilities": {
+          "supportsLinearRegression": true,
+          "supportsTrendlineRegression": true,
+          "supportsAsync": true,
+          "supportsPercentileAnalytic": true
+        },
+        "queryBinsCapabilities": {
+          "supportsAsync": true,
+          "supportsAutoIntervalBin": true,
+          "supportsFixedIntervalBin": true,
+          "supportsFixedBoundariesBin": true,
+          "supportsDateBin": true,
+          "supportsClassificationBin": true,
+          "supportsStackBy": true,
+          "supportsSplitBy": true,
+          "supportsFirstDayOfWeek": true,
+          "supportsSnapToData": true,
+          "supportsReturnFullIntervalBin": true,
+          "supportsReturnStackValueRange": true,
+          "supportsNormalization": true,
+          "supportedStatisticTypes": [
+            "COUNT",
+            "SUM",
+            "AVG",
+            "VAR",
+            "STDDEV",
+            "MIN",
+            "MAX",
+            "PERCENTILE_CONT",
+            "PERCENTILE_DISC",
+            "APPROX_PERCENTILE_CONT",
+            "APPROX_PERCENTILE_DISC",
+            "CentroidAggregate",
+            "EnvelopeAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportedNormalizationTypes": [
+            "boxCox",
+            "field",
+            "inverse",
+            "log",
+            "naturalLog",
+            "percentOfTotal",
+            "squareRoot"
+          ]
+        },
+        "supportedOperationsWithCollation": "query,addField,updateField",
+        "advancedEditingCapabilities": {
+          "supportedSqlFormatsInCalculate": [
+            "standard"
+          ],
+          "supportsAsyncApplyEdits": true,
+          "supportsReturnEditResults": true,
+          "supportsApplyEditsbyUploadID": true,
+          "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+          "supportsTranslation": false,
+          "supportsMaxTranslations": 10
+        },
+        "infoInEstimates": [
+          "extent",
+          "count"
+        ],
+        "useStandardizedQueries": true,
+        "geometryType": "esriGeometryPolygon",
+        "minScale": 0,
+        "maxScale": 0,
+        "extent": {
+          "xmin": 2533166.5020999983,
+          "ymin": 7362575.9701,
+          "xmax": 2535490.1499999985,
+          "ymax": 7365015.274099998,
+          "spatialReference": {
+            "wkid": 2036,
+            "latestWkid": 2953
+          }
+        },
+        "spatialReference": {
+          "wkid": 2036,
+          "latestWkid": 2953
+        },
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                130,
+                130,
+                130,
+                0
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 1
+              }
+            }
+          },
+          "scaleSymbols": true,
+          "transparency": 0,
+          "labelingInfo": null
+        },
+        "allowGeometryUpdates": true,
+        "trueCurveSupportMode": "OGC",
+        "supportedCurveTypes": [
+          "esriGeometryCircularArc"
+        ],
+        "supportedTrueCurvePbfFeatureEncodings": [
+          "esriCompressedShapeBuffer",
+          "esriDefault"
+        ],
+        "allowTrueCurvesUpdates": true,
+        "onlyAllowTrueCurveUpdatesByTrueCurveClients": false,
+        "hasAttachments": false,
+        "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+        "hasMetadata": true,
+        "hasM": false,
+        "hasZ": false,
+        "objectIdField": "OBJECTID",
+        "uniqueIdField": {
+          "name": "OBJECTID",
+          "isSystemMaintained": true
+        },
+        "globalIdField": "",
+        "typeIdField": "",
+        "collation": {
+          "locale": "neutral",
+          "caseSensitive": false,
+          "accentSensitive": true
+        },
+        "fields": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "alias": "OBJECTID",
+            "sqlType": "sqlTypeOther",
+            "nullable": false,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Min_Height",
+            "type": "esriFieldTypeInteger",
+            "alias": "Minimum Height (stories)",
+            "sqlType": "sqlTypeOther",
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Max_Height",
+            "type": "esriFieldTypeInteger",
+            "alias": "Maximum Height (stories)",
+            "sqlType": "sqlTypeOther",
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Height_Range",
+            "type": "esriFieldTypeString",
+            "alias": "Height Range (stories)",
+            "sqlType": "sqlTypeOther",
+            "length": 50,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Shape__Area",
+            "type": "esriFieldTypeDouble",
+            "alias": "Shape__Area",
+            "sqlType": "sqlTypeDouble",
+            "nullable": true,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Shape__Length",
+            "type": "esriFieldTypeDouble",
+            "alias": "Shape__Length",
+            "sqlType": "sqlTypeDouble",
+            "nullable": true,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          }
+        ],
+        "indexes": [
+          {
+            "name": "user_13837.ZONING_HEIGHT_ZONING_HEIGHT2_Shape_sidx",
+            "fields": "Shape",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Spatial"
+          },
+          {
+            "name": "Shape__Area_Index",
+            "fields": "Shape__Area",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "Shape__Length_Index",
+            "fields": "Shape__Length",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "PK__ZONING_H__F4B70D858009332C",
+            "fields": "OBJECTID",
+            "isAscending": true,
+            "isUnique": true,
+            "description": "clustered, unique, primary key",
+            "indexType": "Attribute"
+          }
+        ],
+        "dateFieldsTimeReference": {
+          "timeZone": "UTC",
+          "timeZoneIANA": "Etc/UTC",
+          "respectsDaylightSaving": false
+        },
+        "preferredTimeReference": null,
+        "types": [],
+        "templates": [
+          {
+            "name": "Zoning Height",
+            "description": "",
+            "drawingTool": "esriFeatureEditToolPolygon",
+            "prototype": {
+              "attributes": {}
+            }
+          }
+        ],
+        "supportedQueryFormats": "JSON, geoJSON, PBF",
+        "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+        "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+        "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+        "supportedConvertFileFormats": "JSON,PBF,Parquet",
+        "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+        "supportedSpatialRelationships": [
+          "esriSpatialRelIntersects",
+          "esriSpatialRelContains",
+          "esriSpatialRelCrosses",
+          "esriSpatialRelEnvelopeIntersects",
+          "esriSpatialRelIndexIntersects",
+          "esriSpatialRelOverlaps",
+          "esriSpatialRelTouches",
+          "esriSpatialRelWithin",
+          "esriSpatialRelDisjoint",
+          "esriSpatialRelRelation"
+        ],
+        "guidFormat": "",
+        "supportsContingentValues": true,
+        "supportsEditingContingentValues": true,
+        "supportedContingentValuesFormats": "JSON, PBF",
+        "supportsFieldGroups": true,
+        "supportedSyncDataOptions": 260,
+        "hasStaticData": false,
+        "maxRecordCount": 2000,
+        "standardMaxRecordCount": 2000,
+        "maxIdsCount": 1000000,
+        "standardMaxRecordCountNoGeometry": 32000,
+        "tileMaxRecordCount": 4000,
+        "maxRecordCountFactor": 1,
+        "capabilities": "Query,Extract"
+      },
+      "sourceRecordCount": 31,
+      "uniqueObjectIds": 31,
+      "sortedObjectIdsSha256": "ccc72dfbc0a1fc67cabc4a3e771bcf51fd437abb12f79bc1a79faeea76fd486a",
+      "sourceExtent": {
+        "xmin": -66.07742921036048,
+        "ymin": 45.26264911757045,
+        "xmax": -66.04764851732169,
+        "ymax": 45.284711272073615,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "sampleProperties": [
+        {
+          "OBJECTID": 1,
+          "Min_Height": null,
+          "Max_Height": null,
+          "Height_Range": "NA - Refer to Heritage Bylaw",
+          "Shape__Area": 290528.4375,
+          "Shape__Length": 5930.14789644975
+        },
+        {
+          "OBJECTID": 2,
+          "Min_Height": null,
+          "Max_Height": null,
+          "Height_Range": "NA - Refer to Heritage Bylaw",
+          "Shape__Area": 41534.5234375,
+          "Shape__Length": 1304.0915331367805
+        },
+        {
+          "OBJECTID": 3,
+          "Min_Height": 3,
+          "Max_Height": 6,
+          "Height_Range": "3 to 6 Storeys",
+          "Shape__Area": 29141.025390625,
+          "Shape__Length": 724.2782122063962
+        }
+      ],
+      "sampleGeometryTypes": [
+        "Polygon",
+        "Polygon",
+        "Polygon"
+      ],
+      "checks": [
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0?f=json",
+          "bytes": 8623,
+          "sha256": "f98639de2185a7beb54f697152fbe9a970678fa5ad71b1de6ed04eff9ddf7553",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 12,
+          "sha256": "4e49da97b6f551eb3211d5d642b4375704b9668570f7020694750e25701d5797",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 130,
+          "sha256": "936525a86357043af780ffc84bf5de5162d05580bc1bbec597ad239e708fa6bf",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+          "bytes": 170,
+          "sha256": "71eb456537f80b115651079cfe717257e7c37111c98e091d9f8c40ff90807e47",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=1%2C2%2C3&outFields=%2A&returnGeometry=true&outSR=4326",
+          "bytes": 17258,
+          "sha256": "ef58ee17da5484f6db105595548c1d6ad6a2e564c07eba689c0e6f6ff3331605",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 130,
+          "sha256": "936525a86357043af780ffc84bf5de5162d05580bc1bbec597ad239e708fa6bf",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0?f=json",
+          "bytes": 8623,
+          "sha256": "f98639de2185a7beb54f697152fbe9a970678fa5ad71b1de6ed04eff9ddf7553",
+          "status": 200,
+          "cors": "*"
+        }
+      ],
+      "id": "nb-saint-john-zoning-height-live",
+      "fullGeometryInventoryVerified": false,
+      "item": {
+        "id": "625d013de14a43db86d4e6f3fcbdd829",
+        "title": "Zoning Height",
+        "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer",
+        "orgId": "DLk7hgTJeJILuEBg",
+        "access": "public",
+        "modified": 1655472033000,
+        "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>Polygons representing the building height requirements, as per the zoning by-law.</span>"
+      },
+      "itemReceipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/625d013de14a43db86d4e6f3fcbdd829?f=json",
+        "sha256": "57beb8af0f605d2db0edd5bac0db57d9288656e7a4d5890db6d271514e693a1c",
+        "bytes": 12330
+      },
+      "licence": {
+        "url": "https://www.arcgis.com/home/item.html?id=625d013de14a43db86d4e6f3fcbdd829",
+        "name": "Open Government Licence - City of Saint John",
+        "htmlSha256": "33be3b090474df0294c8fd6ce0c3e9953083f3eb6b57db525e61b75a71922f5d",
+        "commercialReuseExplicit": true,
+        "requiresAttribution": true,
+        "nonEndorsement": true,
+        "exemptionsApply": true
+      },
+      "portalDataset": {
+        "id": "625d013de14a43db86d4e6f3fcbdd829",
+        "url": "https://catalogue-saintjohn.opendata.arcgis.com/api/search/v1/collections/dataset/items/625d013de14a43db86d4e6f3fcbdd829",
+        "listedInOfficialCatalogue": true
+      },
+      "exactItemServiceMatch": true,
+      "productionViewport": {
+        "checkedAt": "2026-10-25T21:36:42.407Z",
+        "bounds": {
+          "west": -66.0695,
+          "south": 45.269,
+          "east": -66.0655,
+          "north": 45.273
+        },
+        "recordCount": 4,
+        "missingGeometry": 0,
+        "geometryTypes": [
+          "Polygon"
+        ],
+        "allRequestedFieldsPreserved": true,
+        "queryGeometryProcessing": "Publisher EPSG:4326 reprojection only; no precision or generalization parameters",
+        "firstRecordProperties": {
+          "OBJECTID": 10,
+          "Min_Height": 3,
+          "Max_Height": 8,
+          "Height_Range": "3 to 8 Storeys",
+          "Shape__Area": 103732.93359375,
+          "Shape__Length": 2398.1740617828586
+        },
+        "checks": [
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0?f=json",
+            "status": 200,
+            "bytes": 8623,
+            "sha256": "f98639de2185a7beb54f697152fbe9a970678fa5ad71b1de6ed04eff9ddf7553",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-66.0695%2C45.269%2C-66.06549999999999%2C45.273&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+            "status": 200,
+            "bytes": 58,
+            "sha256": "89f9a6239b114391db2213bda889343af9c8682b21cef4746d787a93ad829f43",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0/query?f=geojson&objectIds=10%2C12%2C14%2C29&where=1%3D1&outFields=OBJECTID%2CMin_Height%2CMax_Height%2CHeight_Range%2CShape__Area%2CShape__Length&outSR=4326&returnGeometry=true",
+            "status": 200,
+            "bytes": 4253,
+            "sha256": "21366118e3cc3e93835c678acde740b9afcb6e0ac5dea7d57e86bf88010cac8a",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-66.0695%2C45.269%2C-66.06549999999999%2C45.273&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+            "status": 200,
+            "bytes": 58,
+            "sha256": "89f9a6239b114391db2213bda889343af9c8682b21cef4746d787a93ad829f43",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Zoning_Height/FeatureServer/0?f=json",
+            "status": 200,
+            "bytes": 8623,
+            "sha256": "f98639de2185a7beb54f697152fbe9a970678fa5ad71b1de6ed04eff9ddf7553",
+            "cors": "*"
+          }
+        ]
+      }
+    },
+    {
+      "key": "conditional",
+      "endpoint": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4",
+      "layerSchema": {
+        "currentVersion": 12,
+        "id": 4,
+        "name": "Conditional Zoning",
+        "type": "Feature Layer",
+        "serviceItemId": "dfe74b659853411386079b34169acbdd",
+        "cacheMaxAge": 30,
+        "displayField": "ByLaw",
+        "description": "Point features that represent Section 39 locations, as per the Zoning by-law.Points représentant l’emplacement des articles 39, selon l’arrêté municipal de zonage.",
+        "copyrightText": "The City of Saint John",
+        "defaultVisibility": true,
+        "editingInfo": {
+          "lastEditDate": 1792524301762,
+          "schemaLastEditDate": 1792524301762,
+          "dataLastEditDate": 1792524301762
+        },
+        "relationships": [],
+        "isDataVersioned": false,
+        "hasContingentValuesDefinition": false,
+        "supportsAppend": true,
+        "supportsCalculate": true,
+        "supportsASyncCalculate": true,
+        "supportsTruncate": true,
+        "supportsAttachmentsByUploadId": true,
+        "supportsAttachmentsResizing": true,
+        "supportsRollbackOnFailureParameter": true,
+        "supportsStatistics": true,
+        "supportsExceedsLimitStatistics": true,
+        "supportsAdvancedQueries": true,
+        "supportsValidateSql": true,
+        "supportsCoordinatesQuantization": true,
+        "supportsLayerOverrides": true,
+        "supportsTilesAndBasicQueriesMode": true,
+        "supportsFieldDescriptionProperty": true,
+        "supportsQuantizationEditMode": true,
+        "supportsColumnStoreIndex": true,
+        "supportsApplyEditsWithGlobalIds": false,
+        "supportsReturningQueryGeometry": true,
+        "enableNullGeometry": false,
+        "advancedQueryCapabilities": {
+          "supportsPagination": true,
+          "supportsPaginationOnAggregatedQueries": true,
+          "supportsQueryRelatedPagination": true,
+          "supportsQueryWithDistance": true,
+          "supportsOutDistance": true,
+          "supportsReturningQueryExtent": true,
+          "supportsStatistics": true,
+          "supportsOrderBy": true,
+          "supportsDistinct": true,
+          "supportsQueryWithResultType": true,
+          "supportsSqlExpression": true,
+          "supportsTimeRelation": true,
+          "supportsAdvancedQueryRelated": true,
+          "supportsCountDistinct": true,
+          "supportsPercentileStatistics": true,
+          "supportsApproxPercentileStatistics": true,
+          "supportsSpatialAggregationStatistics": true,
+          "supportedSpatialAggregationStatistics": [
+            "EnvelopeAggregate",
+            "CentroidAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportsLod": true,
+          "supportsQueryWithLodSR": false,
+          "supportedLodTypes": [
+            "geohash"
+          ],
+          "supportsReturningGeometryCentroid": false,
+          "supportsReturningGeometryEnvelope": false,
+          "supportsQueryWithDatumTransformation": true,
+          "supportsCurrentUserQueries": true,
+          "supportsHavingClause": true,
+          "supportsOutFieldSQLExpression": true,
+          "supportsMaxRecordCountFactor": true,
+          "supportsTopFeaturesQuery": true,
+          "supportsDisjointSpatialRel": true,
+          "supportsQueryWithCacheHint": true,
+          "supportedOperationsWithCacheHint": [
+            "query",
+            "queryTopFilter",
+            "queryAnalytics",
+            "queryAttachments",
+            "queryRelated",
+            "queryBins",
+            "queryPivot"
+          ],
+          "supportsQueryAnalytic": true,
+          "supportsQueryPivot": true,
+          "supportsQueryBins": true,
+          "supportsDefaultSR": true,
+          "supportsTranslations": false,
+          "supportsAggIds": true,
+          "supportsQueryWithCollation": true,
+          "supportsISODOW": true,
+          "supportsISOWeek": true,
+          "supportsFullTextSearch": true,
+          "fullTextSearchCapabilities": {
+            "supportsAccentSensitivity": true,
+            "supportsStopWords": true,
+            "supportsSearchOperator": true,
+            "supportsOperator": true
+          }
+        },
+        "advancedQueryAnalyticCapabilities": {
+          "supportsLinearRegression": true,
+          "supportsTrendlineRegression": true,
+          "supportsAsync": true,
+          "supportsPercentileAnalytic": true
+        },
+        "queryBinsCapabilities": {
+          "supportsAsync": true,
+          "supportsAutoIntervalBin": true,
+          "supportsFixedIntervalBin": true,
+          "supportsFixedBoundariesBin": true,
+          "supportsDateBin": true,
+          "supportsClassificationBin": true,
+          "supportsStackBy": true,
+          "supportsSplitBy": true,
+          "supportsFirstDayOfWeek": true,
+          "supportsSnapToData": true,
+          "supportsReturnFullIntervalBin": true,
+          "supportsReturnStackValueRange": true,
+          "supportsNormalization": true,
+          "supportedStatisticTypes": [
+            "COUNT",
+            "SUM",
+            "AVG",
+            "VAR",
+            "STDDEV",
+            "MIN",
+            "MAX",
+            "PERCENTILE_CONT",
+            "PERCENTILE_DISC",
+            "APPROX_PERCENTILE_CONT",
+            "APPROX_PERCENTILE_DISC",
+            "CentroidAggregate",
+            "EnvelopeAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportedNormalizationTypes": [
+            "boxCox",
+            "field",
+            "inverse",
+            "log",
+            "naturalLog",
+            "percentOfTotal",
+            "squareRoot"
+          ]
+        },
+        "supportedOperationsWithCollation": "query,addField,updateField",
+        "advancedEditingCapabilities": {
+          "supportedSqlFormatsInCalculate": [
+            "standard"
+          ],
+          "supportsAsyncApplyEdits": true,
+          "supportsReturnEditResults": true,
+          "supportsApplyEditsbyUploadID": true,
+          "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+          "supportsTranslation": false,
+          "supportsMaxTranslations": 10
+        },
+        "infoInEstimates": [
+          "extent",
+          "count"
+        ],
+        "useStandardizedQueries": true,
+        "geometryType": "esriGeometryPoint",
+        "minScale": 0,
+        "maxScale": 0,
+        "extent": {
+          "xmin": 2521400.5705000013,
+          "ymin": 7351912.3445000015,
+          "xmax": 2551546.1330999993,
+          "ymax": 7373982.3500000015,
+          "spatialReference": {
+            "wkid": 2036,
+            "latestWkid": 2953
+          }
+        },
+        "spatialReference": {
+          "wkid": 2036,
+          "latestWkid": 2953
+        },
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriPMS",
+              "url": "21039a3d7d8630308e4e9762e543e1b7",
+              "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAwUlEQVQoka3Rr0qDYRQH4OfIl4y25dkt3oCgM3kBw2A0GWRFVrZVMdgEq3nsAryFidU/Wa9AGYjsLHwbLgy/z+FJ74H34fwOp7BmFf8OkwhynYnHyTCY/BW28YlRbZhs4QX7lTDZxRVesYEbHCbXaOINnShT/MBgnJyij8vgMXnAuXLPXvC1MmrwnJxhkHSVH3eCkzo7tvCB2/mkzaQIvqvgEca4QAN32MN9FRwET/P3e3KA7cqoS2jRT5Wn+R3WrRlx2i6JIQji6wAAAABJRU5ErkJggg==",
+              "contentType": "image/png",
+              "width": 10,
+              "height": 10,
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0
+            }
+          },
+          "scaleSymbols": true,
+          "transparency": 0,
+          "labelingInfo": null
+        },
+        "allowGeometryUpdates": true,
+        "hasAttachments": false,
+        "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+        "hasMetadata": true,
+        "hasM": false,
+        "hasZ": false,
+        "objectIdField": "OBJECTID",
+        "uniqueIdField": {
+          "name": "OBJECTID",
+          "isSystemMaintained": true
+        },
+        "globalIdField": "",
+        "typeIdField": "",
+        "collation": {
+          "locale": "neutral",
+          "caseSensitive": false,
+          "accentSensitive": true
+        },
+        "fields": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "alias": "OBJECTID",
+            "sqlType": "sqlTypeOther",
+            "nullable": false,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "ByLaw",
+            "type": "esriFieldTypeString",
+            "alias": "By-Law",
+            "sqlType": "sqlTypeOther",
+            "length": 254,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "ZoningCode",
+            "type": "esriFieldTypeString",
+            "alias": "Zoning Code",
+            "sqlType": "sqlTypeOther",
+            "length": 12,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Year",
+            "type": "esriFieldTypeString",
+            "alias": "Year",
+            "sqlType": "sqlTypeOther",
+            "length": 4,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Registration_Number",
+            "type": "esriFieldTypeString",
+            "alias": "Registration Number",
+            "sqlType": "sqlTypeOther",
+            "length": 10,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Section_Number",
+            "type": "esriFieldTypeString",
+            "alias": "Section Number",
+            "sqlType": "sqlTypeOther",
+            "length": 50,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          }
+        ],
+        "indexes": [
+          {
+            "name": "PK__CONDITIO__F4B70D8504B89A59",
+            "fields": "OBJECTID",
+            "isAscending": true,
+            "isUnique": true,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "user_13837.CONDITIONAL_ZONING_CONDITIONAL_ZONING2_Shape_sidx",
+            "fields": "Shape",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Spatial"
+          }
+        ],
+        "dateFieldsTimeReference": {
+          "timeZone": "UTC",
+          "timeZoneIANA": "Etc/UTC",
+          "respectsDaylightSaving": false
+        },
+        "preferredTimeReference": null,
+        "types": [],
+        "templates": [
+          {
+            "name": "Conditional Zoning",
+            "description": "",
+            "drawingTool": "esriFeatureEditToolPoint",
+            "prototype": {
+              "attributes": {
+                "Registration_Number": null,
+                "ByLaw": null,
+                "ZoningCode": null,
+                "Year": null,
+                "Section_Number": null
+              }
+            }
+          }
+        ],
+        "supportedQueryFormats": "JSON, geoJSON, PBF",
+        "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+        "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+        "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+        "supportedConvertFileFormats": "JSON,PBF,Parquet",
+        "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+        "supportedSpatialRelationships": [
+          "esriSpatialRelIntersects",
+          "esriSpatialRelContains",
+          "esriSpatialRelCrosses",
+          "esriSpatialRelEnvelopeIntersects",
+          "esriSpatialRelIndexIntersects",
+          "esriSpatialRelOverlaps",
+          "esriSpatialRelTouches",
+          "esriSpatialRelWithin",
+          "esriSpatialRelDisjoint",
+          "esriSpatialRelRelation"
+        ],
+        "guidFormat": "",
+        "supportsContingentValues": true,
+        "supportsEditingContingentValues": true,
+        "supportedContingentValuesFormats": "JSON, PBF",
+        "supportsFieldGroups": true,
+        "supportedSyncDataOptions": 260,
+        "hasStaticData": false,
+        "maxRecordCount": 1000,
+        "standardMaxRecordCount": 16000,
+        "maxIdsCount": 1000000,
+        "standardMaxRecordCountNoGeometry": 32000,
+        "tileMaxRecordCount": 8000,
+        "maxRecordCountFactor": 1,
+        "capabilities": "Query"
+      },
+      "sourceRecordCount": 689,
+      "uniqueObjectIds": 689,
+      "sortedObjectIdsSha256": "232be5ca44fc458d34d11b064499d85cd9428e7971342e80699799b583a5c635",
+      "sourceExtent": {
+        "xmin": -66.22779870394508,
+        "ymin": 45.16570264524118,
+        "xmax": -65.84206904944973,
+        "ymax": 45.36585468636756,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "sampleProperties": [
+        {
+          "OBJECTID": 1,
+          "ByLaw": "SEC3915669",
+          "ZoningCode": "RSS",
+          "Year": null,
+          "Registration_Number": null,
+          "Section_Number": "39"
+        },
+        {
+          "OBJECTID": 2,
+          "ByLaw": "SEC3915673",
+          "ZoningCode": "RSS",
+          "Year": null,
+          "Registration_Number": null,
+          "Section_Number": "39"
+        },
+        {
+          "OBJECTID": 3,
+          "ByLaw": "SEC3915668",
+          "ZoningCode": "RSS",
+          "Year": null,
+          "Registration_Number": null,
+          "Section_Number": "39"
+        }
+      ],
+      "sampleGeometryTypes": [
+        "Point",
+        "Point",
+        "Point"
+      ],
+      "checks": [
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4?f=json",
+          "bytes": 8454,
+          "sha256": "086db785e8b66792b6d88178ba769297f22069fd19021697bec63f5d24545970",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 15,
+          "sha256": "011b215cfdaccdfc7222757972f627fddb240cb03fc055ac9143bbfa29af1ace",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 2739,
+          "sha256": "e419b03f7ee368b17464228f12f0aeb82f21bf03b8d9582f7613cc0adac341c6",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+          "bytes": 171,
+          "sha256": "dc6b246bc86e4584a34642dc8529fc99d12c61803422e872c081085478919a54",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=geojson&where=1%3D1&objectIds=1%2C2%2C3&outFields=%2A&returnGeometry=true&outSR=4326",
+          "bytes": 798,
+          "sha256": "92c93dead9d25f0b851e1d81678337c15cd864d3bc4c44f8a4efc888123ff7ea",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 2739,
+          "sha256": "e419b03f7ee368b17464228f12f0aeb82f21bf03b8d9582f7613cc0adac341c6",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4?f=json",
+          "bytes": 8454,
+          "sha256": "086db785e8b66792b6d88178ba769297f22069fd19021697bec63f5d24545970",
+          "status": 200,
+          "cors": "*"
+        }
+      ],
+      "id": "nb-saint-john-conditional-zoning-live",
+      "fullGeometryInventoryVerified": false,
+      "item": {
+        "id": "dfe74b659853411386079b34169acbdd",
+        "title": "Conditional Zoning",
+        "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer",
+        "orgId": "DLk7hgTJeJILuEBg",
+        "access": "public",
+        "modified": 1792524305000,
+        "description": "Point features that represent conditional zoning locations."
+      },
+      "itemReceipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/dfe74b659853411386079b34169acbdd?f=json",
+        "sha256": "4159d75b00db1f21c80c538edd37730842cb6deeee2f2b5b52e509b394d64197",
+        "bytes": 12358
+      },
+      "licence": {
+        "url": "https://www.arcgis.com/home/item.html?id=dfe74b659853411386079b34169acbdd",
+        "name": "Open Government Licence - City of Saint John",
+        "htmlSha256": "ce27b836c8bfb065a85f89af74e595002426ebcea9cee75b15bd8e0f95797d61",
+        "commercialReuseExplicit": true,
+        "requiresAttribution": true,
+        "nonEndorsement": true,
+        "exemptionsApply": true
+      },
+      "portalDataset": {
+        "id": "dfe74b659853411386079b34169acbdd",
+        "url": "https://catalogue-saintjohn.opendata.arcgis.com/api/search/v1/collections/dataset/items/dfe74b659853411386079b34169acbdd",
+        "listedInOfficialCatalogue": true
+      },
+      "exactItemServiceMatch": true,
+      "productionViewport": {
+        "checkedAt": "2026-10-25T21:36:43.057Z",
+        "bounds": {
+          "west": -66.031218620281,
+          "south": 45.3419786964606,
+          "east": -66.027218620281,
+          "north": 45.345978696460605
+        },
+        "recordCount": 2,
+        "missingGeometry": 0,
+        "geometryTypes": [
+          "Point"
+        ],
+        "allRequestedFieldsPreserved": true,
+        "queryGeometryProcessing": "Publisher EPSG:4326 reprojection only; no precision or generalization parameters",
+        "firstRecordProperties": {
+          "OBJECTID": 1,
+          "ByLaw": "SEC3915669",
+          "ZoningCode": "RSS",
+          "Year": null,
+          "Registration_Number": null,
+          "Section_Number": "39"
+        },
+        "checks": [
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=geojson&objectIds=1&outFields=OBJECTID&returnGeometry=true&outSR=4326",
+            "status": 200,
+            "bytes": 229,
+            "sha256": "e043f341bde01c9d13294b21192dfea873c4ce295ff3c3a8827f2c18a8a3eb5d",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4?f=json",
+            "status": 200,
+            "bytes": 8454,
+            "sha256": "086db785e8b66792b6d88178ba769297f22069fd19021697bec63f5d24545970",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-66.03121862028098%2C45.3419786964606%2C-66.02721862028102%2C45.345978696460605&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+            "status": 200,
+            "bytes": 50,
+            "sha256": "84dfc4f24ca4eaa9273631c08f135578c200889c83ce079c05ec2cd22213dc91",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=geojson&objectIds=1%2C4&where=1%3D1&outFields=OBJECTID%2CByLaw%2CZoningCode%2CYear%2CRegistration_Number%2CSection_Number&outSR=4326&returnGeometry=true",
+            "status": 200,
+            "bytes": 564,
+            "sha256": "4c4c8e5749f225da1ba1910532aeebfa96941b62f73e4c7a5bfb326e89a001dd",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-66.03121862028098%2C45.3419786964606%2C-66.02721862028102%2C45.345978696460605&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+            "status": 200,
+            "bytes": 50,
+            "sha256": "84dfc4f24ca4eaa9273631c08f135578c200889c83ce079c05ec2cd22213dc91",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning/FeatureServer/4?f=json",
+            "status": 200,
+            "bytes": 8454,
+            "sha256": "086db785e8b66792b6d88178ba769297f22069fd19021697bec63f5d24545970",
+            "cors": "*"
+          }
+        ]
+      }
+    },
+    {
+      "key": "boundaries",
+      "endpoint": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5",
+      "layerSchema": {
+        "currentVersion": 12,
+        "id": 5,
+        "name": "Conditional Zoning Boundaries",
+        "type": "Feature Layer",
+        "serviceItemId": "e7da2718708f4ee98ae14d2ef2a150c0",
+        "cacheMaxAge": 30,
+        "displayField": "OBJECTID",
+        "description": "",
+        "copyrightText": "",
+        "defaultVisibility": true,
+        "editingInfo": {
+          "lastEditDate": 1792524394587,
+          "schemaLastEditDate": 1792524394587,
+          "dataLastEditDate": 1792524394587
+        },
+        "relationships": [],
+        "isDataVersioned": false,
+        "hasContingentValuesDefinition": false,
+        "supportsAppend": true,
+        "supportsCalculate": true,
+        "supportsASyncCalculate": true,
+        "supportsTruncate": true,
+        "supportsAttachmentsByUploadId": true,
+        "supportsAttachmentsResizing": true,
+        "supportsRollbackOnFailureParameter": true,
+        "supportsStatistics": true,
+        "supportsExceedsLimitStatistics": true,
+        "supportsAdvancedQueries": true,
+        "supportsValidateSql": true,
+        "supportsCoordinatesQuantization": true,
+        "supportsLayerOverrides": true,
+        "supportsTilesAndBasicQueriesMode": true,
+        "supportsFieldDescriptionProperty": true,
+        "supportsQuantizationEditMode": true,
+        "supportsColumnStoreIndex": true,
+        "supportsApplyEditsWithGlobalIds": false,
+        "supportsMultiScaleGeometry": true,
+        "supportsReturningQueryGeometry": true,
+        "enableNullGeometry": false,
+        "hasGeometryProperties": true,
+        "geometryProperties": {
+          "shapeLengthFieldName": "Shape__Length",
+          "units": "esriMeters"
+        },
+        "advancedQueryCapabilities": {
+          "supportsPagination": true,
+          "supportsPaginationOnAggregatedQueries": true,
+          "supportsQueryRelatedPagination": true,
+          "supportsQueryWithDistance": true,
+          "supportsOutDistance": true,
+          "supportsReturningQueryExtent": true,
+          "supportsStatistics": true,
+          "supportsOrderBy": true,
+          "supportsDistinct": true,
+          "supportsQueryWithResultType": true,
+          "supportsSqlExpression": true,
+          "supportsTimeRelation": true,
+          "supportsAdvancedQueryRelated": true,
+          "supportsCountDistinct": true,
+          "supportsPercentileStatistics": true,
+          "supportsApproxPercentileStatistics": true,
+          "supportsSpatialAggregationStatistics": true,
+          "supportsTrueCurve": true,
+          "supportedSpatialAggregationStatistics": [
+            "EnvelopeAggregate",
+            "CentroidAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportsLod": true,
+          "supportsQueryWithLodSR": false,
+          "supportedLodTypes": [
+            "geohash"
+          ],
+          "supportsReturningGeometryCentroid": false,
+          "supportsReturningGeometryEnvelope": true,
+          "supportsReturningGeometryProperties": true,
+          "supportsQueryWithDatumTransformation": true,
+          "supportsCurrentUserQueries": true,
+          "supportsHavingClause": true,
+          "supportsOutFieldSQLExpression": true,
+          "supportsMaxRecordCountFactor": true,
+          "supportsTopFeaturesQuery": true,
+          "supportsDisjointSpatialRel": true,
+          "supportsQueryWithCacheHint": true,
+          "supportedOperationsWithCacheHint": [
+            "query",
+            "queryTopFilter",
+            "queryAnalytics",
+            "queryAttachments",
+            "queryRelated",
+            "queryBins",
+            "queryPivot"
+          ],
+          "supportsQueryAnalytic": true,
+          "supportsQueryPivot": true,
+          "supportsQueryBins": true,
+          "supportsDefaultSR": true,
+          "supportsTranslations": false,
+          "supportsAggIds": true,
+          "supportsQueryWithCollation": true,
+          "supportsISODOW": true,
+          "supportsISOWeek": true,
+          "supportsFullTextSearch": true,
+          "fullTextSearchCapabilities": {
+            "supportsAccentSensitivity": true,
+            "supportsStopWords": true,
+            "supportsSearchOperator": true,
+            "supportsOperator": true
+          }
+        },
+        "advancedQueryAnalyticCapabilities": {
+          "supportsLinearRegression": true,
+          "supportsTrendlineRegression": true,
+          "supportsAsync": true,
+          "supportsPercentileAnalytic": true
+        },
+        "queryBinsCapabilities": {
+          "supportsAsync": true,
+          "supportsAutoIntervalBin": true,
+          "supportsFixedIntervalBin": true,
+          "supportsFixedBoundariesBin": true,
+          "supportsDateBin": true,
+          "supportsClassificationBin": true,
+          "supportsStackBy": true,
+          "supportsSplitBy": true,
+          "supportsFirstDayOfWeek": true,
+          "supportsSnapToData": true,
+          "supportsReturnFullIntervalBin": true,
+          "supportsReturnStackValueRange": true,
+          "supportsNormalization": true,
+          "supportedStatisticTypes": [
+            "COUNT",
+            "SUM",
+            "AVG",
+            "VAR",
+            "STDDEV",
+            "MIN",
+            "MAX",
+            "PERCENTILE_CONT",
+            "PERCENTILE_DISC",
+            "APPROX_PERCENTILE_CONT",
+            "APPROX_PERCENTILE_DISC",
+            "CentroidAggregate",
+            "EnvelopeAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportedNormalizationTypes": [
+            "boxCox",
+            "field",
+            "inverse",
+            "log",
+            "naturalLog",
+            "percentOfTotal",
+            "squareRoot"
+          ]
+        },
+        "supportedOperationsWithCollation": "query,addField,updateField",
+        "advancedEditingCapabilities": {
+          "supportedSqlFormatsInCalculate": [
+            "standard"
+          ],
+          "supportsAsyncApplyEdits": true,
+          "supportsReturnEditResults": true,
+          "supportsApplyEditsbyUploadID": true,
+          "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+          "supportsTranslation": false,
+          "supportsMaxTranslations": 10
+        },
+        "infoInEstimates": [
+          "extent",
+          "count"
+        ],
+        "useStandardizedQueries": true,
+        "geometryType": "esriGeometryPolyline",
+        "minScale": 0,
+        "maxScale": 0,
+        "extent": {
+          "xmin": 2521213.2041000016,
+          "ymin": 7350796.300000001,
+          "xmax": 2551603.178199999,
+          "ymax": 7371355.3500000015,
+          "spatialReference": {
+            "wkid": 2036,
+            "latestWkid": 2953
+          }
+        },
+        "spatialReference": {
+          "wkid": 2036,
+          "latestWkid": 2953
+        },
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSLS",
+              "style": "esriSLSSolid",
+              "color": [
+                156,
+                148,
+                0,
+                255
+              ],
+              "width": 1
+            }
+          },
+          "scaleSymbols": true,
+          "transparency": 0,
+          "labelingInfo": null
+        },
+        "allowGeometryUpdates": true,
+        "trueCurveSupportMode": "OGC",
+        "supportedCurveTypes": [
+          "esriGeometryCircularArc"
+        ],
+        "supportedTrueCurvePbfFeatureEncodings": [
+          "esriCompressedShapeBuffer",
+          "esriDefault"
+        ],
+        "allowTrueCurvesUpdates": true,
+        "onlyAllowTrueCurveUpdatesByTrueCurveClients": true,
+        "hasAttachments": false,
+        "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+        "hasMetadata": true,
+        "hasM": false,
+        "hasZ": false,
+        "objectIdField": "OBJECTID",
+        "uniqueIdField": {
+          "name": "OBJECTID",
+          "isSystemMaintained": true
+        },
+        "globalIdField": "",
+        "typeIdField": "",
+        "collation": {
+          "locale": "neutral",
+          "caseSensitive": false,
+          "accentSensitive": true
+        },
+        "fields": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "alias": "OBJECTID",
+            "sqlType": "sqlTypeOther",
+            "nullable": false,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "ByLaw",
+            "type": "esriFieldTypeString",
+            "alias": "By-Law",
+            "sqlType": "sqlTypeOther",
+            "length": 254,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Section_Number",
+            "type": "esriFieldTypeString",
+            "alias": "Section Number",
+            "sqlType": "sqlTypeOther",
+            "length": 50,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Shape__Length",
+            "type": "esriFieldTypeDouble",
+            "alias": "Shape__Length",
+            "sqlType": "sqlTypeDouble",
+            "nullable": true,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          }
+        ],
+        "indexes": [
+          {
+            "name": "PK__CONDITIO__F4B70D8558D68278",
+            "fields": "OBJECTID",
+            "isAscending": true,
+            "isUnique": true,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "user_13837.CONDITIONAL_ZONING_BOUNDARIES_CONDITIONAL_ZONING_BOUNDARIES2_Shape_sidx",
+            "fields": "Shape",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Spatial"
+          },
+          {
+            "name": "Shape__Length_Index",
+            "fields": "Shape__Length",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          }
+        ],
+        "dateFieldsTimeReference": {
+          "timeZone": "UTC",
+          "timeZoneIANA": "Etc/UTC",
+          "respectsDaylightSaving": false
+        },
+        "preferredTimeReference": null,
+        "types": [],
+        "templates": [
+          {
+            "name": "Conditional Zoning Boundaries",
+            "description": "",
+            "drawingTool": "esriFeatureEditToolLine",
+            "prototype": {
+              "attributes": {
+                "Section_Number": null,
+                "ByLaw": null
+              }
+            }
+          }
+        ],
+        "supportedQueryFormats": "JSON, geoJSON, PBF",
+        "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+        "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+        "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+        "supportedConvertFileFormats": "JSON,PBF,Parquet",
+        "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+        "supportedSpatialRelationships": [
+          "esriSpatialRelIntersects",
+          "esriSpatialRelContains",
+          "esriSpatialRelCrosses",
+          "esriSpatialRelEnvelopeIntersects",
+          "esriSpatialRelIndexIntersects",
+          "esriSpatialRelOverlaps",
+          "esriSpatialRelTouches",
+          "esriSpatialRelWithin",
+          "esriSpatialRelDisjoint",
+          "esriSpatialRelRelation"
+        ],
+        "guidFormat": "",
+        "supportsContingentValues": true,
+        "supportsEditingContingentValues": true,
+        "supportedContingentValuesFormats": "JSON, PBF",
+        "supportsFieldGroups": true,
+        "supportedSyncDataOptions": 260,
+        "hasStaticData": false,
+        "maxRecordCount": 1000,
+        "standardMaxRecordCount": 2000,
+        "maxIdsCount": 1000000,
+        "standardMaxRecordCountNoGeometry": 32000,
+        "tileMaxRecordCount": 4000,
+        "maxRecordCountFactor": 1,
+        "capabilities": "Query"
+      },
+      "sourceRecordCount": 261,
+      "uniqueObjectIds": 261,
+      "sortedObjectIdsSha256": "4efdbc1a27f168bcb6b00d19c884ce93062ca2cae6bbd1a58ca9acc987cb352c",
+      "sourceExtent": {
+        "xmin": -66.23022979528717,
+        "ymin": 45.15565716218381,
+        "xmax": -65.841617793647,
+        "ymax": 45.342223777001465,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "sampleProperties": [
+        {
+          "OBJECTID": 1,
+          "ByLaw": "CP 110-150",
+          "Section_Number": "39",
+          "Shape__Length": 296.4970448935995
+        },
+        {
+          "OBJECTID": 2,
+          "ByLaw": "CP 110-99",
+          "Section_Number": "39",
+          "Shape__Length": 296.73362060313843
+        },
+        {
+          "OBJECTID": 3,
+          "ByLaw": "CP 110-97",
+          "Section_Number": "39",
+          "Shape__Length": 431.1822216205348
+        }
+      ],
+      "sampleGeometryTypes": [
+        "LineString",
+        "LineString",
+        "LineString"
+      ],
+      "checks": [
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5?f=json",
+          "bytes": 8036,
+          "sha256": "7b48d26f6c62b7450f39f9562384de9c814c40ba860b6c81d8b885fa114695c0",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 15,
+          "sha256": "6e9588d0e4cf7d0c9bcca0e461bbf7948065457a86215ecbfd63add7392aee62",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 1028,
+          "sha256": "1bcf6e32478a5e52371ebd1aecf8cb85b54107ed02420cfbfeff7259923fecee",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+          "bytes": 168,
+          "sha256": "866c7006b64e912a2352c78ef1d65ab3d6366ff1847cd8b133a83159f3273538",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=geojson&where=1%3D1&objectIds=1%2C2%2C3&outFields=%2A&returnGeometry=true&outSR=4326",
+          "bytes": 2030,
+          "sha256": "4d786ace1e4e1f70a10ddc68271ea0d8aba301db61b2c688e7decb16a2cca3ac",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 1028,
+          "sha256": "1bcf6e32478a5e52371ebd1aecf8cb85b54107ed02420cfbfeff7259923fecee",
+          "status": 200,
+          "cors": "*"
+        },
+        {
+          "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5?f=json",
+          "bytes": 8036,
+          "sha256": "7b48d26f6c62b7450f39f9562384de9c814c40ba860b6c81d8b885fa114695c0",
+          "status": 200,
+          "cors": "*"
+        }
+      ],
+      "id": "nb-saint-john-conditional-boundaries-live",
+      "fullGeometryInventoryVerified": false,
+      "item": {
+        "id": "e7da2718708f4ee98ae14d2ef2a150c0",
+        "title": "Conditional Zoning Boundaries",
+        "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer",
+        "orgId": "DLk7hgTJeJILuEBg",
+        "access": "public",
+        "modified": 1792524398000,
+        "description": "Lines representing the boundaries of areas to which conditional zoning applies."
+      },
+      "itemReceipt": {
+        "url": "https://www.arcgis.com/sharing/rest/content/items/e7da2718708f4ee98ae14d2ef2a150c0?f=json",
+        "sha256": "00f4cc0f49ede8aa55c5d1edc1257d90f9c534f5241e12a95bb336e42de610c1",
+        "bytes": 12459
+      },
+      "licence": {
+        "url": "https://www.arcgis.com/home/item.html?id=e7da2718708f4ee98ae14d2ef2a150c0",
+        "name": "Open Government Licence - City of Saint John",
+        "htmlSha256": "ce27b836c8bfb065a85f89af74e595002426ebcea9cee75b15bd8e0f95797d61",
+        "commercialReuseExplicit": true,
+        "requiresAttribution": true,
+        "nonEndorsement": true,
+        "exemptionsApply": true
+      },
+      "portalDataset": {
+        "id": "e7da2718708f4ee98ae14d2ef2a150c0",
+        "url": "https://catalogue-saintjohn.opendata.arcgis.com/api/search/v1/collections/dataset/items/e7da2718708f4ee98ae14d2ef2a150c0",
+        "listedInOfficialCatalogue": true
+      },
+      "exactItemServiceMatch": true,
+      "productionViewport": {
+        "checkedAt": "2026-10-25T21:36:44.072Z",
+        "bounds": {
+          "west": -66.1482667554929,
+          "south": 45.2540186407792,
+          "east": -66.14426675549291,
+          "north": 45.258018640779206
+        },
+        "recordCount": 2,
+        "missingGeometry": 0,
+        "geometryTypes": [
+          "LineString"
+        ],
+        "allRequestedFieldsPreserved": true,
+        "queryGeometryProcessing": "Publisher EPSG:4326 reprojection only; no precision or generalization parameters",
+        "firstRecordProperties": {
+          "OBJECTID": 1,
+          "ByLaw": "CP 110-150",
+          "Section_Number": "39",
+          "Shape__Length": 296.4970448935995
+        },
+        "checks": [
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=geojson&objectIds=1&outFields=OBJECTID&returnGeometry=true&outSR=4326",
+            "status": 200,
+            "bytes": 638,
+            "sha256": "6a3b86f893b2a08fd93967bb070f5ae9ce0fb39367ec6d648e6d38607ec4341a",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5?f=json",
+            "status": 200,
+            "bytes": 8036,
+            "sha256": "7b48d26f6c62b7450f39f9562384de9c814c40ba860b6c81d8b885fa114695c0",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-66.1482667554929%2C45.2540186407792%2C-66.14426675549294%2C45.258018640779206&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+            "status": 200,
+            "bytes": 51,
+            "sha256": "0dcdfb43a43ef23cd4455673fc13a993673c773704d7009ff93b905297fee3dd",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=geojson&objectIds=1%2C16&where=1%3D1&outFields=OBJECTID%2CByLaw%2CSection_Number%2CShape__Length&outSR=4326&returnGeometry=true",
+            "status": 200,
+            "bytes": 1117,
+            "sha256": "61b91801265eb7f574ce9837bf612dd2da527bd7607238d77b15150da5c6589e",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-66.1482667554929%2C45.2540186407792%2C-66.14426675549294%2C45.258018640779206&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+            "status": 200,
+            "bytes": 51,
+            "sha256": "0dcdfb43a43ef23cd4455673fc13a993673c773704d7009ff93b905297fee3dd",
+            "cors": "*"
+          },
+          {
+            "url": "https://services.arcgis.com/DLk7hgTJeJILuEBg/arcgis/rest/services/Conditional_Zoning_Boundaries/FeatureServer/5?f=json",
+            "status": 200,
+            "bytes": 8036,
+            "sha256": "7b48d26f6c62b7450f39f9562384de9c814c40ba860b6c81d8b885fa114695c0",
+            "cors": "*"
+          }
+        ]
+      }
+    }
+  ],
+  "fullGeometryInventoryVerified": false,
+  "scopeNote": "This closes missing overlays within existing Saint John coverage; it adds no new municipality and makes no province-wide completeness claim.",
+  "officialPages": [
+    {
+      "url": "https://saintjohn.ca/en/contact",
+      "verification": "Official page read 2026-10-25; City Hall general enquiries, not a direct planning-department number.",
+      "phone": "506-658-4455"
+    },
+    {
+      "url": "https://saintjohn.ca/en/city-hall/laws",
+      "verification": "Official page read 2026-10-25; published electronic bylaws may have subsequent amendments. Consult City Clerk for the official version."
+    },
+    {
+      "url": "https://saintjohn.ca/en/city-hall/planning-building-infrastructure-and-heritage-conservation/community-planning",
+      "verification": "Official page read 2026-10-25; current zoning/Section 59 amendment and conditional-use process."
+    }
+  ],
+  "unresolvedCoverage": [
+    {
+      "jurisdiction": "PEI",
+      "gap": "The provincial municipal_zones layer contains administrative municipal boundaries, not land-use zoning. Charlottetown/Stratford/Cornwall zoning remains PDF/reference coverage in this bounded review; Summerside already exists."
+    },
+    {
+      "jurisdiction": "YT",
+      "gap": "Whitehorse public GIS root still returned scheduled-maintenance HTML at the check; no recovered native zoning feed was activated."
+    },
+    {
+      "jurisdiction": "NS/NB",
+      "gap": "Truro, Cumberland, Wolfville and Riverview candidate services did not establish reusable zoning data terms for this release; no licence was borrowed from a neighbouring app or layer."
+    }
+  ],
+  "dailyHealthCheck": {
+    "checkedAt": "2026-10-25T21:39:17.373Z",
+    "results": [
+      {
+        "id": "nb-saint-john-zoning-height-live",
+        "checkedAt": "2026-10-25T21:39:17.373Z",
+        "sourceUpdatedAt": "2022-06-17T13:56:01.406Z",
+        "sourceRecordCount": 31,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T21:39:17.373Z"
+      },
+      {
+        "id": "nb-saint-john-conditional-zoning-live",
+        "checkedAt": "2026-10-25T21:39:17.373Z",
+        "sourceUpdatedAt": "2026-10-20T19:25:01.762Z",
+        "sourceRecordCount": 689,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T21:39:17.373Z"
+      },
+      {
+        "id": "nb-saint-john-conditional-boundaries-live",
+        "checkedAt": "2026-10-25T21:39:17.373Z",
+        "sourceUpdatedAt": "2026-10-20T19:26:34.587Z",
+        "sourceRecordCount": 261,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T21:39:17.373Z"
+      }
+    ]
+  },
+  "candidateBrowserCheck": {
+    "checkedAt": "2026-10-25T21:42:53.875Z",
+    "mode": "Current public app with candidate catalogue, feature-service module, atlas and popup styling; real official ArcGIS responses in browser memory only",
+    "sources": [
+      {
+        "id": "nb-saint-john-zoning-height-live",
+        "features": 9,
+        "types": [
+          "Polygon"
+        ],
+        "allOriginalFields": 6,
+        "originalNullValues": 2,
+        "exactGeometryAndProperties": true,
+        "extentPixelDrift": 0,
+        "popupOpened": true,
+        "clearRemaining": 0
+      },
+      {
+        "id": "nb-saint-john-conditional-zoning-live",
+        "features": 4,
+        "types": [
+          "Point"
+        ],
+        "allOriginalFields": 6,
+        "originalNullValues": 8,
+        "exactGeometryAndProperties": true,
+        "extentPixelDrift": 0,
+        "popupOpened": true,
+        "clearRemaining": 0,
+        "pointControls": {
+          "circleMarkers": true,
+          "sourcePane": true,
+          "opacityZero": true,
+          "restoredOpacity": true,
+          "excludedByArea": true,
+          "restoredAfterClearFilter": true,
+          "orderChanged": true
+        }
+      },
+      {
+        "id": "nb-saint-john-conditional-boundaries-live",
+        "features": 2,
+        "types": [
+          "LineString"
+        ],
+        "allOriginalFields": 4,
+        "originalNullValues": 0,
+        "exactGeometryAndProperties": true,
+        "extentPixelDrift": 0,
+        "popupOpened": true,
+        "clearRemaining": 0
+      }
+    ],
+    "errors": [],
+    "status": "passed",
+    "mobileWidth": 390,
+    "network": {
+      "requests": 19,
+      "bytes": 87299
+    },
+    "candidateFileHashes": {
+      "map/feature-services.js": "59e60eacebe575d9fd0155b6d7c029a72dfaa048102c1eff2ca8097897c10b43",
+      "data/catalog-zoning-saint-john-overlays.json": "ff6e5c1eb13e381cfc45437026d065c4bd2bc91a2c0e5478042ae3764b79bd05",
+      "map/atlas.js": "1ea6269b24f11b85a60b6cd95cef03f9fbdd8359fce4c233fe9964d5b1fa4c61",
+      "map/atlas.css": "9e811e034f674652ac218a7165a779c734ae81864850b7008ec431716a3ee173",
+      "map/popup-layout.js": "a70fe74b037bdac0b36f3a5b65e8aa583478f55c8a692af777d4028860028da2"
+    }
+  }
+}

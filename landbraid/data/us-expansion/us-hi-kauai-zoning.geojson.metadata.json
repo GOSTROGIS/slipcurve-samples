@@ -1,0 +1,32 @@
+{
+  "id": "us-hi-kauai-zoning",
+  "title": "Kauai county zoning - full state-published layer",
+  "output": "data/us-expansion/us-hi-kauai-zoning.geojson",
+  "sourceUrl": "https://www.arcgis.com/home/item.html?id=d1e0d3fe945a43d098981a35fe355773",
+  "license": "Public domain - Hawaii Statewide GIS Program; Kauai GIS disclaimer",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 1953,
+  "requestedObjectIds": 1953,
+  "returnedObjectIds": 1953,
+  "skippedRows": 0,
+  "featureCount": 1953,
+  "bounds": [
+    -159.788144,
+    21.86835,
+    -159.29245,
+    22.235298
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 2483620,
+  "etag": "\"YmHw57uJ7gunzsbo_4d3e6859\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "4cc378543af036c2622a8d403bc07cd938a208328529c1197a76029936759617",
+  "byteSize": 2474548
+}

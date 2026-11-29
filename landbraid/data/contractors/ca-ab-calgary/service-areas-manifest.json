@@ -1,0 +1,87 @@
+{
+ "schemaVersion": 1,
+ "slug": "ca-ab-calgary",
+ "checkedAt": "2026-11-23T18:30:38+00:00",
+ "generator": "scripts/contractors/build-service-areas.py",
+ "source": {
+  "publisher": "City of Calgary",
+  "title": "Building Permits",
+  "url": "https://data.calgary.ca/d/c2es-76ed",
+  "api": "https://data.calgary.ca/resource/c2es-76ed.json",
+  "sourceUpdatedAt": "2026-11-23T14:53:17+00:00",
+  "portalLicence": "See Terms of Use",
+  "where": "issueddate between '2024-11-01T00:00:00' and '2026-10-31T23:59:59' and contractorname is not null",
+  "select": "permitnum,issueddate,contractorname,permittype,permittypemapped,communityname,latitude,longitude"
+ },
+ "registry": {
+  "domain": "data.calgary.ca",
+  "dataset": "vdjc-pybd",
+  "title": "Calgary Business Licenses (contractor licence types)"
+ },
+ "registryMatches": {
+  "none": 2147,
+  "unique": 584,
+  "ambiguous": 9,
+  "single active": 4
+ },
+ "window": {
+  "field": "issueddate",
+  "start": "2024-11-01",
+  "end": "2026-10-31"
+ },
+ "counts": {
+  "permitsRead": 29030,
+  "permitsWithSite": 29028,
+  "permitsWithContractor": 29030,
+  "permitsWithoutSite": 2,
+  "contractors": 2744,
+  "contractorsWithPublishedLocation": 588,
+  "contractorsWithDistanceSummary": 1384
+ },
+ "method": "Permits grouped by contractor key. Distances are great-circle km from the reference point to each distinct work site (coordinates rounded to 5 decimals). Percentiles use linear interpolation. Reference is the published licence location when matched, otherwise the mean of the contractor work sites, only for three or more distinct sites. Hull is the convex hull of distinct sites (area in a local equirectangular projection). Areas served count permits by the publisher area field.",
+ "columns": [
+  "contractor_key",
+  "match_method",
+  "contractor_name",
+  "name_variants",
+  "licence_number",
+  "licence_registry",
+  "licence_status",
+  "published_address",
+  "latitude",
+  "longitude",
+  "location_basis",
+  "permits",
+  "distinct_sites",
+  "first_issued",
+  "last_issued",
+  "distance_basis",
+  "reference_lat",
+  "reference_lon",
+  "median_km",
+  "p90_km",
+  "max_km",
+  "bbox_west",
+  "bbox_south",
+  "bbox_east",
+  "bbox_north",
+  "hull_area_km2",
+  "hull_wkt",
+  "area_field",
+  "areas_served_count",
+  "areas_served_top",
+  "work_types_top",
+  "source_dataset",
+  "window_start",
+  "window_end"
+ ],
+ "file": {
+  "path": "data/contractors/ca-ab-calgary/service-areas.csv.gz",
+  "encoding": "gzip",
+  "charset": "utf-8",
+  "bytes": 228305,
+  "sha256": "1dda84ee69809735c3a88c23d32d030f1efa0aaeef05f6d4fa6d015fdd3890e7",
+  "decodedBytes": 1116299,
+  "decodedSha256": "eb3d2f993e545f81b628afe7c7435e2c1ddf0d0f1c1d61ee2ecf034f9ac0879a"
+ }
+}

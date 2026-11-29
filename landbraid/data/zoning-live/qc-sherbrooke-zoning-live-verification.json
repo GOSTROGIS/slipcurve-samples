@@ -1,0 +1,59 @@
+{
+  "id": "qc-sherbrooke-zoning-live",
+  "endpoint": "https://services3.arcgis.com/qsNXG7LzoUbR4c1C/arcgis/rest/services/Zonage/FeatureServer/0",
+  "checkedAt": "2026-10-25T13:10:29.364350+00:00",
+  "sourceFeatureCount": 1905,
+  "verifiedPolygonCount": 1905,
+  "uniqueObjectIds": 1905,
+  "objectIdField": "OBJECTID",
+  "nativeSpatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "requestedOutputCRS": "EPSG:4326",
+  "geometryTypes": {
+    "Polygon": 1905
+  },
+  "bounds": [
+    -72.1087472652529,
+    45.3001646070531,
+    -71.8024608586458,
+    45.5239711439524
+  ],
+  "verticesChecked": 220756,
+  "responseBytesChecked": 8694583,
+  "missingGeometryCount": 0,
+  "sourceMissingGeometryRecords": [],
+  "fieldNames": [
+    "ID",
+    "MUNICIPALITE",
+    "NO_ZONE",
+    "GRILLEUSAGE",
+    "OBJECTID",
+    "SHAPE__Area",
+    "SHAPE__Length"
+  ],
+  "nullOrEmptyAttributeCounts": {},
+  "examplePublishedAttributes": {
+    "ID": 1336,
+    "MUNICIPALITE": "43027",
+    "NO_ZONE": "A1336",
+    "GRILLEUSAGE": "https://cartes.ville.sherbrooke.qc.ca/GrilleUsage/?zoneid=A1336",
+    "OBJECTID": 1,
+    "SHAPE__Area": 10082413.7109375,
+    "SHAPE__Length": 15393.608256901682
+  },
+  "metadataSha256": "78a1a482351d8da28b09ca67aad99ad2a43db816d80641730d49583cd3e95755",
+  "sortedObjectIdsSha256": "f1b59c57457ed12fb6d4d3b1de2c598a664eb29f5aa69faf5a689784c5ec95c4",
+  "batchResponseHashesSha256": "a417009a99b7ae65a712abfb5fed3a787eaf1b44a2e5f6f9e68432e84c5a7d77",
+  "editingInfo": {
+    "lastEditDate": 1792521353214,
+    "schemaLastEditDate": 1792521341054,
+    "dataLastEditDate": 1792521353214
+  },
+  "responseHeaders": {
+    "Access-Control-Allow-Origin": "*",
+    "Last-Modified": "Tue, 20 Oct 2026 18:35:53 GMT"
+  },
+  "method": "All published IDs queried in batches of 100; exact inventory/count before and after; every returned polygon part/ring/vertex checked, no geometry rounding/simplification requested; full requested attributes retained. Only this compact report is saved, no polygon files."
+}

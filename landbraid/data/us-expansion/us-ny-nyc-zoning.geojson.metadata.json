@@ -1,0 +1,32 @@
+{
+  "id": "us-ny-nyc-zoning",
+  "title": "New York City base zoning districts - full published layer",
+  "output": "data/us-expansion/us-ny-nyc-zoning.geojson",
+  "sourceUrl": "https://www.nyc.gov/content/planning/pages/resources/datasets/gis-zoning-features",
+  "license": "NYC Open Data terms; source and version attribution",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 5440,
+  "requestedObjectIds": 5440,
+  "returnedObjectIds": 5440,
+  "skippedRows": 0,
+  "featureCount": 5440,
+  "bounds": [
+    -74.256167,
+    40.491121,
+    -73.700164,
+    40.915807
+  ],
+  "sourceUpdatedAt": "2026-10-23T14:59:35.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 3092522,
+  "etag": "sd14369_1213712630",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "6bdea87766c154f64e2a3f5eac62aca59e70417d8bd19c2faa20b9bf37d6d1b6",
+  "byteSize": 3063709
+}

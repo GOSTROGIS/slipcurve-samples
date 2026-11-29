@@ -1,0 +1,1774 @@
+{
+  "checkedAt": "2026-10-25T11:35:09.089997+00:00",
+  "publisherDatasetMetadata": "https://www.arcgis.com/sharing/rest/content/items/2f1527eebf48418596cb8b39744caf71/info/metadata/metadata.xml?format=default&output=html",
+  "publisherSearch": "https://nripforestryviewer-mnrf.hub.arcgis.com/search?tags=annual%2520work%2520schedule",
+  "technicalSpecification": "https://www.ontario.ca/files/2025-05/fim-tech-spec-work-schedule.pdf",
+  "method": "Enumerated 76 English/French 2026 AWS services from the official NRIP publisher; retained 38 English services, one per forest unit. Matched the Scheduled Harvest (SHR) polygon layer by name. Grouped all source counts by AWS_YR, checked the complete filtered object-ID inventory against the 2026 count, then requested one unmodified current-year polygon with all fields from each nonempty service. No full geometry inventory was downloaded. Inventory counts do not establish uniqueness of harvest blocks or area totals.",
+  "units": 38,
+  "nonemptyUnits": 35,
+  "emptyCurrentYearUnits": 3,
+  "allSourceRecords": 514561,
+  "explicit2026Records": 114978,
+  "entries": [
+    {
+      "id": "on-aws-2026-abitibi-river",
+      "forestUnit": "Abitibi River",
+      "itemId": "80616ab517be4110a93e9f5eba8618da",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Abitibi_River_2026_AWS_2746_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:00.598289+00:00",
+      "sourceUpdatedAt": "2026-03-25T15:30:20.632000+00:00",
+      "sourceLayerRecordCount": 12966,
+      "sourceYearCounts": [
+        {
+          "records": 10840,
+          "AWS_YR": 0
+        },
+        {
+          "records": 2126,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 2126,
+      "filteredObjectIdsVerified": 2126,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 881,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-algoma",
+      "forestUnit": "Algoma",
+      "itemId": "7d79d61d7663497e903e8e0aee86cd4e",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Algoma_2026_AWS_2712_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:00.160151+00:00",
+      "sourceUpdatedAt": "2026-03-23T19:31:52.700000+00:00",
+      "sourceLayerRecordCount": 3956,
+      "sourceYearCounts": [
+        {
+          "records": 3044,
+          "AWS_YR": 0
+        },
+        {
+          "records": 4,
+          "AWS_YR": 2025
+        },
+        {
+          "records": 908,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 908,
+      "filteredObjectIdsVerified": 908,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 32,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-algonquin-park",
+      "forestUnit": "Algonquin Park",
+      "itemId": "f06313d5daa84122a276ccc57870365e",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Algonquin_Park_2026_AWS_2749_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:04.230890+00:00",
+      "sourceUpdatedAt": "2026-03-25T18:16:05.312000+00:00",
+      "sourceLayerRecordCount": 19680,
+      "sourceYearCounts": [
+        {
+          "records": 16420,
+          "AWS_YR": 0
+        },
+        {
+          "records": 3260,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 3260,
+      "filteredObjectIdsVerified": 3260,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 1,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-bancroft-minden",
+      "forestUnit": "Bancroft Minden",
+      "itemId": "b09a2c10792f43c4b726464c420ad92d",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Bancroft_Minden_2026_AWS_2683_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:02.366344+00:00",
+      "sourceUpdatedAt": "2026-03-23T19:19:19.955000+00:00",
+      "sourceLayerRecordCount": 6166,
+      "sourceYearCounts": [
+        {
+          "records": 4451,
+          "AWS_YR": 0
+        },
+        {
+          "records": 1715,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 1715,
+      "filteredObjectIdsVerified": 1715,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 1,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-black-spruce",
+      "forestUnit": "Black Spruce",
+      "itemId": "562ab9c916e442b29e0223644dda9dfc",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Black_Spruce_2026_AWS_2736_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:59.180591+00:00",
+      "sourceUpdatedAt": "2026-03-24T15:54:05.351000+00:00",
+      "sourceLayerRecordCount": 5597,
+      "sourceYearCounts": [
+        {
+          "records": 4423,
+          "AWS_YR": 0
+        },
+        {
+          "records": 1174,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 1174,
+      "filteredObjectIdsVerified": 1174,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 6,
+        "type": "MultiPolygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-boundary-waters",
+      "forestUnit": "Boundary Waters",
+      "itemId": "6995865a8f234f4e9bfdf4e01c9c4f3f",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Boundary_Waters_2026_AWS_2669_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:59.409045+00:00",
+      "sourceUpdatedAt": "2026-03-27T14:33:59.710000+00:00",
+      "sourceLayerRecordCount": 18657,
+      "sourceYearCounts": [
+        {
+          "records": 13988,
+          "AWS_YR": 0
+        },
+        {
+          "records": 4669,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 4669,
+      "filteredObjectIdsVerified": 4669,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 1100,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-caribou",
+      "forestUnit": "Caribou",
+      "itemId": "f0137826baca4796880a8807438a20ff",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Caribou_2026_AWS_2671_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:03.324395+00:00",
+      "sourceUpdatedAt": "2026-04-20T17:52:10.638000+00:00",
+      "sourceLayerRecordCount": 0,
+      "sourceYearCounts": [],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 0,
+      "filteredObjectIdsVerified": 0,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 0,
+        "objectId": null,
+        "type": null,
+        "fullAttributesVerified": false,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": false
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-dog-river-matawin",
+      "forestUnit": "Dog River Matawin",
+      "itemId": "4ab69cbb179c4e01af9039f1ce52e5b9",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Dog_River_Matawin_2026_AWS_2693_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:58.162697+00:00",
+      "sourceUpdatedAt": "2026-03-23T19:46:11.789000+00:00",
+      "sourceLayerRecordCount": 4766,
+      "sourceYearCounts": [
+        {
+          "records": 3906,
+          "AWS_YR": 0
+        },
+        {
+          "records": 860,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 860,
+      "filteredObjectIdsVerified": 860,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 1,
+        "type": "MultiPolygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-dryden",
+      "forestUnit": "Dryden",
+      "itemId": "aea6d9918b6945bda0297aa891a4420c",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Dryden_2026_AWS_2755_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:02.119913+00:00",
+      "sourceUpdatedAt": "2026-03-25T15:06:59.969000+00:00",
+      "sourceLayerRecordCount": 2750,
+      "sourceYearCounts": [
+        {
+          "records": 1974,
+          "AWS_YR": 0
+        },
+        {
+          "records": 776,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 776,
+      "filteredObjectIdsVerified": 776,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 38,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-english-river",
+      "forestUnit": "English River",
+      "itemId": "5b759a7e870b46c4ae4d68534495c78c",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/English_River_2026_AWS_2673_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:58.505803+00:00",
+      "sourceUpdatedAt": "2026-04-20T17:52:15.201000+00:00",
+      "sourceLayerRecordCount": 0,
+      "sourceYearCounts": [],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 0,
+      "filteredObjectIdsVerified": 0,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 0,
+        "objectId": null,
+        "type": null,
+        "fullAttributesVerified": false,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": false
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-french-severn",
+      "forestUnit": "French Severn",
+      "itemId": "b65f2543055a441ca7ac215cee8cffd3",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/French_Severn_2026_AWS_2766_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:02.329011+00:00",
+      "sourceUpdatedAt": "2026-03-19T15:28:46.048000+00:00",
+      "sourceLayerRecordCount": 4942,
+      "sourceYearCounts": [
+        {
+          "records": 131,
+          "AWS_YR": null
+        },
+        {
+          "records": 3596,
+          "AWS_YR": 0
+        },
+        {
+          "records": 1215,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 1215,
+      "filteredObjectIdsVerified": 1215,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 24,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-gordon-cosens",
+      "forestUnit": "Gordon Cosens",
+      "itemId": "d654f28199d8412a9eb5e678140b6fd5",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Gordon_Cosens_2026_AWS_2752_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:02.931378+00:00",
+      "sourceUpdatedAt": "2026-03-25T17:16:45.847000+00:00",
+      "sourceLayerRecordCount": 26783,
+      "sourceYearCounts": [
+        {
+          "records": 18891,
+          "AWS_YR": 0
+        },
+        {
+          "records": 7892,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 7892,
+      "filteredObjectIdsVerified": 7892,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 45,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-hearst",
+      "forestUnit": "Hearst",
+      "itemId": "416d446f6e184f2999b9e74bd016a8b7",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Hearst_2026_AWS_2750_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:58.223731+00:00",
+      "sourceUpdatedAt": "2026-03-25T20:12:09.812000+00:00",
+      "sourceLayerRecordCount": 64667,
+      "sourceYearCounts": [
+        {
+          "records": 48808,
+          "AWS_YR": 0
+        },
+        {
+          "records": 15859,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 15859,
+      "filteredObjectIdsVerified": 15859,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 2423,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-kenogami",
+      "forestUnit": "Kenogami",
+      "itemId": "6c20a3e93f2844a9892f748a625f887a",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Kenogami_2026_AWS_2642_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:00.000508+00:00",
+      "sourceUpdatedAt": "2026-04-09T14:38:36.245000+00:00",
+      "sourceLayerRecordCount": 33724,
+      "sourceYearCounts": [
+        {
+          "records": 30533,
+          "AWS_YR": 0
+        },
+        {
+          "records": 3191,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 3191,
+      "filteredObjectIdsVerified": 3191,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 1100,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-kenora",
+      "forestUnit": "Kenora",
+      "itemId": "4ddd8c18592a4b12995c57500d80c161",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Kenora_2026_AWS_2738_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:58.914937+00:00",
+      "sourceUpdatedAt": "2026-03-24T15:38:21.310000+00:00",
+      "sourceLayerRecordCount": 4698,
+      "sourceYearCounts": [
+        {
+          "records": 2936,
+          "AWS_YR": 0
+        },
+        {
+          "records": 129,
+          "AWS_YR": 2024
+        },
+        {
+          "records": 671,
+          "AWS_YR": 2025
+        },
+        {
+          "records": 962,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 962,
+      "filteredObjectIdsVerified": 962,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 45,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-lac-seul",
+      "forestUnit": "Lac Seul",
+      "itemId": "268e10eda5b547769a6456b22d1e062e",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Lac_Seul_2026_AWS_2772_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:58.147035+00:00",
+      "sourceUpdatedAt": "2026-03-26T17:45:06.940000+00:00",
+      "sourceLayerRecordCount": 9819,
+      "sourceYearCounts": [
+        {
+          "records": 7662,
+          "AWS_YR": null
+        },
+        {
+          "records": 2157,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 2157,
+      "filteredObjectIdsVerified": 2157,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 7,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-lake-nipigon",
+      "forestUnit": "Lake Nipigon",
+      "itemId": "e419a532097c4387b2f0c46de0383140",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Lake_Nipigon_2026_AWS_2725_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:03.347949+00:00",
+      "sourceUpdatedAt": "2026-03-25T18:32:58.562000+00:00",
+      "sourceLayerRecordCount": 40246,
+      "sourceYearCounts": [
+        {
+          "records": 32789,
+          "AWS_YR": 0
+        },
+        {
+          "records": 7457,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 7457,
+      "filteredObjectIdsVerified": 7457,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 1,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-lakehead",
+      "forestUnit": "Lakehead",
+      "itemId": "5e94081bbcb64acba849c1f482a63fbe",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Lakehead_2026_AWS_2753_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:58.599678+00:00",
+      "sourceUpdatedAt": "2026-04-24T14:09:59.717000+00:00",
+      "sourceLayerRecordCount": 1821,
+      "sourceYearCounts": [
+        {
+          "records": 1821,
+          "AWS_YR": null
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 0,
+      "filteredObjectIdsVerified": 0,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 0,
+        "objectId": null,
+        "type": null,
+        "fullAttributesVerified": false,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": false
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-mazinaw-lanark",
+      "forestUnit": "Mazinaw Lanark",
+      "itemId": "6a4952359a3d488184402389eeda7311",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Mazinaw_Lanark_2026_AWS_2754_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:59.354122+00:00",
+      "sourceUpdatedAt": "2026-03-25T15:45:50.109000+00:00",
+      "sourceLayerRecordCount": 23216,
+      "sourceYearCounts": [
+        {
+          "records": 19306,
+          "AWS_YR": 0
+        },
+        {
+          "records": 3910,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 3910,
+      "filteredObjectIdsVerified": 3910,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 291,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-missanaibi",
+      "forestUnit": "Missanaibi",
+      "itemId": "8407838ffb734f0b89d8c769a30ebc4f",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Missanaibi_2026_AWS_2728_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:00.889637+00:00",
+      "sourceUpdatedAt": "2026-03-24T15:29:00.265000+00:00",
+      "sourceLayerRecordCount": 11427,
+      "sourceYearCounts": [
+        {
+          "records": 4108,
+          "AWS_YR": 0
+        },
+        {
+          "records": 625,
+          "AWS_YR": 2022
+        },
+        {
+          "records": 738,
+          "AWS_YR": 2023
+        },
+        {
+          "records": 802,
+          "AWS_YR": 2024
+        },
+        {
+          "records": 1482,
+          "AWS_YR": 2025
+        },
+        {
+          "records": 3672,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 3672,
+      "filteredObjectIdsVerified": 3672,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 7756,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-nagagami",
+      "forestUnit": "Nagagami",
+      "itemId": "95d29c64121d4362b61c6e2ab18d267b",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Nagagami_2026_AWS_2763_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:01.349639+00:00",
+      "sourceUpdatedAt": "2026-03-25T15:53:35.251000+00:00",
+      "sourceLayerRecordCount": 7030,
+      "sourceYearCounts": [
+        {
+          "records": 6004,
+          "AWS_YR": 0
+        },
+        {
+          "records": 1026,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 1026,
+      "filteredObjectIdsVerified": 1026,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 389,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-nipissing",
+      "forestUnit": "Nipissing",
+      "itemId": "3d9c11cf504e45f5abfcc64aefaced10",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Nipissing_2026_AWS_2777_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:58.087969+00:00",
+      "sourceUpdatedAt": "2026-03-25T17:46:46.357000+00:00",
+      "sourceLayerRecordCount": 8206,
+      "sourceYearCounts": [
+        {
+          "records": 6491,
+          "AWS_YR": 0
+        },
+        {
+          "records": 1715,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 1715,
+      "filteredObjectIdsVerified": 1715,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 6492,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-northshore",
+      "forestUnit": "Northshore",
+      "itemId": "6ae0e5ed07ca42a3ac4fc1de52bfab2f",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Northshore_2026_AWS_2739_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:59.828928+00:00",
+      "sourceUpdatedAt": "2026-03-23T20:11:16.467000+00:00",
+      "sourceLayerRecordCount": 19405,
+      "sourceYearCounts": [
+        {
+          "records": 14434,
+          "AWS_YR": 0
+        },
+        {
+          "records": 4971,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 4971,
+      "filteredObjectIdsVerified": 4971,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 14435,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-ogoki",
+      "forestUnit": "Ogoki",
+      "itemId": "cc50fd65cc4e408bac62d325edd723bd",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Ogoki_2026_AWS_2751_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:02.600033+00:00",
+      "sourceUpdatedAt": "2026-05-07T15:00:24.534000+00:00",
+      "sourceLayerRecordCount": 26887,
+      "sourceYearCounts": [
+        {
+          "records": 20640,
+          "AWS_YR": 0
+        },
+        {
+          "records": 6247,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 6247,
+      "filteredObjectIdsVerified": 6247,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 56,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-ottawa-valley",
+      "forestUnit": "Ottawa Valley",
+      "itemId": "1e9d01d9d1544bcfaad64ddb3172d117",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Ottawa_Valley_2026_AWS_2742_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:57.431862+00:00",
+      "sourceUpdatedAt": "2026-04-24T13:48:29.221000+00:00",
+      "sourceLayerRecordCount": 6842,
+      "sourceYearCounts": [
+        {
+          "records": 32,
+          "AWS_YR": null
+        },
+        {
+          "records": 2258,
+          "AWS_YR": 0
+        },
+        {
+          "records": 1377,
+          "AWS_YR": 2022
+        },
+        {
+          "records": 389,
+          "AWS_YR": 2023
+        },
+        {
+          "records": 325,
+          "AWS_YR": 2024
+        },
+        {
+          "records": 923,
+          "AWS_YR": 2025
+        },
+        {
+          "records": 1538,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 1538,
+      "filteredObjectIdsVerified": 1538,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 29,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-pic-forest",
+      "forestUnit": "Pic Forest",
+      "itemId": "ffb4d14925784d5a8b6f824199660999",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Pic_Forest_2026_AWS_2748_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:04.230890+00:00",
+      "sourceUpdatedAt": "2026-03-25T18:21:57.431000+00:00",
+      "sourceLayerRecordCount": 14508,
+      "sourceYearCounts": [
+        {
+          "records": 10552,
+          "AWS_YR": 0
+        },
+        {
+          "records": 3956,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 3956,
+      "filteredObjectIdsVerified": 3956,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 2,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-pineland",
+      "forestUnit": "Pineland",
+      "itemId": "11d9248b29ee4679b4c3eb53b823d3be",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Pineland_2026_AWS_2734_2_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:57.342678+00:00",
+      "sourceUpdatedAt": "2026-03-25T14:57:55.607000+00:00",
+      "sourceLayerRecordCount": 4256,
+      "sourceYearCounts": [
+        {
+          "records": 3526,
+          "AWS_YR": 0
+        },
+        {
+          "records": 730,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 730,
+      "filteredObjectIdsVerified": 730,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 3507,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-red-lake",
+      "forestUnit": "Red Lake",
+      "itemId": "f4bfddbfbaaa46bcb1965150111c9c87",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Red_Lake_2026_AWS_2778_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:04.022414+00:00",
+      "sourceUpdatedAt": "2026-03-25T15:49:41.870000+00:00",
+      "sourceLayerRecordCount": 537,
+      "sourceYearCounts": [
+        {
+          "records": 537,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 537,
+      "filteredObjectIdsVerified": 537,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 1,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-romeo-malette",
+      "forestUnit": "Romeo Malette",
+      "itemId": "a276f80017804913a1b39e33b71407b3",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Romeo_Malette_2026_AWS_2729_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:01.675435+00:00",
+      "sourceUpdatedAt": "2026-04-24T13:41:33.901000+00:00",
+      "sourceLayerRecordCount": 5028,
+      "sourceYearCounts": [
+        {
+          "records": 1020,
+          "AWS_YR": 0
+        },
+        {
+          "records": 440,
+          "AWS_YR": 2022
+        },
+        {
+          "records": 335,
+          "AWS_YR": 2023
+        },
+        {
+          "records": 554,
+          "AWS_YR": 2024
+        },
+        {
+          "records": 1074,
+          "AWS_YR": 2025
+        },
+        {
+          "records": 1605,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 1605,
+      "filteredObjectIdsVerified": 1605,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 3424,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-spanish",
+      "forestUnit": "Spanish",
+      "itemId": "84060b46c4034608abe3c22a3a1b70fe",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Spanish_2026_AWS_2735_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:01.041199+00:00",
+      "sourceUpdatedAt": "2026-03-23T20:25:26.583000+00:00",
+      "sourceLayerRecordCount": 11023,
+      "sourceYearCounts": [
+        {
+          "records": 8459,
+          "AWS_YR": 0
+        },
+        {
+          "records": 2564,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 2564,
+      "filteredObjectIdsVerified": 2564,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 8460,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-sudbury",
+      "forestUnit": "Sudbury",
+      "itemId": "a1feb841e51743859d2899d29d47b587",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Sudbury_2026_AWS_2760_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:01.685164+00:00",
+      "sourceUpdatedAt": "2026-03-25T15:23:20.686000+00:00",
+      "sourceLayerRecordCount": 3372,
+      "sourceYearCounts": [
+        {
+          "records": 2752,
+          "AWS_YR": 0
+        },
+        {
+          "records": 620,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 620,
+      "filteredObjectIdsVerified": 620,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 2753,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-temagami",
+      "forestUnit": "Temagami",
+      "itemId": "09eecd47a3b948b587ef7da3af6b3a1a",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Temagami_2026_AWS_2741_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:57.316012+00:00",
+      "sourceUpdatedAt": "2026-03-25T15:13:13.738000+00:00",
+      "sourceLayerRecordCount": 3610,
+      "sourceYearCounts": [
+        {
+          "records": 3183,
+          "AWS_YR": null
+        },
+        {
+          "records": 427,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 427,
+      "filteredObjectIdsVerified": 427,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 27,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-timiskaming",
+      "forestUnit": "Timiskaming",
+      "itemId": "a6f2037a5a5245218e0578ae70043472",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Timiskaming_2026_AWS_2740_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:01.848874+00:00",
+      "sourceUpdatedAt": "2026-03-31T06:42:39.542000+00:00",
+      "sourceLayerRecordCount": 14265,
+      "sourceYearCounts": [
+        {
+          "records": 11683,
+          "AWS_YR": 0
+        },
+        {
+          "records": 2582,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 2582,
+      "filteredObjectIdsVerified": 2582,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 25,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-trout-lake",
+      "forestUnit": "Trout Lake",
+      "itemId": "eb657c4b4e654bd4bec58fbd3b6a1ad6",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Trout_Lake_2026_AWS_2654_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:03.388400+00:00",
+      "sourceUpdatedAt": "2026-04-10T21:53:22.842000+00:00",
+      "sourceLayerRecordCount": 53018,
+      "sourceYearCounts": [
+        {
+          "records": 39942,
+          "AWS_YR": 0
+        },
+        {
+          "records": 13076,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 13076,
+      "filteredObjectIdsVerified": 13076,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 19301,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-wabadowgang-noopming",
+      "forestUnit": "Wabadowgang Noopming",
+      "itemId": "8e326c4e373c4666baed2bdc9549e198",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Wabadowgang_Noopming_2026_AWS_2771_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:00.995189+00:00",
+      "sourceUpdatedAt": "2026-03-23T19:23:19.908000+00:00",
+      "sourceLayerRecordCount": 6067,
+      "sourceYearCounts": [
+        {
+          "records": 4795,
+          "AWS_YR": 0
+        },
+        {
+          "records": 1272,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 1272,
+      "filteredObjectIdsVerified": 1272,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 103,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-wabigoon",
+      "forestUnit": "Wabigoon",
+      "itemId": "717b053bd37e4fd8b58090088dc7d855",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Wabigoon_2026_AWS_2759_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:00.298561+00:00",
+      "sourceUpdatedAt": "2026-04-24T15:37:36.217000+00:00",
+      "sourceLayerRecordCount": 18186,
+      "sourceYearCounts": [
+        {
+          "records": 12959,
+          "AWS_YR": 0
+        },
+        {
+          "records": 5227,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 5227,
+      "filteredObjectIdsVerified": 5227,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 582,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-whiskey-jack",
+      "forestUnit": "Whiskey Jack",
+      "itemId": "efd21c4146c940739f109977cf0060db",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/Whiskey_Jack_2026_AWS_2737/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:32:03.576904+00:00",
+      "sourceUpdatedAt": "2026-03-24T15:34:00.490000+00:00",
+      "sourceLayerRecordCount": 3578,
+      "sourceYearCounts": [
+        {
+          "records": 1226,
+          "AWS_YR": null
+        },
+        {
+          "records": 1286,
+          "AWS_YR": 0
+        },
+        {
+          "records": 270,
+          "AWS_YR": 2025
+        },
+        {
+          "records": 796,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 796,
+      "filteredObjectIdsVerified": 796,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 4,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    },
+    {
+      "id": "on-aws-2026-white-river",
+      "forestUnit": "White River",
+      "itemId": "05b20ae8d7124bb99668b20fb6dbb4e2",
+      "publisherAccount": "NRIP_Forestry_Viewer",
+      "serviceUrl": "https://services1.arcgis.com/TJH5KDher0W13Kgo/arcgis/rest/services/White_River_2026_AWS_2747_View/FeatureServer/10",
+      "checkedAt": "2026-10-25T11:31:57.336283+00:00",
+      "sourceUpdatedAt": "2026-03-25T17:31:39.615000+00:00",
+      "sourceLayerRecordCount": 12862,
+      "sourceYearCounts": [
+        {
+          "records": 8576,
+          "AWS_YR": 0
+        },
+        {
+          "records": 4286,
+          "AWS_YR": 2026
+        }
+      ],
+      "filter": "AWS_YR = 2026",
+      "filteredRecordCount": 4286,
+      "filteredObjectIdsVerified": 4286,
+      "geometryType": "esriGeometryPolygon",
+      "allPublishedFields": [
+        "OBJECTID",
+        "AWS_YR",
+        "BLOCKID",
+        "SILVSYS",
+        "HARVCAT",
+        "FUELWOOD",
+        "SGR",
+        "Shape__Area",
+        "Shape__Length"
+      ],
+      "cors": "*",
+      "geojsonCors": "*",
+      "geometrySample": {
+        "count": 1,
+        "objectId": 661,
+        "type": "Polygon",
+        "fullAttributesVerified": true,
+        "wgs84ClosedRingsWithinOntarioEnvelopeVerified": true
+      },
+      "completeGeometryDownloaded": false
+    }
+  ]
+}

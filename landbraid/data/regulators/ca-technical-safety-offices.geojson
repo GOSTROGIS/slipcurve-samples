@@ -1,0 +1,1264 @@
+{
+ "type": "FeatureCollection",
+ "name": "Canadian technical safety and inspection authority offices",
+ "sourceEdition": {
+  "sourceId": "ca-technical-safety",
+  "sourceFile": "data/regulators/source-ca-technical-safety.json",
+  "generatedAt": "2026-11-23T17:58:12.325104+00:00",
+  "coordinateSource": "Coordinates from OpenStreetMap Nominatim. Data © OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright.",
+  "notes": "Points exist only for records with a published street address that Nominatim could match. geocodePrecision says whether the point is a building, an address point or only the street. Street-precision points do not mark the office."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-954f589f731a4057",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -114.0373207,
+     51.1057031
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-954f589f731a4057",
+    "sourceId": "ca-technical-safety",
+    "name": "ABSA (the pressure equipment safety authority)",
+    "office": "Calgary",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "AB",
+    "provinceState": "AB",
+    "jurisdictionCode": "CA-AB",
+    "topics": "technical-safety, boilers-pressure-vessels",
+    "publishedAddress": "Suite 100, 1111 57 Avenue NE, Calgary, Alberta T2E 9B2",
+    "phone": "(403) 291-7070",
+    "email": null,
+    "website": "https://www.absa.ca/contact-us/",
+    "sourceUrl": "https://www.absa.ca/contact-us/regional-offices/",
+    "checkedAt": "2026-11-23T17:54:04.780767+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "1111, 57 Avenue NE, Deerfoot Business Centre, Calgary, Alberta, T2E 9B2, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "(403) 291-7070",
+      "scope": "Calgary office"
+     },
+     {
+      "type": "fax",
+      "value": "(403) 291-4545",
+      "scope": "Calgary office"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-7ca862a19fc20ed2",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.3763416,
+     56.7287062
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-7ca862a19fc20ed2",
+    "sourceId": "ca-technical-safety",
+    "name": "ABSA (the pressure equipment safety authority)",
+    "office": "Fort McMurray",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "AB",
+    "provinceState": "AB",
+    "jurisdictionCode": "CA-AB",
+    "topics": "technical-safety, boilers-pressure-vessels",
+    "publishedAddress": "103B 9816 Hardin Street, Fort McMurray, Alberta T9H 4K3",
+    "phone": "(780) 714-3067",
+    "email": null,
+    "website": "https://www.absa.ca/contact-us/",
+    "sourceUrl": "https://www.absa.ca/contact-us/regional-offices/",
+    "checkedAt": "2026-11-23T17:54:04.780767+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "street",
+    "geocodeDisplayName": "Hardin Street, Abasand, Fort McMurray, Wood Buffalo, Alberta, T9H 2K3, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "(780) 714-3067",
+      "scope": "Fort McMurray office"
+     },
+     {
+      "type": "fax",
+      "value": "(780) 714-2380",
+      "scope": "Fort McMurray office"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-16e8af4af0ad56bd",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.7987315,
+     55.1678633
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-16e8af4af0ad56bd",
+    "sourceId": "ca-technical-safety",
+    "name": "ABSA (the pressure equipment safety authority)",
+    "office": "Grande Prairie",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "AB",
+    "provinceState": "AB",
+    "jurisdictionCode": "CA-AB",
+    "topics": "technical-safety, boilers-pressure-vessels",
+    "publishedAddress": "#203, 10109 97th Avenue, Grande Prairie, Alberta T8V 0N5",
+    "phone": "(780) 538-9922",
+    "email": null,
+    "website": "https://www.absa.ca/contact-us/",
+    "sourceUrl": "https://www.absa.ca/contact-us/regional-offices/",
+    "checkedAt": "2026-11-23T17:54:04.780767+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "10109, 97 Avenue, Central Business District, Grande Prairie, Alberta, T8V 0V2, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "(780) 538-9922",
+      "scope": "Grande Prairie office"
+     },
+     {
+      "type": "fax",
+      "value": "(780) 538-9400",
+      "scope": "Grande Prairie office"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-5f3b9fd2328b3e57",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4732949,
+     53.4508279
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-5f3b9fd2328b3e57",
+    "sourceId": "ca-technical-safety",
+    "name": "ABSA (the pressure equipment safety authority)",
+    "office": "Head Office (Edmonton)",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "AB",
+    "provinceState": "AB",
+    "jurisdictionCode": "CA-AB",
+    "topics": "technical-safety, boilers-pressure-vessels",
+    "publishedAddress": "9410 20th Avenue NW, Edmonton, Alberta T6N 0A4",
+    "phone": "(780) 437-9100",
+    "email": "generalinq@absa.ca",
+    "website": "https://www.absa.ca/contact-us/",
+    "sourceUrl": "https://www.absa.ca/contact-us/",
+    "checkedAt": "2026-11-23T17:54:04.417173+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "9410, 20 Avenue NW, Edmonton Research and Development Park, South Industrial District, Edmonton, Alberta, T6N 1G1, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "(780) 437-9100",
+      "scope": "head office"
+     },
+     {
+      "type": "fax",
+      "value": "(780) 437-7787",
+      "scope": "head office"
+     },
+     {
+      "type": "email",
+      "value": "generalinq@absa.ca",
+      "publishedHref": "mailto:generalinq@absa.ca",
+      "scope": "general inquiries"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-8596edca1580a6c4",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.8140547,
+     52.2631091
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-8596edca1580a6c4",
+    "sourceId": "ca-technical-safety",
+    "name": "ABSA (the pressure equipment safety authority)",
+    "office": "Red Deer",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "AB",
+    "provinceState": "AB",
+    "jurisdictionCode": "CA-AB",
+    "topics": "technical-safety, boilers-pressure-vessels",
+    "publishedAddress": "#304, 4406 Gaetz (50th) Avenue, Red Deer, Alberta T4N 3Z6",
+    "phone": "(403) 341-6677",
+    "email": null,
+    "website": "https://www.absa.ca/contact-us/",
+    "sourceUrl": "https://www.absa.ca/contact-us/regional-offices/",
+    "checkedAt": "2026-11-23T17:54:04.780767+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "street",
+    "geocodeDisplayName": "Gaetz Avenue, Downtown, Red Deer, Alberta, T4N 3Z6, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "(403) 341-6677",
+      "scope": "Red Deer office"
+     },
+     {
+      "type": "fax",
+      "value": "(587)-797-3601",
+      "scope": "Red Deer office"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-3521e5cdec0306c4",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -114.0630996,
+     50.9083811
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-3521e5cdec0306c4",
+    "sourceId": "ca-technical-safety",
+    "name": "Alberta Elevating Devices and Amusement Rides Safety Association (AEDARSA)",
+    "office": "Calgary",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "AB",
+    "provinceState": "AB",
+    "jurisdictionCode": "CA-AB",
+    "topics": "technical-safety, elevating-devices, amusement-rides",
+    "publishedAddress": "145, 340 Midpark Way SE, Calgary, Alberta T2X 1P1",
+    "phone": "(403) 216-5750",
+    "email": "information@aedarsa.com",
+    "website": "https://www.aedarsa.com/contact/",
+    "sourceUrl": "https://www.aedarsa.com/contact/",
+    "checkedAt": "2026-11-23T17:54:05.160229+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "Atrium VII, 340, Midpark Way SE, Midnapore, Calgary, Alberta, T2X 1P1, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "(403) 216-5750",
+      "scope": "Calgary office"
+     },
+     {
+      "type": "phone",
+      "value": "1 (888) 333-6289",
+      "scope": "Calgary toll-free"
+     },
+     {
+      "type": "email",
+      "value": "information@aedarsa.com",
+      "publishedHref": "mailto:information@aedarsa.com",
+      "scope": "Calgary office (published as an email link in the page footer)"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-cc380695fd59ab08",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.4556453,
+     53.4882657
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-cc380695fd59ab08",
+    "sourceId": "ca-technical-safety",
+    "name": "Alberta Elevating Devices and Amusement Rides Safety Association (AEDARSA)",
+    "office": "Edmonton",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "AB",
+    "provinceState": "AB",
+    "jurisdictionCode": "CA-AB",
+    "topics": "technical-safety, elevating-devices, amusement-rides",
+    "publishedAddress": "104, 8616 51st Avenue NW, Edmonton, Alberta T6E 6E6",
+    "phone": "(780) 448-0184",
+    "email": "info@aedarsa.com",
+    "website": "https://www.aedarsa.com/contact/",
+    "sourceUrl": "https://www.aedarsa.com/contact/",
+    "checkedAt": "2026-11-23T17:54:05.160229+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "8616, 51 Avenue NW, McIntyre Industrial, South Industrial District, Edmonton, Alberta, T6E 5E9, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "(780) 448-0184",
+      "scope": "Edmonton office"
+     },
+     {
+      "type": "phone",
+      "value": "1 (888) 222-7281",
+      "scope": "Edmonton toll-free"
+     },
+     {
+      "type": "email",
+      "value": "info@aedarsa.com",
+      "publishedHref": "mailto:info@aedarsa.com",
+      "scope": "Edmonton office (published as an email link in the page footer)"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-87f3d4a6e71513d8",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5005984,
+     53.5405963
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-87f3d4a6e71513d8",
+    "sourceId": "ca-technical-safety",
+    "name": "Safety Codes Council",
+    "office": "Edmonton",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "AB",
+    "provinceState": "AB",
+    "jurisdictionCode": "CA-AB",
+    "topics": "technical-safety, building-codes, electrical, gas, plumbing",
+    "publishedAddress": "Suite 500, 10405 Jasper Avenue, Edmonton, Alberta T5J 3N4",
+    "phone": "780.413.0099",
+    "email": "sccinfo@safetycodes.ab.ca",
+    "website": "https://safetycodes.ab.ca/council-information/contact/",
+    "sourceUrl": "https://safetycodes.ab.ca/council-information/contact/",
+    "checkedAt": "2026-11-23T17:54:05.455368+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "address",
+    "geocodeDisplayName": "High Rise Window Cleaners, 10405, Jasper Avenue NW, Downtown, Central Core, Edmonton, Alberta, T5J 3S2, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "780.413.0099",
+      "scope": "council office"
+     },
+     {
+      "type": "phone",
+      "value": "1.888.413.0099",
+      "scope": "toll free within Alberta"
+     },
+     {
+      "type": "fax",
+      "value": "780.424.5134",
+      "scope": "council office"
+     },
+     {
+      "type": "email",
+      "value": "sccinfo@safetycodes.ab.ca",
+      "publishedHref": "mailto:sccinfo@safetycodes.ab.ca",
+      "scope": "Council Connect and general inquiries"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-b31f5d9781ad5842",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.8579166,
+     56.2457075
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-b31f5d9781ad5842",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety BC",
+    "office": "Fort St. John",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "BC",
+    "provinceState": "BC",
+    "jurisdictionCode": "CA-BC",
+    "topics": "technical-safety, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "9906 106th Street, Fort St. John, BC, V1J 1V8",
+    "phone": "1 866 566 7233",
+    "email": null,
+    "website": "https://www.technicalsafetybc.ca/contact/contact-us",
+    "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us/office-locations",
+    "checkedAt": "2026-11-23T17:54:04.026648+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "Technical Safety BC, 9906, 106 Street, Fort St. John, Peace River Regional District, British Columbia, V1J 1V8, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 866 566 7233",
+      "publishedHref": "tel:18665667233",
+      "scope": "province-wide contact line (8am - 5pm, Monday to Friday)",
+      "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-6d9bd2202c290e77",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.3644344,
+     50.6654577
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-6d9bd2202c290e77",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety BC",
+    "office": "Kamloops",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "BC",
+    "provinceState": "BC",
+    "jurisdictionCode": "CA-BC",
+    "topics": "technical-safety, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "1278A Dalhousie Drive, Kamloops, BC V2C 6G3",
+    "phone": "1 866 566 7233",
+    "email": null,
+    "website": "https://www.technicalsafetybc.ca/contact/contact-us",
+    "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us/office-locations",
+    "checkedAt": "2026-11-23T17:54:04.026648+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "address",
+    "geocodeDisplayName": "1278, Dalhousie Drive, Upper Sahali, Kamloops, Thompson-Nicola Regional District, British Columbia, V2C 6G1, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 866 566 7233",
+      "publishedHref": "tel:18665667233",
+      "scope": "province-wide contact line (8am - 5pm, Monday to Friday)",
+      "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-adcbb4d99af30bd8",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -119.4542003,
+     49.8784656
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-adcbb4d99af30bd8",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety BC",
+    "office": "Kelowna",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "BC",
+    "provinceState": "BC",
+    "jurisdictionCode": "CA-BC",
+    "topics": "technical-safety, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "1905 Kent Road, Kelowna, BC V1Y 7S6",
+    "phone": "1 866 566 7233",
+    "email": null,
+    "website": "https://www.technicalsafetybc.ca/contact/contact-us",
+    "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us/office-locations",
+    "checkedAt": "2026-11-23T17:54:04.026648+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "1905, Kent Road, Midtown, Kelowna, Westbank First Nation #9, Regional District of Central Okanagan, British Columbia, V1Y 7S6, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 866 566 7233",
+      "publishedHref": "tel:18665667233",
+      "scope": "province-wide contact line (8am - 5pm, Monday to Friday)",
+      "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-9e8c2f679a13c99c",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.6651312,
+     49.1762638
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-9e8c2f679a13c99c",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety BC",
+    "office": "Langley",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "BC",
+    "provinceState": "BC",
+    "jurisdictionCode": "CA-BC",
+    "topics": "technical-safety, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "Unit 104 – 9525 201 Street, Langley, BC V1M 4A5",
+    "phone": "1 866 566 7233",
+    "email": null,
+    "website": "https://www.technicalsafetybc.ca/contact/contact-us",
+    "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us/office-locations",
+    "checkedAt": "2026-11-23T17:54:04.026648+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "9525, 201 Street, Northwest Langley, Langley Township, Metro Vancouver Regional District, British Columbia, V1M 0B2, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 866 566 7233",
+      "publishedHref": "tel:18665667233",
+      "scope": "province-wide contact line (8am - 5pm, Monday to Friday)",
+      "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-8a69b51c220243cd",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.7678047,
+     53.8888827
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-8a69b51c220243cd",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety BC",
+    "office": "Prince George",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "BC",
+    "provinceState": "BC",
+    "jurisdictionCode": "CA-BC",
+    "topics": "technical-safety, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "2977 Ferry Avenue, Prince George, BC V2N 1L3",
+    "phone": "1 866 566 7233",
+    "email": null,
+    "website": "https://www.technicalsafetybc.ca/contact/contact-us",
+    "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us/office-locations",
+    "checkedAt": "2026-11-23T17:54:04.026648+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "street",
+    "geocodeDisplayName": "Ferry Avenue, Prince George, Regional District of Fraser-Fort George, British Columbia, V2N 5E8, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 866 566 7233",
+      "publishedHref": "tel:18665667233",
+      "scope": "province-wide contact line (8am - 5pm, Monday to Friday)",
+      "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-1e81850dd44affd9",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -128.6019456,
+     54.5126969
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-1e81850dd44affd9",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety BC",
+    "office": "Terrace",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "BC",
+    "provinceState": "BC",
+    "jurisdictionCode": "CA-BC",
+    "topics": "technical-safety, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "104-2915 Molitor Street, Terrace, BC V8G 3A5",
+    "phone": "1 866 566 7233",
+    "email": null,
+    "website": "https://www.technicalsafetybc.ca/contact/contact-us",
+    "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us/office-locations",
+    "checkedAt": "2026-11-23T17:54:04.026648+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "address",
+    "geocodeDisplayName": "E.B. Horsman & Son, 2915, Molitor Street, Terrace, Regional District of Kitimat-Stikine, British Columbia, V8G 3A5, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 866 566 7233",
+      "publishedHref": "tel:18665667233",
+      "scope": "province-wide contact line (8am - 5pm, Monday to Friday)",
+      "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-8073f76cfd91e85d",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.0450514,
+     49.2594892
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-8073f76cfd91e85d",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety BC",
+    "office": "Vancouver",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "BC",
+    "provinceState": "BC",
+    "jurisdictionCode": "CA-BC",
+    "topics": "technical-safety, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "Suite 600 - 2889 East 12th Avenue, Vancouver, BC V5M 4T5",
+    "phone": "1 866 566 7233",
+    "email": null,
+    "website": "https://www.technicalsafetybc.ca/contact/contact-us",
+    "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us/office-locations",
+    "checkedAt": "2026-11-23T17:54:04.026648+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "Renfrew Centre, 2889, East 12th Avenue, Renfrew-Collingwood, Vancouver, Metro Vancouver Regional District, British Columbia, V5M 4T5, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 866 566 7233",
+      "publishedHref": "tel:18665667233",
+      "scope": "province-wide contact line (8am - 5pm, Monday to Friday)",
+      "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-1c9b83de5cfc2c2e",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.3767715,
+     48.4580147
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-1c9b83de5cfc2c2e",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety BC",
+    "office": "Victoria",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "BC",
+    "provinceState": "BC",
+    "jurisdictionCode": "CA-BC",
+    "topics": "technical-safety, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "Gateway Village 310-771 Vernon Avenue, Victoria, BC V8X 5A7",
+    "phone": "1 866 566 7233",
+    "email": null,
+    "website": "https://www.technicalsafetybc.ca/contact/contact-us",
+    "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us/office-locations",
+    "checkedAt": "2026-11-23T17:54:04.026648+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "address",
+    "geocodeDisplayName": "Big Wheel Burger, 771, Vernon Avenue, Saanich Core, Saanich, Capital Regional District, British Columbia, V8W 9R5, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 866 566 7233",
+      "publishedHref": "tel:18665667233",
+      "scope": "province-wide contact line (8am - 5pm, Monday to Friday)",
+      "sourceUrl": "https://www.technicalsafetybc.ca/contact/contact-us"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-e486dce88e6c1fb0",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.1471835,
+     49.8882444
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-e486dce88e6c1fb0",
+    "sourceId": "ca-technical-safety",
+    "name": "Inspection and Technical Services Manitoba (ITS)",
+    "office": "Winnipeg",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "MB",
+    "provinceState": "MB",
+    "jurisdictionCode": "CA-MB",
+    "topics": "technical-safety, building-codes, electrical, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "508-401 York Avenue, Winnipeg, MB R3C 0P8",
+    "phone": "1-204-945-3373",
+    "email": "TechnicalServices@gov.mb.ca",
+    "website": "https://www.gov.mb.ca/labour/its/contact.html",
+    "sourceUrl": "https://www.gov.mb.ca/labour/its/contact.html",
+    "checkedAt": "2026-11-23T17:54:06.399748+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "Norquay Building, 401, York Avenue, South Portage, Downtown, Winnipeg, Manitoba, R3C 1T5, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1-204-945-3373",
+      "scope": "Inspection and Technical Services"
+     },
+     {
+      "type": "email",
+      "value": "TechnicalServices@gov.mb.ca",
+      "publishedHref": "mailto:TechnicalServices@gov.mb.ca",
+      "scope": "general"
+     },
+     {
+      "type": "email",
+      "value": "ITSEDintake@gov.mb.ca",
+      "publishedHref": "mailto:ITSEDintake@gov.mb.ca",
+      "scope": "elevating device, ski tow or amusement ride inspections"
+     },
+     {
+      "type": "email",
+      "value": "BPVintake@gov.mb.ca",
+      "publishedHref": "mailto:BPVintake@gov.mb.ca",
+      "scope": "boiler or pressure vessel inspections"
+     },
+     {
+      "type": "email",
+      "value": "ITSInspections@gov.mb.ca",
+      "publishedHref": "mailto:ITSInspections@gov.mb.ca",
+      "scope": "gas and electrical inspections"
+     },
+     {
+      "type": "email",
+      "value": "ITSTrades@gov.mb.ca",
+      "publishedHref": "mailto:ITSTrades@gov.mb.ca",
+      "scope": "trades examinations, certification and licensing"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-9ffdf71cd4bdcb99",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.7260071,
+     47.5821998
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-9ffdf71cd4bdcb99",
+    "sourceId": "ca-technical-safety",
+    "name": "Engineering and Inspections Division, Government Services (Newfoundland and Labrador)",
+    "office": "St. John's (department address)",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "NL",
+    "provinceState": "NL",
+    "jurisdictionCode": "CA-NL",
+    "topics": "technical-safety, gas, boilers-pressure-vessels, elevating-devices, amusement-rides, fire-safety",
+    "publishedAddress": "100 Prince Phillip Drive, St. John’s, NL A1B 4J6",
+    "phone": "(709) 729-2749",
+    "email": "EngineeringInspection@gov.nl.ca",
+    "website": "https://www.gov.nl.ca/gs/department/branches/divisions/engineering/",
+    "sourceUrl": "https://www.gov.nl.ca/gs/department/branches/divisions/engineering/",
+    "checkedAt": "2026-11-23T17:54:12.287129+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "building",
+    "geocodeDisplayName": "Confederation Building (West Block), 100, Prince Phillip Drive, Pippy Park, St. John's, Newfoundland, Newfoundland and Labrador, A1B 4J6, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "(709) 729-2749",
+      "scope": "Engineering and Inspection Services",
+      "sourceUrl": "https://www.gov.nl.ca/gs/licenses/amusement-rides-and-elevating-devices/devices-inspections/"
+     },
+     {
+      "type": "email",
+      "value": "EngineeringInspection@gov.nl.ca",
+      "publishedHref": "mailto:EngineeringInspection@gov.nl.ca",
+      "scope": "amusement rides and elevating devices inspections",
+      "sourceUrl": "https://www.gov.nl.ca/gs/licenses/amusement-rides-and-elevating-devices/devices-inspections/"
+     },
+     {
+      "type": "phone",
+      "value": "1-709-729-4834",
+      "scope": "Government Services (department)"
+     },
+     {
+      "type": "email",
+      "value": "GSInfo@gov.nl.ca",
+      "publishedHref": "mailto:GSInfo@gov.nl.ca",
+      "scope": "Government Services (department)"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-3afa3ed1c6999e35",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.5722408,
+     44.6443282
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-3afa3ed1c6999e35",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety Division, Nova Scotia Department of Labour, Skills and Immigration",
+    "office": "Halifax (department address)",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "NS",
+    "provinceState": "NS",
+    "jurisdictionCode": "CA-NS",
+    "topics": "technical-safety",
+    "publishedAddress": "1505 Barrington Street, Halifax, Nova Scotia",
+    "phone": "902-424-5400",
+    "email": "safetybranch@novascotia.ca",
+    "website": "https://www.novascotia.ca/contact/labour-skills-and-immigration",
+    "sourceUrl": "https://www.novascotia.ca/contact/labour-skills-and-immigration",
+    "checkedAt": "2026-11-23T17:54:10.912864+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "address",
+    "geocodeDisplayName": "Niche Supper Club Lounge, 1505, Barrington Street, Downtown Halifax, Halifax, Halifax Regional Municipality, Halifax County, Nova Scotia, B3J 3K5, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "902-424-5400",
+      "publishedHref": "tel:902-424-5400",
+      "scope": "Technical Safety Division"
+     },
+     {
+      "type": "phone",
+      "value": "1-800-952-2687",
+      "publishedHref": "tel:+1-800-952-2687",
+      "scope": "Technical Safety Division (toll-free)"
+     },
+     {
+      "type": "email",
+      "value": "safetybranch@novascotia.ca",
+      "scope": "Technical Safety Division"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-bfe633b0bdd236fb",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.6918798,
+     43.6067347
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-bfe633b0bdd236fb",
+    "sourceId": "ca-technical-safety",
+    "name": "Electrical Safety Authority (ESA)",
+    "office": "Head office (Mississauga)",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "ON",
+    "provinceState": "ON",
+    "jurisdictionCode": "CA-ON",
+    "topics": "technical-safety, electrical",
+    "publishedAddress": "155A Matheson Blvd West, Mississauga, ON L5R 3L5",
+    "phone": "1-877-372-7233",
+    "email": "esa.cambridge@electricalsafety.on.ca",
+    "website": "https://esasafe.com/contact/",
+    "sourceUrl": "https://esasafe.com/assets/files/esasafe/pdf/Corporate_Reports/ESA-AR-2025-26.pdf",
+    "checkedAt": "2026-11-23T17:54:09.417667+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "street",
+    "geocodeDisplayName": "Matheson Boulevard West, Mississauga, Peel Region, Ontario, L5V 2N6, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1-877-372-7233",
+      "publishedHref": "tel:1-877-372-7233",
+      "scope": "Customer Service Centre (7:00 a.m. - 4:30 p.m., Monday to Friday)",
+      "sourceUrl": "https://esasafe.com/contact/"
+     },
+     {
+      "type": "email",
+      "value": "esa.cambridge@electricalsafety.on.ca",
+      "publishedHref": "mailto:esa.cambridge@electricalsafety.on.ca",
+      "scope": "Customer Service Centre, notifications (permits) and inspections",
+      "sourceUrl": "https://esasafe.com/contact/"
+     },
+     {
+      "type": "phone",
+      "value": "905-507-4949 (option #3)",
+      "scope": "ESA Provincial Office",
+      "sourceUrl": "https://esasafe.com/contact/"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-e185f6dbc34d9857",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.5984974,
+     43.6936303
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-e185f6dbc34d9857",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Standards and Safety Authority (TSSA)",
+    "office": "Head office (Etobicoke)",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "ON",
+    "provinceState": "ON",
+    "jurisdictionCode": "CA-ON",
+    "topics": "technical-safety, gas, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "345 Carlingview Drive, Etobicoke, ON M9W 6N9",
+    "phone": "1-877-682-8772",
+    "email": "customerservices@tssa.org",
+    "website": "https://www.tssa.org/contact-us",
+    "sourceUrl": "https://www.tssa.org/sites/default/files/2026-09/TSSA%20ANNUAL%20REPORT%202026.pdf",
+    "checkedAt": "2026-11-23T17:54:08.293961+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "address",
+    "geocodeDisplayName": "345, Carlingview Drive, West Humber-Clairville, Etobicoke North, Etobicoke, Toronto, Ontario, M9W 5G3, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1-877-682-8772",
+      "scope": "Customer Contact Centre (Monday to Friday 8:00 a.m. to 5:00 p.m.)",
+      "sourceUrl": "https://www.tssa.org/contact-us"
+     },
+     {
+      "type": "email",
+      "value": "customerservices@tssa.org",
+      "publishedHref": "mailto:customerservices@tssa.org",
+      "scope": "general and invoice inquiries",
+      "sourceUrl": "https://www.tssa.org/contact-us"
+     },
+     {
+      "type": "email",
+      "value": "fuelsinspection@tssa.org",
+      "publishedHref": "mailto:fuelsinspection@tssa.org",
+      "scope": "Fuels Safety Program inspection scheduling",
+      "sourceUrl": "https://www.tssa.org/inspection-scheduling"
+     },
+     {
+      "type": "email",
+      "value": "EDADInspection@tssa.org",
+      "publishedHref": "mailto:EDADInspection@tssa.org",
+      "scope": "elevating, amusement and ski devices inspection scheduling",
+      "sourceUrl": "https://www.tssa.org/inspection-scheduling"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-87af1dfd6f760560",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.1186373,
+     46.2599843
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-87af1dfd6f760560",
+    "sourceId": "ca-technical-safety",
+    "name": "Inspection Services, Technical Services and Standards (Prince Edward Island)",
+    "office": "Charlottetown",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "PE",
+    "provinceState": "PE",
+    "jurisdictionCode": "CA-PE",
+    "topics": "technical-safety, building-inspection, electrical, gas, plumbing, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "J. Elmer Blanchard Building 31 Gordon Drive Charlottetown, PE C1A 6B8",
+    "phone": "902-368-5280",
+    "email": "inspections@gov.pe.ca",
+    "website": "https://www.princeedwardisland.ca/en/topic/inspections-technical-safety",
+    "sourceUrl": "https://www.princeedwardisland.ca/en/topic/inspections-technical-safety",
+    "checkedAt": "2026-11-23T17:58:12.325104+00:00",
+    "verificationStatus": "official-page-read-via-extract",
+    "geocodePrecision": "address",
+    "geocodeDisplayName": "31, Gordon Drive, Charlottetown, Queens County, Prince Edward Island, C1A 5P8, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "902-368-5280",
+      "scope": "Charlottetown, general inquiries"
+     },
+     {
+      "type": "fax",
+      "value": "902-368-5526",
+      "scope": "general inquiries"
+     },
+     {
+      "type": "email",
+      "value": "inspections@gov.pe.ca",
+      "scope": "general inquiries"
+     },
+     {
+      "type": "phone",
+      "value": "902-361-1273",
+      "scope": "Montague"
+     },
+     {
+      "type": "phone",
+      "value": "902-432-2802",
+      "scope": "Summerside"
+     },
+     {
+      "type": "phone",
+      "value": "902-726-1408",
+      "scope": "O'Leary"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-c0f40aa871516c1e",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.6406999,
+     45.54426
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-c0f40aa871516c1e",
+    "sourceId": "ca-technical-safety",
+    "name": "Régie du bâtiment du Québec (RBQ)",
+    "office": "Montréal service outlet",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "QC",
+    "provinceState": "QC",
+    "jurisdictionCode": "CA-QC",
+    "topics": "technical-safety, building-codes, building-inspection, electrical, gas, plumbing, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "255, boulevard Crémazie Est, Montréal (Québec) H2M 1L5",
+    "phone": "1 800 361-0761",
+    "email": null,
+    "website": "https://www.rbq.gouv.qc.ca/en/contact-us/",
+    "sourceUrl": "https://www.rbq.gouv.qc.ca/en/contact-us/",
+    "checkedAt": "2026-11-23T17:54:10.120895+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "address",
+    "geocodeDisplayName": "255, Boulevard Crémazie Est, Ahuntsic, Ahuntsic-Cartierville, Montreal, Urban agglomeration of Montreal, Montreal (administrative region), Quebec, H2M 1M4, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1 800 361-0761",
+      "scope": "general information (toll free)"
+     },
+     {
+      "type": "phone",
+      "value": "514 873-0976",
+      "scope": "general information (Montréal)"
+     },
+     {
+      "type": "phone",
+      "value": "1 800 361-0761, option 5",
+      "scope": "building safety hazard, 24/7"
+     },
+     {
+      "type": "fax",
+      "value": "1 866 315-0106",
+      "scope": "toll free"
+     },
+     {
+      "type": "fax",
+      "value": "514-864-2903",
+      "scope": "Montréal"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-32f0436bae882276",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.6125517,
+     50.4661474
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-32f0436bae882276",
+    "sourceId": "ca-technical-safety",
+    "name": "Technical Safety Authority of Saskatchewan (TSASK)",
+    "office": "Regina",
+    "recordType": "technical-safety-authority",
+    "country": "CA",
+    "region": "SK",
+    "provinceState": "SK",
+    "jurisdictionCode": "CA-SK",
+    "topics": "technical-safety, gas, electrical, plumbing, boilers-pressure-vessels, elevating-devices, amusement-rides",
+    "publishedAddress": "2202 2nd Avenue, Regina, SK S4R 1K3",
+    "phone": "1-866-530-8599",
+    "email": "info@tsask.ca",
+    "website": "https://www.tsask.ca/contact-us/",
+    "sourceUrl": "https://www.tsask.ca/contact-us/",
+    "checkedAt": "2026-11-23T17:54:06.132679+00:00",
+    "verificationStatus": "official-page-verified",
+    "geocodePrecision": "street",
+    "geocodeDisplayName": "2nd Avenue, Regina, Saskatchewan, S4R 1A5, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "1-866-530-8599",
+      "publishedHref": "tel:18665308599",
+      "scope": "toll-free"
+     },
+     {
+      "type": "email",
+      "value": "info@tsask.ca",
+      "publishedHref": "mailto:info@tsask.ca",
+      "scope": "general inquiries and technical support"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ca-technical-safety-3f1a7b253d096ec6",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -135.0538451,
+     60.7213926
+    ]
+   },
+   "properties": {
+    "id": "ca-technical-safety-3f1a7b253d096ec6",
+    "sourceId": "ca-technical-safety",
+    "name": "Building Safety and Standards Branch, Yukon Community Services",
+    "office": "Whitehorse",
+    "recordType": "building-inspection-authority",
+    "country": "CA",
+    "region": "YT",
+    "provinceState": "YT",
+    "jurisdictionCode": "CA-YT",
+    "topics": "technical-safety, building-inspection, building-codes, electrical, gas, plumbing, boilers-pressure-vessels, elevating-devices",
+    "publishedAddress": "2251 B 2nd Avenue, Whitehorse",
+    "phone": "867-667-5741",
+    "email": "buildingsafety@yukon.ca",
+    "website": "https://yukon.ca/en/places/building-safety-and-standards-hours-and-location",
+    "sourceUrl": "https://yukon.ca/en/places/building-safety-and-standards-hours-and-location",
+    "checkedAt": "2026-11-23T17:58:12.325104+00:00",
+    "verificationStatus": "official-page-read-via-extract",
+    "geocodePrecision": "street",
+    "geocodeDisplayName": "2nd & Wood, Second Avenue, Downtown Whitehorse, Riverdale, Whitehorse, Yukon, Y1A 2E3, Canada",
+    "geocoder": "OpenStreetMap Nominatim",
+    "contacts": [
+     {
+      "type": "phone",
+      "value": "867-667-5741",
+      "scope": "main telephone"
+     },
+     {
+      "type": "phone",
+      "value": "1-800-661-0408 ext. 5741",
+      "scope": "toll free in the Yukon",
+      "sourceUrl": "https://yukon.ca/en/housing-and-property/permits-and-inspections/schedule-building-inspection"
+     },
+     {
+      "type": "fax",
+      "value": "867-393-6249",
+      "scope": "main"
+     },
+     {
+      "type": "email",
+      "value": "buildingsafety@yukon.ca",
+      "scope": "permits, inspections and registrations"
+     }
+    ]
+   }
+  }
+ ]
+}

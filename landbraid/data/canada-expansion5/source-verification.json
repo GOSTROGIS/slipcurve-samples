@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-10-25T08:57:54Z",
+  "verificationStage": "Complete snapshot retrieved and structurally validated; row IDs, count and source revision matched before and after geometry paging",
+  "sources": {
+    "ab-edmonton-zoning-full": {
+      "publisher": "City of Edmonton",
+      "title": "Zoning Bylaw Geographical Data",
+      "sourceUrl": "https://data.edmonton.ca/d/fixa-tstc",
+      "metadataUrl": "https://data.edmonton.ca/api/views/fixa-tstc.json",
+      "endpoint": "https://data.edmonton.ca/resource/fixa-tstc.geojson",
+      "sourceDatasetId": "fixa-tstc",
+      "provenance": "official",
+      "attribution": "City of Edmonton",
+      "licenseId": "SEE_TERMS_OF_USE",
+      "sourceSchema": {
+        "id": "number; non-unique",
+        "zoning": "text",
+        "description": "text",
+        "agreement_no": "text",
+        "dc2_sub_area": "text",
+        "date_ext": "calendar_date; floating timestamp",
+        "url": "text; validate URL values",
+        "geometry_multipolygon": "multipolygon"
+      },
+      "sourceMetadata": {
+        "dateMadePublic": "2020-12-02",
+        "updateFrequency": "Weekly",
+        "automatedOrManual": "Automated",
+        "coordinateSystem": "LL-WGS84",
+        "internalOrExternal": "Internally Sourced Data",
+        "primaryDatasetOrView": "Primary"
+      },
+      "rowsUpdatedAtEpoch": 1792397517,
+      "rowsUpdatedAt": "2026-10-19T08:11:57Z",
+      "viewLastModifiedEpoch": 1792397503,
+      "preRunAggregate": {
+        "recordCount": 11547,
+        "nonNullGeometries": 11547,
+        "distinctPublishedIds": 11540,
+        "distinctSocrataRowIds": 11547,
+        "minExtract": "2026-10-19T02:10:54",
+        "maxExtract": "2026-10-19T02:10:55",
+        "extractTimezone": "Unspecified floating timestamp; not UTC",
+        "duplicatePublishedIdCounts": [
+          {
+            "id": "167226",
+            "count": 2
+          },
+          {
+            "id": "167240",
+            "count": 2
+          },
+          {
+            "id": "167241",
+            "count": 2
+          },
+          {
+            "id": "167380",
+            "count": 2
+          },
+          {
+            "id": "167384",
+            "count": 2
+          },
+          {
+            "id": "167425",
+            "count": 2
+          },
+          {
+            "id": "218589",
+            "count": 2
+          }
+        ],
+        "aggregateSelect": "count(*) as rows,count(distinct id) as distinct_published_ids,count(distinct :id) as distinct_socrata_ids,count(geometry_multipolygon) as non_null_geometries,min(date_ext) as min_extract,max(date_ext) as max_extract",
+        "duplicateQuery": "$select=id,count(*) as rows&$group=id&$having=count(*)>1&$order=id"
+      },
+      "identity": {
+        "publishedIdUnique": false,
+        "withinSnapshotIdentity": "Socrata :id, explicitly selected",
+        "rowIdStableAcrossRefreshes": "Not established; not a durable cross-refresh feature identity",
+        "requiredRefreshChecks": "Verify official publisher, exact source dataset and schema, then compare rowsUpdatedAt and exhaustive :id inventories before and after export. Preserve duplicate business IDs."
+      },
+      "license": {
+        "name": "Open Government Licence - City of Edmonton",
+        "version": "1.0",
+        "licenseUrl": "https://data.edmonton.ca/stories/s/Open-Government-Licence-Edmonton/msh8-if28/",
+        "storyUid": "msh8-if28",
+        "storyCreatedAt": "2022-07-22T21:25:24.876Z",
+        "storyUpdatedAt": "2022-07-22T21:25:24.876Z",
+        "storyDigest": "88651c6d4f0692d3c1c8a46bf11854c8",
+        "retrievalMethod": "Parsed current canonical story STORY_DATA embeddedHtml component and retrieved raw HTML bytes; transient signed attachment URL deliberately not persisted",
+        "rawEmbeddedHtmlBytes": 14561,
+        "rawEmbeddedHtmlSha256": "44a89d997f8cee1719bba599a4392443bcda5850261f351d927ff4d78f87fe8d",
+        "attribution": "Contains information licensed under the Open Government Licence – City of Edmonton.",
+        "permissions": "Worldwide royalty-free perpetual non-exclusive lawful use including commercial purposes; copy, modify, publish, translate, adapt and distribute",
+        "conditions": "Attribute source and link to licence where possible; no endorsement; exclusions include personal information, inaccessible records, third-party rights the City cannot license, official symbols and other intellectual-property rights; supplied as-is",
+        "versionCaveat": "Licence in force on access governs use; do not substitute superseded January 2016 terms"
+      },
+      "legalContext": {
+        "cityGuidanceUrl": "https://www.edmonton.ca/city_government/bylaws/property-and-owner-information",
+        "bylawUrl": "https://zoningbylaw.edmonton.ca/",
+        "overlayDefinitionUrl": "https://zoningbylaw.edmonton.ca/overlay",
+        "confirmationUrl": "https://www.edmonton.ca/business_economy/zoning-confirmation-letter",
+        "interpretation": "City map may contain inaccuracies; obtain City zoning confirmation for confirmation. Overlays may supersede or add regulations and are not separately supplied in this dataset. Published zones do not establish legal parcels, ownership, permits or buildability.",
+        "dateCaveat": "date_ext is an extraction timestamp and rowsUpdatedAt is a portal publication timestamp; neither establishes the legal effective date of any zoning or amendment."
+      },
+      "finalSnapshot": {
+        "status": "validated complete published snapshot",
+        "snapshotPath": "data/canada-expansion5/ab-edmonton-zoning-full.geojson",
+        "metadataPath": "data/canada-expansion5/ab-edmonton-zoning-full.geojson.metadata.json",
+        "recordCount": 11547,
+        "uniqueSocrataRowIds": 11547,
+        "distinctPublishedIds": 11540,
+        "duplicatePublishedIdCounts": {
+          "167425": 2,
+          "167384": 2,
+          "167240": 2,
+          "167380": 2,
+          "167241": 2,
+          "167226": 2,
+          "218589": 2
+        },
+        "geometryTypes": {
+          "MultiPolygon": 11547
+        },
+        "snapshotBytes": 10339421,
+        "sha256": "2a1761cc30654c45207bb25874fe8ad2919b301967e7a5568990880821f85472",
+        "checkedAt": "2026-10-25T08:59:19.324Z",
+        "bounds": [
+          -113.71388,
+          53.33736,
+          -113.27152,
+          53.71592
+        ],
+        "inventorySha256": "5135c711ff8d991fc1a01f2e2e9913393bcfc66910b7ee292bb7a7802a90ec6c",
+        "inventoryRecheckMatched": true,
+        "coordinatesValidated": true,
+        "geometryValidation": "GeoJSON structure, finite WGS84 coordinates, configured Edmonton bounds and closed polygon rings. Not a topology or cadastral-accuracy certification.",
+        "skippedRows": 0,
+        "simplification": "None; published GeoJSON coordinates retained."
+      }
+    }
+  }
+}

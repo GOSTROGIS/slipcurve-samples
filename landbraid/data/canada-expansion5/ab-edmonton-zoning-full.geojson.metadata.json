@@ -1,0 +1,43 @@
+{
+  "id": "ab-edmonton-zoning-full",
+  "title": "Edmonton zoning — complete published city polygons",
+  "output": "data/canada-expansion5/ab-edmonton-zoning-full.geojson",
+  "sourceUrl": "https://data.edmonton.ca/d/fixa-tstc",
+  "license": "Open Government Licence – City of Edmonton, version 1.0, July 2022",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 11552,
+  "requestedRowIds": 11552,
+  "returnedRowIds": 11552,
+  "inventoryVerifiedBeforeAndAfter": true,
+  "sourceIdInventorySha256": "786ff95a8855256c1699f9fa0f4b6f441011ade4886b34177ec62e5ec153e232",
+  "sourceUpdatedAt": "2026-10-26T08:28:38.000Z",
+  "sourceRowsUpdatedAt": "2026-10-26T08:28:38.000Z",
+  "sourceMetadataUpdatedAt": "2026-10-26T08:28:36.000Z",
+  "sourceExtractDateRange": [
+    "2026-10-26T02:27:17.000",
+    "2026-10-26T02:27:19.000"
+  ],
+  "sourceExtractTimezone": "Unspecified floating timestamp; not UTC or a legal-effective date.",
+  "missingExtractDates": 0,
+  "metadataUrl": "https://data.edmonton.ca/api/views/fixa-tstc.json",
+  "skippedRows": 0,
+  "featureCount": 11552,
+  "bounds": [
+    -113.71388,
+    53.33736,
+    -113.27152,
+    53.71592
+  ],
+  "sourcePublishedAt": null,
+  "receivedBytes": 11001196,
+  "etag": "\"aG90ZWwuNDg2MjBfNF8zMjlkM3JnYUpubTRmUUR6LUZiMGRVUnNKNm5rcVE---gzioyXIifUrl5D7aW45bDmFpB_AfWdw--gzip--gzip\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "Official portal metadata declares LL-WGS84; native GeoJSON geometry is retained without simplification. Every polygon and coordinate is validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "452141d429108bef0bfd19cf8f3c9e1dc70730ebaea4d66c92859df512c50a0c",
+  "byteSize": 10342959
+}

@@ -1,0 +1,232 @@
+{
+  "checkedAt": "2026-10-25T22:03:57.181Z",
+  "scope": "Official metadata and all-ID/attribute inventory; native geometry verified only in transient browser memory, with aggregates retained.",
+  "source": {
+    "id": "mb-forest-management-licence-areas-v4",
+    "itemUrl": "https://www.arcgis.com/home/item.html?id=aa06024b99fe42a9baf21b61a99d778a",
+    "itemId": "aa06024b99fe42a9baf21b61a99d778a",
+    "owner": "Manitoba_Government",
+    "itemLicense": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><A href=\"https://manitoba.ca:443/legal/copyright.html\" STYLE=\"text-decoration:underline;\"><SPAN>Manitoba Open Data Licence</SPAN></A><SPAN> </SPAN><SPAN>|</SPAN><SPAN> </SPAN><A href=\"https://manitoba.ca:443/legal/copyright.fr.html\" STYLE=\"text-decoration:underline;\"><SPAN>Français</SPAN></A><SPAN> </SPAN><A href=\"https://manitoba.ca:443/legal/copyright.fr.html\" STYLE=\"text-decoration:underline;\"><SPAN>Licence relative au site Ouverture MB</SPAN></A></P></DIV></DIV></DIV>",
+    "endpoint": "https://services.arcgis.com/mMUesHYPkXjaFGfS/arcgis/rest/services/Manitoba_Forest_Management_License_Areas_FML_Version_4/FeatureServer/1",
+    "sourceFields": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "sqlType": "sqlTypeOther",
+        "nullable": false,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "FML",
+        "type": "esriFieldTypeSmallInteger",
+        "alias": "FML",
+        "sqlType": "sqlTypeOther",
+        "nullable": true,
+        "editable": true,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "FML_NAME",
+        "type": "esriFieldTypeString",
+        "alias": "FML Name/Nom",
+        "sqlType": "sqlTypeOther",
+        "length": 8,
+        "nullable": true,
+        "editable": true,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "AREA_HA",
+        "type": "esriFieldTypeDouble",
+        "alias": "Area / Surface (Hectares)",
+        "sqlType": "sqlTypeOther",
+        "nullable": true,
+        "editable": true,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area",
+        "sqlType": "sqlTypeDouble",
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length",
+        "sqlType": "sqlTypeDouble",
+        "nullable": true,
+        "editable": false,
+        "domain": null,
+        "defaultValue": null
+      }
+    ],
+    "count": 2,
+    "objectIds": [
+      1,
+      2
+    ],
+    "publishedLicenceCodes": [
+      2,
+      3
+    ],
+    "rawNames": [
+      "FML-2",
+      "FML-3"
+    ],
+    "dataLastEditDate": 1691065496173,
+    "sourceUpdatedAt": "2023-08-03T12:24:56.173Z",
+    "bounds": [
+      -102.04497007811598,
+      50.741165698070894,
+      -96.48555041034265,
+      56.34402556154349
+    ],
+    "boundsMethod": "ArcGIS returnExtentOnly=true, where=1=1, outSR=4326; item extent is broader and was not used.",
+    "browserGeometryProbe": {
+      "checkedAt": "2026-10-25T22:03:57.181Z",
+      "bytes": 3169278,
+      "count": 2,
+      "features": [
+        {
+          "id": 1,
+          "type": "Polygon",
+          "coordinateCount": 1967,
+          "fields": [
+            "OBJECTID",
+            "FML",
+            "FML_NAME",
+            "AREA_HA",
+            "Shape__Area",
+            "Shape__Length"
+          ],
+          "nulls": 0
+        },
+        {
+          "id": 2,
+          "type": "Polygon",
+          "coordinateCount": 84186,
+          "fields": [
+            "OBJECTID",
+            "FML",
+            "FML_NAME",
+            "AREA_HA",
+            "Shape__Area",
+            "Shape__Length"
+          ],
+          "nulls": 0
+        }
+      ],
+      "cors": "cors",
+      "sourceGeometryStored": false
+    }
+  },
+  "reuse": {
+    "licenseUrl": "https://manitoba.ca/asset_library/en/legal/OpenMB-Information-Data-Use-Licence.pdf",
+    "itemLicenseLink": "https://manitoba.ca:443/legal/copyright.html",
+    "commercialReuse": true,
+    "attribution": "Contains information from the Government of Manitoba, licensed under the OpenMB Information and Data Use License (Manitoba.ca/OpenMB).",
+    "nonEndorsement": true,
+    "personalOrThirdPartyRightsExcluded": true
+  },
+  "semantics": {
+    "authorityUrl": "https://www.manitoba.ca/nrnd/forest/forestry/forest-mgmt-and-plan/index.html",
+    "authorityReviewedAt": "2026-10-25T22:03:57.181Z",
+    "authorityCurrentFmlCount": 2,
+    "authorityNames": {
+      "2": "Canadian Kraft Paper Industries Ltd., The Pas, MB",
+      "3": "LP Canada Ltd., Minitonas, MB"
+    },
+    "authorityNamesNotInjectedIntoRawFeatures": true,
+    "itemDescriptionConflict": "Introductory description says three FMLs; its Version 3/4 update notes remove FML-1. Published geometry contains FML-2 and FML-3 only, agreeing with the current authority page.",
+    "missingFields": [
+      "licence effective date",
+      "licence expiry date",
+      "renewal status",
+      "approved annual harvest blocks",
+      "cutting permit identifier"
+    ],
+    "contact": {
+      "name": "Manitoba Forestry",
+      "role": "Source-wide timber harvesting enquiries; not a licence-holder or site-specific contact",
+      "email": "forestmgnt@gov.mb.ca",
+      "website": "https://www.manitoba.ca/nrnd/forest/forestry/forest-mgmt-and-plan/index.html",
+      "sourceUrl": "https://www.manitoba.ca/elicensing/faqs.html",
+      "checkedAt": "2026-10-25T22:03:57.181Z"
+    }
+  },
+  "coverageGaps": [
+    "Complete Manitoba cutting permits and timber-sale authorization polygons remain unverified.",
+    "NISO 2025-2027 operating-plan service requires separate permission and is not imported.",
+    "Forest management units are administrative/planning units and remain a distinct existing layer."
+  ],
+  "candidateBrowserVerification": {
+    "mode": "Candidate catalogue overlay on published map; real official polygons in browser memory. Not yet published.",
+    "checkedAt": "2026-10-25T22:13:15.708Z",
+    "substitutions": [
+      "one Manitoba FML tenure catalogue definition"
+    ],
+    "errors": [],
+    "sources": [
+      {
+        "id": "mb-forest-management-licence-areas-v4",
+        "viewPolygons": 2,
+        "fields": 6,
+        "geometryTypes": [
+          "Polygon"
+        ],
+        "zoom": 6,
+        "nulls": 0,
+        "originalGeometryAndPropertiesExact": true,
+        "sourceBytes": 3169278
+      }
+    ],
+    "sourceContactDisplayed": true,
+    "popupChecks": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "publishedFields": 6,
+        "naturalClose": true,
+        "lastFieldReachable": true
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "publishedFields": 6,
+        "naturalClose": true,
+        "lastFieldReachable": true
+      }
+    ],
+    "status": "passed",
+    "checks": [
+      "Real official CORS requests and default preview viewport",
+      "All source fields and native geometry",
+      "Area filter/reset retains original geometry",
+      "Clear removes all features",
+      "390px fits"
+    ]
+  },
+  "dailyCheck": {
+    "id": "mb-forest-management-licence-areas-v4",
+    "checkedAt": "2026-10-25T22:06:14.939Z",
+    "sourceUpdatedAt": "2023-08-03T12:24:56.173Z",
+    "sourceRecordCount": 2,
+    "status": "checked",
+    "lastSuccess": "2026-10-25T22:06:14.939Z"
+  }
+}

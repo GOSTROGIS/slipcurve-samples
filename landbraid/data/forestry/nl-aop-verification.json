@@ -1,0 +1,1534 @@
+{
+  "checkedAt": "2026-10-25T23:58:39.018862+00:00",
+  "geometryRequested": false,
+  "layers": [
+    {
+      "layerId": 0,
+      "metadata": {
+        "currentVersion": 12,
+        "id": 0,
+        "name": "AOP - Commercial Harvest",
+        "type": "Feature Layer",
+        "serviceItemId": "68e0edb94d3b4f2ab892e9ac4f2f14d4",
+        "cacheMaxAge": 30,
+        "isView": true,
+        "isUpdatableView": true,
+        "sourceSchemaChangesAllowed": true,
+        "displayField": "AOP_ID",
+        "description": "",
+        "copyrightText": "",
+        "defaultVisibility": false,
+        "editingInfo": {
+          "lastEditDate": 1792771022931,
+          "schemaLastEditDate": 1743443182275,
+          "dataLastEditDate": 1769471576387
+        },
+        "relationships": [
+          {
+            "id": 0,
+            "name": "toAOP_OPER_AREA",
+            "relatedTableId": 2,
+            "cardinality": "esriRelCardinalityOneToMany",
+            "role": "esriRelRoleDestination",
+            "keyField": "AOP_ID",
+            "composite": false
+          }
+        ],
+        "isDataVersioned": false,
+        "hasContingentValuesDefinition": false,
+        "supportsAppend": true,
+        "supportsCalculate": true,
+        "supportsASyncCalculate": true,
+        "supportsTruncate": false,
+        "supportsAttachmentsByUploadId": true,
+        "supportsAttachmentsResizing": true,
+        "supportsRollbackOnFailureParameter": true,
+        "supportsStatistics": true,
+        "supportsExceedsLimitStatistics": true,
+        "supportsAdvancedQueries": true,
+        "supportsValidateSql": true,
+        "supportsCoordinatesQuantization": true,
+        "supportsLayerOverrides": true,
+        "supportsTilesAndBasicQueriesMode": true,
+        "supportsFieldDescriptionProperty": true,
+        "supportsQuantizationEditMode": true,
+        "supportsColumnStoreIndex": true,
+        "supportsApplyEditsWithGlobalIds": true,
+        "supportsMultiScaleGeometry": true,
+        "supportsReturningQueryGeometry": true,
+        "enableNullGeometry": false,
+        "hasGeometryProperties": true,
+        "geometryProperties": {
+          "shapeAreaFieldName": "Shape__Area",
+          "shapeLengthFieldName": "Shape__Length",
+          "units": "esriMeters"
+        },
+        "advancedQueryCapabilities": {
+          "supportsPagination": true,
+          "supportsPaginationOnAggregatedQueries": true,
+          "supportsQueryRelatedPagination": true,
+          "supportsQueryWithDistance": true,
+          "supportsOutDistance": true,
+          "supportsReturningQueryExtent": true,
+          "supportsStatistics": true,
+          "supportsOrderBy": true,
+          "supportsDistinct": true,
+          "supportsQueryWithResultType": true,
+          "supportsSqlExpression": true,
+          "supportsTimeRelation": true,
+          "supportsAdvancedQueryRelated": true,
+          "supportsCountDistinct": true,
+          "supportsPercentileStatistics": true,
+          "supportsApproxPercentileStatistics": true,
+          "supportsSpatialAggregationStatistics": true,
+          "supportsTrueCurve": true,
+          "supportedSpatialAggregationStatistics": [
+            "EnvelopeAggregate",
+            "CentroidAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportsLod": true,
+          "supportsQueryWithLodSR": false,
+          "supportedLodTypes": [
+            "geohash"
+          ],
+          "supportsReturningGeometryCentroid": true,
+          "supportsReturningGeometryEnvelope": true,
+          "supportsReturningGeometryProperties": true,
+          "supportsQueryWithDatumTransformation": true,
+          "supportsCurrentUserQueries": true,
+          "supportsHavingClause": true,
+          "supportsOutFieldSQLExpression": true,
+          "supportsMaxRecordCountFactor": true,
+          "supportsTopFeaturesQuery": true,
+          "supportsDisjointSpatialRel": true,
+          "supportsQueryWithCacheHint": true,
+          "supportedOperationsWithCacheHint": [
+            "query",
+            "queryTopFilter",
+            "queryAnalytics",
+            "queryAttachments",
+            "queryRelated",
+            "queryBins",
+            "queryPivot"
+          ],
+          "supportsQueryAnalytic": true,
+          "supportsQueryPivot": true,
+          "supportsQueryBins": true,
+          "supportsDefaultSR": true,
+          "supportsTranslations": false,
+          "supportsAggIds": true,
+          "supportsQueryWithCollation": true,
+          "supportsISODOW": true,
+          "supportsISOWeek": true,
+          "supportsFullTextSearch": true,
+          "fullTextSearchCapabilities": {
+            "supportsAccentSensitivity": true,
+            "supportsStopWords": true,
+            "supportsSearchOperator": true,
+            "supportsOperator": true
+          }
+        },
+        "advancedQueryAnalyticCapabilities": {
+          "supportsLinearRegression": true,
+          "supportsTrendlineRegression": true,
+          "supportsAsync": true,
+          "supportsPercentileAnalytic": true
+        },
+        "queryBinsCapabilities": {
+          "supportsAsync": true,
+          "supportsAutoIntervalBin": true,
+          "supportsFixedIntervalBin": true,
+          "supportsFixedBoundariesBin": true,
+          "supportsDateBin": true,
+          "supportsClassificationBin": true,
+          "supportsStackBy": true,
+          "supportsSplitBy": true,
+          "supportsFirstDayOfWeek": true,
+          "supportsSnapToData": true,
+          "supportsReturnFullIntervalBin": true,
+          "supportsReturnStackValueRange": true,
+          "supportsNormalization": true,
+          "supportedStatisticTypes": [
+            "COUNT",
+            "SUM",
+            "AVG",
+            "VAR",
+            "STDDEV",
+            "MIN",
+            "MAX",
+            "PERCENTILE_CONT",
+            "PERCENTILE_DISC",
+            "APPROX_PERCENTILE_CONT",
+            "APPROX_PERCENTILE_DISC",
+            "CentroidAggregate",
+            "EnvelopeAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportedNormalizationTypes": [
+            "boxCox",
+            "field",
+            "inverse",
+            "log",
+            "naturalLog",
+            "percentOfTotal",
+            "squareRoot"
+          ]
+        },
+        "supportedOperationsWithCollation": "query,addField,updateField",
+        "advancedEditingCapabilities": {
+          "supportedSqlFormatsInCalculate": [
+            "standard"
+          ],
+          "supportsAsyncApplyEdits": true,
+          "supportsReturnEditResults": true,
+          "supportsApplyEditsbyUploadID": true,
+          "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+          "supportsTranslation": false,
+          "supportsMaxTranslations": 10
+        },
+        "infoInEstimates": [
+          "extent",
+          "count"
+        ],
+        "useStandardizedQueries": true,
+        "geometryType": "esriGeometryPolygon",
+        "minScale": 0,
+        "maxScale": 1128,
+        "extent": {
+          "xmin": 0,
+          "ymin": 0,
+          "xmax": 550019.97,
+          "ymax": 5674956.0600000005,
+          "spatialReference": {
+            "wkt": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+            "wkt2": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+          }
+        },
+        "spatialReference": {
+          "wkt": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+          "wkt2": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+        },
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                249,
+                232,
+                186,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  245,
+                  202,
+                  122,
+                  255
+                ],
+                "width": 0.6
+              }
+            }
+          },
+          "scaleSymbols": true,
+          "transparency": 40,
+          "labelingInfo": null
+        },
+        "allowGeometryUpdates": true,
+        "trueCurveSupportMode": "OGC",
+        "supportedCurveTypes": [
+          "esriGeometryCircularArc"
+        ],
+        "supportedTrueCurvePbfFeatureEncodings": [
+          "esriCompressedShapeBuffer",
+          "esriDefault"
+        ],
+        "allowTrueCurvesUpdates": true,
+        "onlyAllowTrueCurveUpdatesByTrueCurveClients": true,
+        "hasAttachments": false,
+        "viewSourceHasAttachments": false,
+        "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+        "hasMetadata": true,
+        "hasM": false,
+        "hasZ": false,
+        "objectIdField": "OBJECTID",
+        "uniqueIdField": {
+          "name": "OBJECTID",
+          "isSystemMaintained": true
+        },
+        "globalIdField": "GLOBALID",
+        "typeIdField": "",
+        "collation": {
+          "locale": "neutral",
+          "caseSensitive": false,
+          "accentSensitive": true
+        },
+        "fields": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "alias": "OBJECTID",
+            "sqlType": "sqlTypeOther",
+            "nullable": false,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "AOP_ID",
+            "type": "esriFieldTypeString",
+            "alias": "AOP_ID",
+            "sqlType": "sqlTypeOther",
+            "length": 27,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "GLOBALID",
+            "type": "esriFieldTypeGlobalID",
+            "alias": "GLOBALID",
+            "sqlType": "sqlTypeOther",
+            "length": 38,
+            "nullable": false,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Shape__Area",
+            "type": "esriFieldTypeDouble",
+            "alias": "Shape__Area",
+            "sqlType": "sqlTypeDouble",
+            "nullable": true,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Shape__Length",
+            "type": "esriFieldTypeDouble",
+            "alias": "Shape__Length",
+            "sqlType": "sqlTypeDouble",
+            "nullable": true,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          }
+        ],
+        "indexes": [
+          {
+            "name": "G509AOP_ID",
+            "fields": "AOP_ID",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "UUID_294",
+            "fields": "GLOBALID",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "user_31381.FBNF_PLANNING_AOP___COMMERCIAL_HARVEST_Shape_sidx",
+            "fields": "SHAPE",
+            "isAscending": true,
+            "isUnique": true,
+            "description": "",
+            "indexType": "Spatial"
+          },
+          {
+            "name": "Shape__Area_Index",
+            "fields": "Shape__Area",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "Shape__Length_Index",
+            "fields": "Shape__Length",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "PK__FBNF_PLA__F4B70D8588137E2C",
+            "fields": "OBJECTID",
+            "isAscending": true,
+            "isUnique": true,
+            "description": "clustered, unique, primary key",
+            "indexType": "Attribute"
+          }
+        ],
+        "dateFieldsTimeReference": {
+          "timeZone": "UTC",
+          "timeZoneIANA": "Etc/UTC",
+          "respectsDaylightSaving": false
+        },
+        "preferredTimeReference": null,
+        "types": [],
+        "templates": [
+          {
+            "name": "AOP - Commercial Harvest",
+            "description": "",
+            "drawingTool": "esriFeatureEditToolPolygon",
+            "prototype": {
+              "attributes": {
+                "AOP_ID": null
+              }
+            }
+          }
+        ],
+        "supportedQueryFormats": "JSON, geoJSON, PBF",
+        "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+        "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+        "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+        "supportedConvertFileFormats": "JSON,PBF,Parquet",
+        "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+        "supportedSpatialRelationships": [
+          "esriSpatialRelIntersects",
+          "esriSpatialRelContains",
+          "esriSpatialRelCrosses",
+          "esriSpatialRelEnvelopeIntersects",
+          "esriSpatialRelIndexIntersects",
+          "esriSpatialRelOverlaps",
+          "esriSpatialRelTouches",
+          "esriSpatialRelWithin",
+          "esriSpatialRelDisjoint",
+          "esriSpatialRelRelation"
+        ],
+        "guidFormat": "",
+        "supportsContingentValues": true,
+        "supportsEditingContingentValues": true,
+        "supportedContingentValuesFormats": "JSON, PBF",
+        "supportsFieldGroups": true,
+        "supportedSyncDataOptions": 260,
+        "hasStaticData": false,
+        "maxRecordCount": 2000,
+        "standardMaxRecordCount": 2000,
+        "maxIdsCount": 1000000,
+        "standardMaxRecordCountNoGeometry": 32000,
+        "tileMaxRecordCount": 4000,
+        "maxRecordCountFactor": 1,
+        "capabilities": "Query"
+      },
+      "publishedCount": 29637,
+      "uniqueIdCount": 29637,
+      "idsSha256": "0ad6f8d84f14a3c5359df0b6515b71b214171f925f66dd9ff9ed758ab48ccba8",
+      "firstId": 17745,
+      "lastId": 55894,
+      "extent": {
+        "extent": {
+          "xmin": 0,
+          "ymin": 0,
+          "xmax": 550019.97,
+          "ymax": 5674956.0600000005,
+          "spatialReference": {
+            "wkt": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+            "wkt2": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+          }
+        },
+        "basis": "Published service metadata extent in native CRS; no source-wide reprojection query"
+      },
+      "sampleIdExtent": {
+        "extent": {
+          "xmin": -56.718634052567396,
+          "ymin": 51.058631876022446,
+          "xmax": -56.695893811023616,
+          "ymax": 51.06871786922686,
+          "spatialReference": {
+            "wkid": 4326,
+            "latestWkid": 4326
+          }
+        }
+      },
+      "requests": [
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/0?f=json",
+          "bytes": 10713,
+          "sha256": "4cb4ac84f7f698a1e4ec0dc227538e1c150878ed68c5882d763d54de0016cf17"
+        },
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/0/query?f=json&where=1%3D1&returnGeometry=false&returnCountOnly=true",
+          "bytes": 15,
+          "sha256": "935c1fce69b1c17186bb5beb3f3bdd18231911bc97d7ee83881f6d51acc00cbf"
+        },
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/0/query?f=json&where=1%3D1&returnGeometry=false&returnIdsOnly=true",
+          "bytes": 177868,
+          "sha256": "b4398a3bd1c30d4ea4f3f74f835ce45f80a236f9e5ec882b9341c912e9f9f7b8"
+        },
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/0/query?f=json&where=1%3D1&returnGeometry=false&objectIds=17745&returnExtentOnly=true&outSR=4326",
+          "bytes": 169,
+          "sha256": "b9b2c9e1e6d1d023331aa812dab3a3aa02f125b2e27a19c4201b4f1215174ac7"
+        }
+      ],
+      "sourceId": "nl-proposed-annual-commercial-harvest-live"
+    },
+    {
+      "layerId": 2,
+      "metadata": {
+        "currentVersion": 12,
+        "id": 2,
+        "name": "AOP - Operating Area",
+        "type": "Feature Layer",
+        "serviceItemId": "68e0edb94d3b4f2ab892e9ac4f2f14d4",
+        "cacheMaxAge": 30,
+        "isView": true,
+        "isUpdatableView": true,
+        "sourceSchemaChangesAllowed": true,
+        "displayField": "AOP_ID",
+        "description": "",
+        "copyrightText": "",
+        "defaultVisibility": false,
+        "editingInfo": {
+          "lastEditDate": 1792771021215,
+          "schemaLastEditDate": 1743443182275,
+          "dataLastEditDate": 1769471576387
+        },
+        "relationships": [
+          {
+            "id": 2,
+            "name": "toAOP_ROADDECOM",
+            "relatedTableId": 4,
+            "cardinality": "esriRelCardinalityOneToMany",
+            "role": "esriRelRoleOrigin",
+            "keyField": "AOP_ID",
+            "composite": false
+          },
+          {
+            "id": 0,
+            "name": "toAOP_COMHARV",
+            "relatedTableId": 0,
+            "cardinality": "esriRelCardinalityOneToMany",
+            "role": "esriRelRoleOrigin",
+            "keyField": "AOP_ID",
+            "composite": false
+          },
+          {
+            "id": 3,
+            "name": "toAOP_SILV",
+            "relatedTableId": 5,
+            "cardinality": "esriRelCardinalityOneToMany",
+            "role": "esriRelRoleOrigin",
+            "keyField": "AOP_ID",
+            "composite": false
+          },
+          {
+            "id": 4,
+            "name": "toAOP_ROAD",
+            "relatedTableId": 3,
+            "cardinality": "esriRelCardinalityOneToMany",
+            "role": "esriRelRoleOrigin",
+            "keyField": "AOP_ID",
+            "composite": false
+          },
+          {
+            "id": 1,
+            "name": "toAOP_DOMHARV",
+            "relatedTableId": 1,
+            "cardinality": "esriRelCardinalityOneToMany",
+            "role": "esriRelRoleOrigin",
+            "keyField": "AOP_ID",
+            "composite": false
+          },
+          {
+            "id": 5,
+            "name": "toOPER_AREA_TAB",
+            "relatedTableId": 20,
+            "cardinality": "esriRelCardinalityOneToMany",
+            "role": "esriRelRoleDestination",
+            "keyField": "OA_ID",
+            "composite": false
+          }
+        ],
+        "isDataVersioned": false,
+        "hasContingentValuesDefinition": false,
+        "supportsAppend": true,
+        "supportsCalculate": true,
+        "supportsASyncCalculate": true,
+        "supportsTruncate": false,
+        "supportsAttachmentsByUploadId": true,
+        "supportsAttachmentsResizing": true,
+        "supportsRollbackOnFailureParameter": true,
+        "supportsStatistics": true,
+        "supportsExceedsLimitStatistics": true,
+        "supportsAdvancedQueries": true,
+        "supportsValidateSql": true,
+        "supportsCoordinatesQuantization": true,
+        "supportsLayerOverrides": true,
+        "supportsTilesAndBasicQueriesMode": true,
+        "supportsFieldDescriptionProperty": true,
+        "supportsQuantizationEditMode": true,
+        "supportsColumnStoreIndex": true,
+        "supportsApplyEditsWithGlobalIds": true,
+        "supportsMultiScaleGeometry": true,
+        "supportsReturningQueryGeometry": true,
+        "enableNullGeometry": false,
+        "hasGeometryProperties": true,
+        "geometryProperties": {
+          "shapeAreaFieldName": "Shape__Area",
+          "shapeLengthFieldName": "Shape__Length",
+          "units": "esriMeters"
+        },
+        "advancedQueryCapabilities": {
+          "supportsPagination": true,
+          "supportsPaginationOnAggregatedQueries": true,
+          "supportsQueryRelatedPagination": true,
+          "supportsQueryWithDistance": true,
+          "supportsOutDistance": true,
+          "supportsReturningQueryExtent": true,
+          "supportsStatistics": true,
+          "supportsOrderBy": true,
+          "supportsDistinct": true,
+          "supportsQueryWithResultType": true,
+          "supportsSqlExpression": true,
+          "supportsTimeRelation": true,
+          "supportsAdvancedQueryRelated": true,
+          "supportsCountDistinct": true,
+          "supportsPercentileStatistics": true,
+          "supportsApproxPercentileStatistics": true,
+          "supportsSpatialAggregationStatistics": true,
+          "supportsTrueCurve": true,
+          "supportedSpatialAggregationStatistics": [
+            "EnvelopeAggregate",
+            "CentroidAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportsLod": true,
+          "supportsQueryWithLodSR": false,
+          "supportedLodTypes": [
+            "geohash"
+          ],
+          "supportsReturningGeometryCentroid": true,
+          "supportsReturningGeometryEnvelope": true,
+          "supportsReturningGeometryProperties": true,
+          "supportsQueryWithDatumTransformation": true,
+          "supportsCurrentUserQueries": true,
+          "supportsHavingClause": true,
+          "supportsOutFieldSQLExpression": true,
+          "supportsMaxRecordCountFactor": true,
+          "supportsTopFeaturesQuery": true,
+          "supportsDisjointSpatialRel": true,
+          "supportsQueryWithCacheHint": true,
+          "supportedOperationsWithCacheHint": [
+            "query",
+            "queryTopFilter",
+            "queryAnalytics",
+            "queryAttachments",
+            "queryRelated",
+            "queryBins",
+            "queryPivot"
+          ],
+          "supportsQueryAnalytic": true,
+          "supportsQueryPivot": true,
+          "supportsQueryBins": true,
+          "supportsDefaultSR": true,
+          "supportsTranslations": false,
+          "supportsAggIds": true,
+          "supportsQueryWithCollation": true,
+          "supportsISODOW": true,
+          "supportsISOWeek": true,
+          "supportsFullTextSearch": true,
+          "fullTextSearchCapabilities": {
+            "supportsAccentSensitivity": true,
+            "supportsStopWords": true,
+            "supportsSearchOperator": true,
+            "supportsOperator": true
+          }
+        },
+        "advancedQueryAnalyticCapabilities": {
+          "supportsLinearRegression": true,
+          "supportsTrendlineRegression": true,
+          "supportsAsync": true,
+          "supportsPercentileAnalytic": true
+        },
+        "queryBinsCapabilities": {
+          "supportsAsync": true,
+          "supportsAutoIntervalBin": true,
+          "supportsFixedIntervalBin": true,
+          "supportsFixedBoundariesBin": true,
+          "supportsDateBin": true,
+          "supportsClassificationBin": true,
+          "supportsStackBy": true,
+          "supportsSplitBy": true,
+          "supportsFirstDayOfWeek": true,
+          "supportsSnapToData": true,
+          "supportsReturnFullIntervalBin": true,
+          "supportsReturnStackValueRange": true,
+          "supportsNormalization": true,
+          "supportedStatisticTypes": [
+            "COUNT",
+            "SUM",
+            "AVG",
+            "VAR",
+            "STDDEV",
+            "MIN",
+            "MAX",
+            "PERCENTILE_CONT",
+            "PERCENTILE_DISC",
+            "APPROX_PERCENTILE_CONT",
+            "APPROX_PERCENTILE_DISC",
+            "CentroidAggregate",
+            "EnvelopeAggregate",
+            "ConvexHullAggregate"
+          ],
+          "supportedNormalizationTypes": [
+            "boxCox",
+            "field",
+            "inverse",
+            "log",
+            "naturalLog",
+            "percentOfTotal",
+            "squareRoot"
+          ]
+        },
+        "supportedOperationsWithCollation": "query,addField,updateField",
+        "advancedEditingCapabilities": {
+          "supportedSqlFormatsInCalculate": [
+            "standard"
+          ],
+          "supportsAsyncApplyEdits": true,
+          "supportsReturnEditResults": true,
+          "supportsApplyEditsbyUploadID": true,
+          "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+          "supportsTranslation": false,
+          "supportsMaxTranslations": 10
+        },
+        "infoInEstimates": [
+          "extent",
+          "count"
+        ],
+        "useStandardizedQueries": true,
+        "geometryType": "esriGeometryPolygon",
+        "minScale": 18489298,
+        "maxScale": 1128,
+        "extent": {
+          "xmin": -120420.18000000001,
+          "ymin": 5169765.059999999,
+          "xmax": 558283,
+          "ymax": 5717968.92,
+          "spatialReference": {
+            "wkt": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+            "wkt2": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+          }
+        },
+        "spatialReference": {
+          "wkt": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+          "wkt2": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+        },
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                254,
+                255,
+                220,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  215,
+                  215,
+                  158,
+                  255
+                ],
+                "width": 0.6
+              }
+            }
+          },
+          "scaleSymbols": true,
+          "transparency": 40,
+          "labelingInfo": null
+        },
+        "allowGeometryUpdates": true,
+        "trueCurveSupportMode": "OGC",
+        "supportedCurveTypes": [
+          "esriGeometryCircularArc"
+        ],
+        "supportedTrueCurvePbfFeatureEncodings": [
+          "esriCompressedShapeBuffer",
+          "esriDefault"
+        ],
+        "allowTrueCurvesUpdates": true,
+        "onlyAllowTrueCurveUpdatesByTrueCurveClients": true,
+        "hasAttachments": false,
+        "viewSourceHasAttachments": false,
+        "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+        "hasMetadata": true,
+        "hasM": false,
+        "hasZ": false,
+        "objectIdField": "OBJECTID",
+        "uniqueIdField": {
+          "name": "OBJECTID",
+          "isSystemMaintained": true
+        },
+        "globalIdField": "GLOBALID",
+        "typeIdField": "",
+        "collation": {
+          "locale": "neutral",
+          "caseSensitive": false,
+          "accentSensitive": true
+        },
+        "fields": [
+          {
+            "name": "OBJECTID",
+            "type": "esriFieldTypeOID",
+            "alias": "OBJECTID",
+            "sqlType": "sqlTypeOther",
+            "nullable": false,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "AOP_ID",
+            "type": "esriFieldTypeString",
+            "alias": "AOP_ID",
+            "sqlType": "sqlTypeOther",
+            "length": 27,
+            "nullable": false,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "OA_ID",
+            "type": "esriFieldTypeString",
+            "alias": "OA_ID",
+            "sqlType": "sqlTypeOther",
+            "length": 21,
+            "nullable": true,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "YEAR",
+            "type": "esriFieldTypeDate",
+            "alias": "Year",
+            "sqlType": "sqlTypeOther",
+            "length": 8,
+            "nullable": false,
+            "editable": true,
+            "domain": null,
+            "defaultValue": null,
+            "required": true,
+            "precision": 1
+          },
+          {
+            "name": "SUBAREA",
+            "type": "esriFieldTypeString",
+            "alias": "Subarea",
+            "sqlType": "sqlTypeOther",
+            "length": 1,
+            "nullable": true,
+            "editable": true,
+            "domain": {
+              "type": "codedValue",
+              "name": "OA_SubareaCode",
+              "mergePolicy": "esriMPTDefaultValue",
+              "splitPolicy": "esriSPTDuplicate",
+              "description": "Operating Area Subarea Codes",
+              "codedValues": [
+                {
+                  "name": "a",
+                  "code": "a"
+                },
+                {
+                  "name": "b",
+                  "code": "b"
+                },
+                {
+                  "name": "c",
+                  "code": "c"
+                },
+                {
+                  "name": "d",
+                  "code": "d"
+                },
+                {
+                  "name": "e",
+                  "code": "e"
+                },
+                {
+                  "name": "f",
+                  "code": "f"
+                },
+                {
+                  "name": "g",
+                  "code": "g"
+                },
+                {
+                  "name": "h",
+                  "code": "h"
+                },
+                {
+                  "name": "i",
+                  "code": "i"
+                },
+                {
+                  "name": "j",
+                  "code": "j"
+                },
+                {
+                  "name": "k",
+                  "code": "k"
+                },
+                {
+                  "name": "l",
+                  "code": "l"
+                },
+                {
+                  "name": "m",
+                  "code": "m"
+                },
+                {
+                  "name": "n",
+                  "code": "n"
+                },
+                {
+                  "name": "o",
+                  "code": "o"
+                },
+                {
+                  "name": "p",
+                  "code": "p"
+                },
+                {
+                  "name": "q",
+                  "code": "q"
+                },
+                {
+                  "name": "r",
+                  "code": "r"
+                },
+                {
+                  "name": "s",
+                  "code": "s"
+                },
+                {
+                  "name": "t",
+                  "code": "t"
+                },
+                {
+                  "name": "u",
+                  "code": "u"
+                },
+                {
+                  "name": "v",
+                  "code": "v"
+                },
+                {
+                  "name": "w",
+                  "code": "w"
+                },
+                {
+                  "name": "x",
+                  "code": "x"
+                },
+                {
+                  "name": "y",
+                  "code": "y"
+                },
+                {
+                  "name": "z",
+                  "code": "z"
+                }
+              ]
+            },
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "GLOBALID",
+            "type": "esriFieldTypeGlobalID",
+            "alias": "GLOBALID",
+            "sqlType": "sqlTypeOther",
+            "length": 38,
+            "nullable": false,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Shape__Area",
+            "type": "esriFieldTypeDouble",
+            "alias": "Shape__Area",
+            "sqlType": "sqlTypeDouble",
+            "nullable": true,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          },
+          {
+            "name": "Shape__Length",
+            "type": "esriFieldTypeDouble",
+            "alias": "Shape__Length",
+            "sqlType": "sqlTypeDouble",
+            "nullable": true,
+            "editable": false,
+            "domain": null,
+            "defaultValue": null
+          }
+        ],
+        "indexes": [
+          {
+            "name": "G501AOP_ID",
+            "fields": "AOP_ID",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "G501OA_ID",
+            "fields": "OA_ID",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "UUID_286",
+            "fields": "GLOBALID",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "user_31381.FBNF_PLANNING_AOP___OPERATING_AREA_Shape_sidx",
+            "fields": "SHAPE",
+            "isAscending": true,
+            "isUnique": true,
+            "description": "",
+            "indexType": "Spatial"
+          },
+          {
+            "name": "Shape__Area_Index",
+            "fields": "Shape__Area",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "Shape__Length_Index",
+            "fields": "Shape__Length",
+            "isAscending": true,
+            "isUnique": false,
+            "description": "",
+            "indexType": "Attribute"
+          },
+          {
+            "name": "PK__FBNF_PLA__F4B70D8555F99FCC",
+            "fields": "OBJECTID",
+            "isAscending": true,
+            "isUnique": true,
+            "description": "clustered, unique, primary key",
+            "indexType": "Attribute"
+          }
+        ],
+        "dateFieldsTimeReference": {
+          "timeZone": "UTC",
+          "timeZoneIANA": "Etc/UTC",
+          "respectsDaylightSaving": false
+        },
+        "preferredTimeReference": null,
+        "types": [],
+        "templates": [
+          {
+            "name": "AOP - Operating Area",
+            "description": "",
+            "drawingTool": "esriFeatureEditToolPolygon",
+            "prototype": {
+              "attributes": {
+                "YEAR": -2209161600000,
+                "SUBAREA": null,
+                "AOP_ID": " ",
+                "OA_ID": null
+              }
+            }
+          }
+        ],
+        "supportedQueryFormats": "JSON, geoJSON, PBF",
+        "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+        "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+        "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+        "supportedConvertFileFormats": "JSON,PBF,Parquet",
+        "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+        "supportedSpatialRelationships": [
+          "esriSpatialRelIntersects",
+          "esriSpatialRelContains",
+          "esriSpatialRelCrosses",
+          "esriSpatialRelEnvelopeIntersects",
+          "esriSpatialRelIndexIntersects",
+          "esriSpatialRelOverlaps",
+          "esriSpatialRelTouches",
+          "esriSpatialRelWithin",
+          "esriSpatialRelDisjoint",
+          "esriSpatialRelRelation"
+        ],
+        "guidFormat": "",
+        "supportsContingentValues": true,
+        "supportsEditingContingentValues": true,
+        "supportedContingentValuesFormats": "JSON, PBF",
+        "supportsFieldGroups": true,
+        "supportedSyncDataOptions": 260,
+        "hasStaticData": false,
+        "maxRecordCount": 2000,
+        "standardMaxRecordCount": 2000,
+        "maxIdsCount": 1000000,
+        "standardMaxRecordCountNoGeometry": 32000,
+        "tileMaxRecordCount": 4000,
+        "maxRecordCountFactor": 1,
+        "capabilities": "Query"
+      },
+      "publishedCount": 12562,
+      "uniqueIdCount": 12562,
+      "idsSha256": "dc3bafe4561bfc4d7fa78bf974691b52b5c81e4945eb8365d87bf529da722d0b",
+      "firstId": 6753,
+      "lastId": 24047,
+      "extent": {
+        "extent": {
+          "xmin": -120420.18000000001,
+          "ymin": 5169765.059999999,
+          "xmax": 558283,
+          "ymax": 5717968.92,
+          "spatialReference": {
+            "wkt": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]",
+            "wkt2": "PROJCS[\"NAD_1983_Transverse_Mercator\",GEOGCS[\"GCS_North_American_1983\",DATUM[\"D_North_American_1983\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",304800.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-56.0],PARAMETER[\"Scale_Factor\",0.9999],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+          }
+        },
+        "basis": "Published service metadata extent in native CRS; no source-wide reprojection query"
+      },
+      "sampleIdExtent": {
+        "extent": {
+          "xmin": -58.35592141606438,
+          "ymin": 48.7659459844177,
+          "xmax": -58.331789998482925,
+          "ymax": 48.79742648883604,
+          "spatialReference": {
+            "wkid": 4326,
+            "latestWkid": 4326
+          }
+        }
+      },
+      "requests": [
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/2?f=json",
+          "bytes": 13044,
+          "sha256": "17e252d24b1cb3785502408d2aff4e85315d86f8161e52445b61c05411a58a3b"
+        },
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/2/query?f=json&where=1%3D1&returnGeometry=false&returnCountOnly=true",
+          "bytes": 15,
+          "sha256": "29543def28fc8ca3bca669fcf1336c6d3cac9bb80d5678980e10b7b14f83a566"
+        },
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/2/query?f=json&where=1%3D1&returnGeometry=false&returnIdsOnly=true",
+          "bytes": 72173,
+          "sha256": "36c00fe4e6b63745710ef69b868a7989f9ccecd9836685c73d722fbd922157dd"
+        },
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/2/query?f=json&where=1%3D1&returnGeometry=false&objectIds=6753&returnExtentOnly=true&outSR=4326",
+          "bytes": 167,
+          "sha256": "0d68e7cb686018064756d31713da62de12dc3c14c5775624941708686d6b2c30"
+        },
+        {
+          "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer/2/query?f=json&where=1%3D1&returnGeometry=false&groupByFieldsForStatistics=YEAR&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22record_count%22%7D%5D&orderByFields=YEAR&resultRecordCount=200",
+          "bytes": 2286,
+          "sha256": "dfbba8665bb39a1b013a93c753983e4234263b4ec74c25c676503a372f55a975"
+        }
+      ],
+      "publishedYearDistribution": [
+        {
+          "record_count": 99,
+          "YEAR": -2209148948000
+        },
+        {
+          "record_count": 120,
+          "YEAR": 1293852600000
+        },
+        {
+          "record_count": 378,
+          "YEAR": 1388547000000
+        },
+        {
+          "record_count": 1058,
+          "YEAR": 1420083000000
+        },
+        {
+          "record_count": 1061,
+          "YEAR": 1451619000000
+        },
+        {
+          "record_count": 1070,
+          "YEAR": 1483241400000
+        },
+        {
+          "record_count": 1138,
+          "YEAR": 1514777400000
+        },
+        {
+          "record_count": 1246,
+          "YEAR": 1546313400000
+        },
+        {
+          "record_count": 1083,
+          "YEAR": 1577849400000
+        },
+        {
+          "record_count": 1040,
+          "YEAR": 1609471800000
+        },
+        {
+          "record_count": 925,
+          "YEAR": 1641007800000
+        },
+        {
+          "record_count": 865,
+          "YEAR": 1672543800000
+        },
+        {
+          "record_count": 866,
+          "YEAR": 1704079800000
+        },
+        {
+          "record_count": 796,
+          "YEAR": 1735702200000
+        },
+        {
+          "record_count": 817,
+          "YEAR": 1767238200000
+        }
+      ],
+      "sourceId": "nl-annual-operating-areas-live"
+    }
+  ],
+  "schemaVersion": 1,
+  "baseCommit": "3fc75762ab80e920871113a43d1ca14e54543f26",
+  "authoredCatalogueFragmentsChecked": 54,
+  "sourceDeclarationsChecked": 274,
+  "duplicateSourceMatches": [],
+  "item": {
+    "id": "68e0edb94d3b4f2ab892e9ac4f2f14d4",
+    "owner": "AdrianRicketts@gov.nl.ca_GNL",
+    "ownerId": "e7848f28531d470389a51f712f828740",
+    "orgId": "aCyQID5qQcyrJMm2",
+    "created": 1743443169000,
+    "modified": 1761934525000,
+    "guid": null,
+    "name": "FFA_ForestPlanning",
+    "title": "FAL - Forest Planning Information",
+    "type": "Feature Service",
+    "typeKeywords": [
+      "ArcGIS Server",
+      "Data",
+      "Feature Access",
+      "Feature Service",
+      "Multilayer",
+      "Service",
+      "Hosted Service",
+      "View Service"
+    ],
+    "description": "<div style='text-align:Left;'><div><div><p><span style='font-weight:bold;'>Annual Operating Plans (AOPs) </span><span>identify the activities that occur in a particular year of the current Five Year Operating Plan. The required content of an AOP and rules associated with defining operating areas are specific to the </span><span style='font-style:italic;'>Sustainable Forest Management Planning Regulations </span><span>under the </span><span style='font-style:italic;'>Forestry Act.</span></p><p><span>The development of a </span><span style='font-weight:bold;'>Five Year Operating Plan (FYOP)</span><span> includes the preparation of spatial data that identifies where activities will occur on the ground. This spatial data is comprised of operating area boundaries and associated descriptive information. Forestry Services Branch planning staff compile the spatial data as they work on the plan. The spatial data is the foundation of the map products in which the plan is presented to various user groups.</span></p><p><span>In Newfoundland and Labrador, forest management planning occurs on a district by district basis and is scheduled on a five-year cycle. The province is divided into 24 management districts with 18 in Newfoundland and 6 in Labrador. To facilitate planning, some districts are combined into zones. </span></p><p><span>The contents of this feature layer represents the spatial components of the forestry planning layers. Further information can be found by visiting the Department of Environment and Climate Change </span><a href='https://www.gov.nl.ca/ecc/env-assessment/projects-list/' target='_blank' rel='nofollow ugc noopener noreferrer'>Environmental Assessment website</a><span>.</span></p><p><span style='font-weight:bold;'>Map Layer Descriptions:</span></p><p><span style='font-weight:bold;'>AOP - Operating Area: </span><span>AOP operating areas identify the spatial extent over which activities will occur in a specific year of the FYOP. These are subareas of an operating area as delineated in the Operating Area feature class. An AOP operating area may be comprised of one feature or multiple fragments. </span></p><p><span style='font-weight:bold;'>AOP - Commercial Harvest: </span><span>Proposed commercial harvest identified in relation to an AOP. Comprised of whole, partial or merged stands that fall within that portion of an operating area covered by the AOP.</span></p><p><span style='font-weight:bold;'>AOP - Domestic Harvest: </span><span>Available domestic harvest identified in relation to an AOP. Comprised of whole, partial or merged stands that fall within that portion of the operating area covered by the AOP. </span></p><p><span style='font-weight:bold;'>AOP - Road: </span><span>Proposed resource road construction identified in relation to an AOP. These roads will be located within that portion of an operating area associated with the AOP under construction. </span></p><p><span style='font-weight:bold;'>AOP - Road Decommissioning: </span><span>Proposed resource road decommissioning identified in relation to an AOP. These roads will be located within that portion of an operating area associated with the AOP under construction.</span></p><p><span style='font-weight:bold;'>AOP - Silviculture: </span><span>Proposed Silviculture treatments identified in relation to an AOP. Comprised of whole, partial or merged stands that fall within that portion of an operating area covered by the AOP. </span></p><p><span style='font-weight:bold;'>FYOP - Commercial Harvest: </span><span>Proposed commercial harvest identifies in relation to a Five Year Operating Plan. Comprised of whole, partial or merged stands within an operating area.</span></p><p><span style='font-weight:bold;'>FYOP - Domestic Harvest: </span><span>Available domestic harvest identified in relation to a Five Year Operating Plan. Comprised of whole, partial or merged stands within an operating area.</span></p><p><span style='font-weight:bold;'>FYOP - Road: </span><span>Proposed resource road construction identified in relation to a FYOP. These roads will be located within an operating area. </span></p><p><span style='font-weight:bold;'>FYOP - Road Decommissioning: </span><span>Proposed resource road decommissioning identified in relation to a FYOP. These roads will be located within an operating area. </span></p><p><span style='font-weight:bold;'>FYOP - Silviculture: </span><span>Proposed silviculture treatments identified in relation to a FYOP. Comprised of whole, partial or merged stands within an operating area. </span></p><p><span style='font-weight:bold;'>Operating Area: </span><span>A single operating area may  be comprised of multiple fragments or subareas. These are not modeled as multipart features, but rather as separate features associated with the overall operating area. </span></p><p><span style='font-weight:bold;'>Operating Area Amendments: </span><span> These are amendments to the original operating area boundaries as defined in the Operating Area feature class. </span></p></div></div></div>",
+    "tags": [
+      "AOP",
+      "FYOP",
+      "Operating Area"
+    ],
+    "snippet": "This service contains Forest Planning data as administered by Forest Ecosystem Management Division, Department of Forestry, Agriculture and Lands. The dataset incudes planning data for Newfoundland, presenting the most current information available, updated regularly.",
+    "thumbnail": "thumbnail/thumbnail1743443372684.png",
+    "documentation": null,
+    "extent": [
+      [
+        -59.586686585386374,
+        47.144626058211
+      ],
+      [
+        -52.459012711250296,
+        51.46246768552268
+      ]
+    ],
+    "categories": [
+      "/Categories/Fisheries",
+      "Forestry and Agriculture/Forestry and Wildlife/Forest Ecosystem Management"
+    ],
+    "spatialReference": null,
+    "accessInformation": "Government of Newfoundland and Labrador",
+    "classification": null,
+    "licenseInfo": "<div style='text-align:Left;'><div><div><p><span>This dataset is licensed under the Newfoundland and Labrador </span><a href='https://opendata.gov.nl.ca:443/public/opendata/page/?page-id=licence' style='text-decoration:underline;' rel='nofollow ugc'><span>Open Government Licence</span></a><span>.</span></p></div></div></div>",
+    "culture": "en-us",
+    "properties": null,
+    "advancedSettings": null,
+    "url": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_ForestPlanning/FeatureServer",
+    "proxyFilter": null,
+    "access": "public",
+    "size": 0,
+    "subInfo": 0,
+    "appCategories": [],
+    "industries": [],
+    "languages": [],
+    "largeThumbnail": null,
+    "banner": null,
+    "screenshots": [],
+    "listed": false,
+    "commentsEnabled": true,
+    "numComments": 0,
+    "numRatings": 0,
+    "avgRating": 0,
+    "numViews": 29456,
+    "contentStatus": "public_authoritative",
+    "scoreCompleteness": 100,
+    "groupDesignations": null,
+    "apiToken1ExpirationDate": -1,
+    "apiToken2ExpirationDate": -1,
+    "lastViewed": 1792969200000
+  },
+  "itemModifiedAt": "2025-10-31T18:15:25+00:00",
+  "fullGeometryInventoryDownloaded": false,
+  "nativeGeometryValidatedInBrowser": true,
+  "licence": {
+    "url": "https://opendata.gov.nl.ca/public/opendata/page/?page-id=licence",
+    "itemSpecificLinkVerified": true,
+    "commercialReuseExplicit": true,
+    "version": "1.0",
+    "retrievalBasis": "Official licence page and item licenseInfo; licence based on Canada version 2.0."
+  },
+  "authority": {
+    "sourceUrl": "https://www.gov.nl.ca/fal/faa/department/branches/ecosystem/",
+    "role": "Operating-plan review and forest management",
+    "phone": "709-637-2284",
+    "fax": "709-634-4378",
+    "privateOrOwnerContactsInferred": false
+  },
+  "authorizationGap": {
+    "issuedPermitInventoryCaptured": false,
+    "approvedAnnualAreasIdentified": false,
+    "reason": "Layer and related-table schemas expose planning identifiers, year and review context, but do not publish an authorization/approval or permit-validity field. Commercial AOP item description explicitly says proposed."
+  },
+  "extentCheck": {
+    "globalReprojectedExtentQuery": "timed out after 35 seconds; not used",
+    "publishedNativeExtentRetained": true,
+    "commercialMetadataExtentIncludesZero": true,
+    "catalogueProvincewideBoundsInvented": false,
+    "previewBasis": "WGS84 envelope of one published ID, not geometry or a provincewide coverage assertion"
+  },
+  "otherRegions": {
+    "NB": {
+      "sourceUrl": "https://www2.gnb.ca/content/gnb/en/departments/erd/open-data/forestry.html",
+      "finding": "Public forestry portal identifies 2012-2016 and 2017-2022 harvest-plan periods; no new approved annual-area endpoint verified in bounded search."
+    },
+    "NS": {
+      "finding": "Existing published current proposed Crown harvest plan and archived layers already covered; not duplicated."
+    },
+    "SK": {
+      "finding": "Existing Sakaw proposed/actual harvest layers already covered. Government harvest search exposed timber supply/FRI context, not a newly verified authorization feed."
+    },
+    "PE": {
+      "finding": "No qualified issued-permit polygon feed verified in this bounded review; no absence-of-data claim."
+    }
+  },
+  "dailyHealthCheck": {
+    "checkedAt": "2026-10-26T00:01:42.396Z",
+    "results": [
+      {
+        "id": "nl-proposed-annual-commercial-harvest-live",
+        "checkedAt": "2026-10-26T00:01:42.396Z",
+        "sourceUpdatedAt": "2026-01-26T23:52:56.387Z",
+        "sourceRecordCount": 29637,
+        "status": "checked",
+        "lastSuccess": "2026-10-26T00:01:42.396Z"
+      },
+      {
+        "id": "nl-annual-operating-areas-live",
+        "checkedAt": "2026-10-26T00:01:42.396Z",
+        "sourceUpdatedAt": "2026-01-26T23:52:56.387Z",
+        "sourceRecordCount": 12562,
+        "status": "checked",
+        "lastSuccess": "2026-10-26T00:01:42.396Z"
+      }
+    ]
+  },
+  "browserVerificationScope": "Candidate catalogue overlay only; actual official source responses unchanged; not a published-release verification.",
+  "candidateBrowserVerification": {
+    "mode": "Candidate two-source catalogue overlay on the published map; official responses unchanged. Not public-release evidence.",
+    "checkedAt": "2026-10-26T00:07:34.917Z",
+    "substitutions": [
+      "two NL annual forestry catalogue definitions only"
+    ],
+    "bounds": {
+      "perResponseBytes": 16000000,
+      "totalOfficialResponseBytes": 64000000,
+      "overallSeconds": 300
+    },
+    "sourceBodiesPersisted": false,
+    "screenshotsTaken": false,
+    "errors": [],
+    "sources": [
+      {
+        "id": "nl-proposed-annual-commercial-harvest-live",
+        "viewFeatures": 10,
+        "fieldCount": 5,
+        "geometryTypes": [
+          "MultiPolygon",
+          "Polygon"
+        ],
+        "coordinateCount": 1821,
+        "ringCount": 22,
+        "nullValues": 0,
+        "sourceGeometryBytes": 69805,
+        "nativeGeometryAndAllFieldsExact": true,
+        "generalizationRequested": false,
+        "authorityPhoneHrefExact": true,
+        "authorityFaxDisplayed": true,
+        "areaFilterExcludedAll": true,
+        "resetRestoredOriginals": true,
+        "repeatedExtentDriftPixels": 0,
+        "popupChecks": [
+          {
+            "viewport": {
+              "width": 1440,
+              "height": 1000
+            },
+            "publishedFields": 5,
+            "lastFieldReachable": true,
+            "naturalClose": true
+          },
+          {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "publishedFields": 5,
+            "lastFieldReachable": true,
+            "naturalClose": true
+          }
+        ],
+        "clearMapEmpty": true
+      },
+      {
+        "id": "nl-annual-operating-areas-live",
+        "viewFeatures": 23,
+        "fieldCount": 8,
+        "geometryTypes": [
+          "Polygon"
+        ],
+        "coordinateCount": 7373,
+        "ringCount": 23,
+        "nullValues": 22,
+        "sourceGeometryBytes": 278692,
+        "nativeGeometryAndAllFieldsExact": true,
+        "generalizationRequested": false,
+        "authorityPhoneHrefExact": true,
+        "authorityFaxDisplayed": true,
+        "areaFilterExcludedAll": true,
+        "resetRestoredOriginals": true,
+        "repeatedExtentDriftPixels": 0,
+        "popupChecks": [
+          {
+            "viewport": {
+              "width": 1440,
+              "height": 1000
+            },
+            "publishedFields": 8,
+            "lastFieldReachable": true,
+            "naturalClose": true
+          },
+          {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "publishedFields": 8,
+            "lastFieldReachable": true,
+            "naturalClose": true
+          }
+        ],
+        "clearMapEmpty": true
+      }
+    ],
+    "transport": {
+      "officialRequests": 10,
+      "officialResponseBytes": 396577,
+      "errors": []
+    },
+    "status": "passed",
+    "checks": [
+      "Both real official native/CORS viewport responses",
+      "All five/eight fields and rings exact",
+      "No geometry generalization",
+      "Source-wide phone and fax",
+      "Filter/reset/Clear",
+      "Repeated stable extent",
+      "Desktop and 390px full field disclosure and natural close"
+    ],
+    "finishedAt": "2026-10-26T00:07:48.407Z"
+  },
+  "relatedRecordsFollowUp": {
+    "captured": false,
+    "approvalInferred": false,
+    "firstExactJoins": [
+      "Commercial layer0 AOP_ID -> annual operating-area layer2 AOP_ID (published relationship0, preserve one-to-many fragments)",
+      "Annual operating-area layer2 OA_ID -> Operating Area table20 OA_ID (published relationship5)",
+      "Operating Area table20 FYOP_ID -> FYOP table13 FYOP_ID (published relationship16)"
+    ],
+    "remainingPublishedTables": [
+      {
+        "id": 13,
+        "name": "FYOP - Five Year Operating Plan"
+      },
+      {
+        "id": 14,
+        "name": "FYOP - Review Conditions"
+      },
+      {
+        "id": 15,
+        "name": "Operating Area - Amendment Conditions"
+      },
+      {
+        "id": 16,
+        "name": "Operating Area - Subarea Amendment Conditions"
+      },
+      {
+        "id": 17,
+        "name": "Operating Area - Review Conditions"
+      },
+      {
+        "id": 18,
+        "name": "Operating Area - Subarea Review Conditions"
+      },
+      {
+        "id": 19,
+        "name": "Operating Area - Amendment Table"
+      },
+      {
+        "id": 20,
+        "name": "Operating Area"
+      }
+    ],
+    "requirement": "Inspect each exact published relationship/schema and complete per-parent counts before bounded queryRelatedRecords or keyed joins; preserve every original public property, null, condition, proponent, amendment and date without fuzzy or unique-key assumptions. Keep unmatched and multiple child records visible. Review/assessment context is not issued permission."
+  }
+}

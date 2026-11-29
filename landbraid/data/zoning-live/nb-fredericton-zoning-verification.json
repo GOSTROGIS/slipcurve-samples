@@ -1,0 +1,98 @@
+{
+  "id": "nb-fredericton-zoning",
+  "endpoint": "https://services2.arcgis.com/iLWAxhpxafhOza2U/arcgis/rest/services/Zoning/FeatureServer/0",
+  "checkedAt": "2026-10-25T13:58:32.986246+00:00",
+  "sourceFeatureCount": 1201,
+  "verifiedPolygonCount": 1199,
+  "uniqueObjectIds": 1201,
+  "objectIdField": "OBJECTID",
+  "nativeSpatialReference": {
+    "wkid": 2036,
+    "latestWkid": 2953
+  },
+  "requestedOutputCRS": "EPSG:4326",
+  "geometryTypes": {
+    "Polygon": 1196,
+    "MultiPolygon": 3
+  },
+  "bounds": [
+    -66.7833836626248,
+    45.8714764448272,
+    -66.5510370442165,
+    46.027589794555
+  ],
+  "verticesChecked": 127113,
+  "responseBytesChecked": 5188380,
+  "missingGeometryCount": 2,
+  "sourceMissingGeometryRecords": [
+    {
+      "objectId": 8148,
+      "publishedAttributes": {
+        "OBJECTID": 8148,
+        "Key_": "MR-5",
+        "Zones": "Residential",
+        "Link": "https://www.fredericton.ca/media/file/bylawz5mr-5",
+        "LinkFr": "https://www.fredericton.ca/media/file/z-5-zoning-law-z-5-arrete-de-zonage-2",
+        "ZonesFr": "Résidentielle",
+        "GlobalID": "24e2d396-67a5-466a-b8fb-6ab2a73f8237",
+        "Shape__Area": null,
+        "Shape__Length": null
+      },
+      "geometry": null
+    },
+    {
+      "objectId": 14541,
+      "publishedAttributes": {
+        "OBJECTID": 14541,
+        "Key_": "R-1",
+        "Zones": "Residential",
+        "Link": "https://www.fredericton.ca/media/file/bylawz5r-1",
+        "LinkFr": "https://www.fredericton.ca/media/file/z-5-zoning-law-z-5-arrete-de-zonage-2",
+        "ZonesFr": "Résidentielle",
+        "GlobalID": "1395c2ef-89f8-4539-b768-51a65fee4cf4",
+        "Shape__Area": null,
+        "Shape__Length": null
+      },
+      "geometry": null
+    }
+  ],
+  "fieldNames": [
+    "OBJECTID",
+    "Key_",
+    "Zones",
+    "Link",
+    "LinkFr",
+    "ZonesFr",
+    "GlobalID",
+    "Shape__Area",
+    "Shape__Length"
+  ],
+  "nullOrEmptyAttributeCounts": {
+    "Shape__Area": 2,
+    "Shape__Length": 2
+  },
+  "examplePublishedAttributes": {
+    "OBJECTID": 8,
+    "Key_": "MR-2",
+    "Zones": "Residential",
+    "Link": "https://www.fredericton.ca/media/file/bylawz5mr-2",
+    "LinkFr": "https://www.fredericton.ca/media/file/z-5-zoning-law-z-5-arrete-de-zonage-2",
+    "ZonesFr": "Résidentielle",
+    "GlobalID": "d2c583de-9d6b-4976-95ba-6dd3bd8505e5",
+    "Shape__Area": 11270.96484375,
+    "Shape__Length": 755.8048471438923
+  },
+  "metadataSha256": "cbaefeb8d23f0cbc3e668c0828513923b93aea4788eb5c70fab875f11fa2d285",
+  "sortedObjectIdsSha256": "1a7652a0921d37727b0f3082332c1840cba4a1d481f1c5e00dcb8b67125ab4c2",
+  "batchResponseHashesSha256": "77dd1cf83ebece299f15bda98da3cac7743e773cff432ae62b51c94bf2a954a0",
+  "editingInfo": {
+    "lastEditDate": 1792892177432,
+    "schemaLastEditDate": 1791470031298,
+    "dataLastEditDate": 1791423357747
+  },
+  "responseHeaders": {
+    "Access-Control-Allow-Origin": "*",
+    "Last-Modified": "Sun, 25 Oct 2026 01:36:17 GMT"
+  },
+  "method": "All published IDs queried in batches of 100; exact inventory/count before and after; every returned polygon part/ring/vertex checked, no geometry rounding/simplification requested; full requested attributes retained. Only this compact report is saved, no polygon files."
+}

@@ -1,0 +1,1516 @@
+{
+  "checkedAt": "2026-10-25T17:41:10.666Z",
+  "sources": [
+    {
+      "id": "ab-medicinehat-primary-overhead-distribution-live",
+      "endpoint": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117",
+      "checkedAt": "2026-10-25T17:41:11.974Z",
+      "sourceUpdatedAt": null,
+      "fullInventoryCount": 21646,
+      "fullInventoryStable": true,
+      "fullInventorySha256": "2be4af24610c63725b8f47a1e85a013829f6cef8ae82c85acf18e08f62a5aac2",
+      "publisherFields": [
+        {
+          "name": "SHAPE",
+          "type": "esriFieldTypeGeometry",
+          "alias": "SHAPE",
+          "domain": null
+        },
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "BASE_OBJECTID",
+          "type": "esriFieldTypeInteger",
+          "alias": "BASE_OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "INSTALLATIONDATE",
+          "type": "esriFieldTypeDate",
+          "alias": "INSTALLATIONDATE",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "COMMENTS",
+          "type": "esriFieldTypeString",
+          "alias": "COMMENTS",
+          "length": 100,
+          "domain": null
+        },
+        {
+          "name": "FEEDERID",
+          "type": "esriFieldTypeString",
+          "alias": "FEEDERID",
+          "length": 25,
+          "domain": null
+        },
+        {
+          "name": "SUBTYPECD",
+          "type": "esriFieldTypeInteger",
+          "alias": "SUBTYPECD",
+          "domain": null
+        },
+        {
+          "name": "COMPATIBLEUNITID",
+          "type": "esriFieldTypeString",
+          "alias": "COMPATIBLEUNITID",
+          "length": 5,
+          "domain": null
+        },
+        {
+          "name": "PHASEDESIGNATION",
+          "type": "esriFieldTypeInteger",
+          "alias": "PHASEDESIGNATION",
+          "domain": null
+        },
+        {
+          "name": "OPERATINGVOLTAGE",
+          "type": "esriFieldTypeInteger",
+          "alias": "OPERATINGVOLTAGE",
+          "domain": null
+        },
+        {
+          "name": "ISFEEDERTRUNK",
+          "type": "esriFieldTypeString",
+          "alias": "ISFEEDERTRUNK",
+          "length": 5,
+          "domain": null
+        },
+        {
+          "name": "PHASECONFIGURATION",
+          "type": "esriFieldTypeString",
+          "alias": "PHASECONFIGURATION",
+          "length": 5,
+          "domain": null
+        },
+        {
+          "name": "FEATURE_STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "FEATURE_STATUS",
+          "length": 10,
+          "domain": null
+        },
+        {
+          "name": "TREETRIMLEVEL",
+          "type": "esriFieldTypeInteger",
+          "alias": "TREETRIMLEVEL",
+          "domain": null
+        },
+        {
+          "name": "TREETRIMDATE",
+          "type": "esriFieldTypeDate",
+          "alias": "TREETRIMDATE",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "ASSETID",
+          "type": "esriFieldTypeString",
+          "alias": "ASSETID",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "CONDUCTOR_LENGTH",
+          "type": "esriFieldTypeDouble",
+          "alias": "CONDUCTOR_LENGTH",
+          "domain": null
+        },
+        {
+          "name": "CURRENTUNPLANNEDOUTAGE",
+          "type": "esriFieldTypeInteger",
+          "alias": "CURRENTUNPLANNEDOUTAGE",
+          "domain": null
+        },
+        {
+          "name": "CONDUCTORINSTALLATIONDATE",
+          "type": "esriFieldTypeDate",
+          "alias": "CONDUCTORINSTALLATIONDATE",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "COMMENTS2",
+          "type": "esriFieldTypeString",
+          "alias": "COMMENTS2",
+          "length": 100,
+          "domain": null
+        },
+        {
+          "name": "PHASEDESIGNATION2",
+          "type": "esriFieldTypeInteger",
+          "alias": "PHASEDESIGNATION2",
+          "domain": null
+        },
+        {
+          "name": "COMPATIBLEUNITID2",
+          "type": "esriFieldTypeString",
+          "alias": "COMPATIBLEUNITID2",
+          "length": 5,
+          "domain": null
+        },
+        {
+          "name": "OHPRIMARYLINEOBJECTID",
+          "type": "esriFieldTypeInteger",
+          "alias": "OHPRIMARYLINEOBJECTID",
+          "domain": null
+        },
+        {
+          "name": "SHAPE.LEN",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE.LEN",
+          "domain": null
+        }
+      ],
+      "allPublishedFields": [
+        "OBJECTID",
+        "BASE_OBJECTID",
+        "INSTALLATIONDATE",
+        "COMMENTS",
+        "FEEDERID",
+        "SUBTYPECD",
+        "COMPATIBLEUNITID",
+        "PHASEDESIGNATION",
+        "OPERATINGVOLTAGE",
+        "ISFEEDERTRUNK",
+        "PHASECONFIGURATION",
+        "FEATURE_STATUS",
+        "TREETRIMLEVEL",
+        "TREETRIMDATE",
+        "ASSETID",
+        "CONDUCTOR_LENGTH",
+        "CURRENTUNPLANNEDOUTAGE",
+        "CONDUCTORINSTALLATIONDATE",
+        "COMMENTS2",
+        "PHASEDESIGNATION2",
+        "COMPATIBLEUNITID2",
+        "OHPRIMARYLINEOBJECTID",
+        "SHAPE.LEN"
+      ],
+      "publishedCRS": {
+        "wkid": 3779,
+        "latestWkid": 3779
+      },
+      "outputCRS": "EPSG:4326",
+      "coordinateOperation": "Publisher outSR=4326 reprojection; no precision reduction, simplification, buffering or geometry inference",
+      "fieldDomains": {},
+      "geometryType": "esriGeometryPolyline",
+      "geometryTypes": [
+        "LineString"
+      ],
+      "validatedScope": "Complete bounded selected-area ID inventory",
+      "bounds": {
+        "west": -110.69,
+        "south": 50.03,
+        "east": -110.68,
+        "north": 50.04
+      },
+      "validatedFeatureCount": 629,
+      "missingGeometry": 0,
+      "allRequestedFieldsRetained": true,
+      "statusValues": [
+        "Existing"
+      ],
+      "baseObjectIdCount": 267,
+      "publicFreeTextReview": {
+        "nonemptyCount": 0,
+        "containsEmail": false,
+        "containsPhoneLike": false,
+        "scope": "Bounded selected-area comments only; full-source free text is not reviewed"
+      },
+      "totalBytes": 727359,
+      "receipts": [
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117?f=json",
+          "bytes": 5056,
+          "sha256": "774e50a85d995aca20aed7bf40280c5f3f3b74e34062ec86a7b5a2083feff98a",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 15,
+          "sha256": "e39b700fbf966640c3bfe3cabd04d204a1f296bc8dc293bfa2a68f0f6875c36b",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 118816,
+          "sha256": "d862d6ffa71e6f2c4a1d3b13c31c63a575c2e8d4cef846a3e34082047da01d16",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117?f=json",
+          "bytes": 5056,
+          "sha256": "774e50a85d995aca20aed7bf40280c5f3f3b74e34062ec86a7b5a2083feff98a",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-110.69%2C50.03%2C-110.68%2C50.04&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 3463,
+          "sha256": "72bc4c138c278d0949dc0f8deff047e1454154ae78b1d84b363e8ff861b9ea69",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=geojson&objectIds=62%2C63%2C64%2C176%2C180%2C181%2C182%2C301%2C302%2C303%2C350%2C462%2C463%2C464%2C506%2C507%2C508%2C576%2C588%2C589%2C590%2C661%2C662%2C663%2C694%2C695%2C696%2C763%2C767%2C1062%2C1063%2C1064%2C1143%2C1151%2C1152%2C1153%2C1208%2C1219%2C1254%2C1267%2C1268%2C1269%2C1290%2C1291%2C1292%2C1381%2C1382%2C1383%2C1495%2C1591%2C1592%2C1593%2C1758%2C1759%2C1760%2C1825%2C1826%2C1827%2C1854%2C1855%2C1856%2C1861%2C1862%2C1863%2C1901%2C2257%2C2264%2C2265%2C2266%2C2299%2C2300%2C2301%2C2314%2C2315%2C2316%2C2362%2C2363%2C2364%2C2368%2C2369%2C2370%2C2382%2C2383%2C2384%2C2425%2C2630%2C2631%2C2632%2C2681%2C2682%2C2683%2C2872%2C2946%2C2947%2C2948%2C2965%2C3134%2C3234%2C3235%2C3236&where=1%3D1&outFields=OBJECTID%2CBASE_OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2CPHASEDESIGNATION%2COPERATINGVOLTAGE%2CISFEEDERTRUNK%2CPHASECONFIGURATION%2CFEATURE_STATUS%2CTREETRIMLEVEL%2CTREETRIMDATE%2CASSETID%2CCONDUCTOR_LENGTH%2CCURRENTUNPLANNEDOUTAGE%2CCONDUCTORINSTALLATIONDATE%2CCOMMENTS2%2CPHASEDESIGNATION2%2CCOMPATIBLEUNITID2%2COHPRIMARYLINEOBJECTID%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 74064,
+          "sha256": "31546a1234f1c13f7789fbb1c453b8c9af6e0b800d69c42478602fa0e9577d08",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=geojson&objectIds=3475%2C3476%2C3477%2C3481%2C3526%2C3527%2C3528%2C3609%2C3610%2C3611%2C3656%2C3709%2C3710%2C3711%2C3733%2C3734%2C3735%2C3755%2C3756%2C3757%2C3872%2C3873%2C3874%2C3992%2C4153%2C4170%2C4178%2C4179%2C4180%2C4297%2C4298%2C4299%2C4324%2C4325%2C4326%2C4349%2C4350%2C4351%2C4391%2C4412%2C4413%2C4414%2C4518%2C4519%2C4520%2C4528%2C4529%2C4530%2C4630%2C4631%2C4632%2C4651%2C4723%2C4724%2C4725%2C4775%2C4889%2C4890%2C4891%2C4892%2C4894%2C4899%2C4900%2C4901%2C5129%2C5134%2C5135%2C5136%2C5176%2C5177%2C5178%2C5196%2C5197%2C5198%2C5313%2C5314%2C5315%2C5326%2C5327%2C5328%2C5332%2C5333%2C5334%2C5379%2C5380%2C5381%2C5471%2C5472%2C5473%2C5497%2C5498%2C5499%2C5540%2C5937%2C5938%2C5939%2C5980%2C5981%2C5982%2C6069&where=1%3D1&outFields=OBJECTID%2CBASE_OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2CPHASEDESIGNATION%2COPERATINGVOLTAGE%2CISFEEDERTRUNK%2CPHASECONFIGURATION%2CFEATURE_STATUS%2CTREETRIMLEVEL%2CTREETRIMDATE%2CASSETID%2CCONDUCTOR_LENGTH%2CCURRENTUNPLANNEDOUTAGE%2CCONDUCTORINSTALLATIONDATE%2CCOMMENTS2%2CPHASEDESIGNATION2%2CCOMPATIBLEUNITID2%2COHPRIMARYLINEOBJECTID%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 74194,
+          "sha256": "d18fc280a4d9aa982c59ed5f9ce751850660b7c1983419107a79c7fa2d360337",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=geojson&objectIds=6070%2C6071%2C6073%2C6074%2C6075%2C6152%2C6153%2C6154%2C6360%2C6361%2C6362%2C6603%2C6613%2C6614%2C6615%2C6622%2C6623%2C6624%2C6635%2C6636%2C6637%2C6644%2C6645%2C6646%2C6781%2C6782%2C6783%2C6822%2C6823%2C6824%2C6892%2C6893%2C6894%2C7000%2C7001%2C7002%2C7332%2C7333%2C7334%2C7432%2C7640%2C7641%2C7642%2C7735%2C7736%2C7737%2C7762%2C7763%2C7764%2C7787%2C7788%2C7789%2C7804%2C7830%2C7831%2C7832%2C7833%2C7834%2C7835%2C7903%2C7904%2C7905%2C8030%2C8031%2C8032%2C8164%2C8197%2C8198%2C8199%2C8214%2C8221%2C8222%2C8223%2C8444%2C8445%2C8446%2C8492%2C8493%2C8494%2C8523%2C8524%2C8525%2C8609%2C8639%2C8640%2C8641%2C8662%2C8663%2C8664%2C8740%2C8741%2C8742%2C8779%2C8780%2C8781%2C9024%2C9025%2C9026%2C9132%2C9133&where=1%3D1&outFields=OBJECTID%2CBASE_OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2CPHASEDESIGNATION%2COPERATINGVOLTAGE%2CISFEEDERTRUNK%2CPHASECONFIGURATION%2CFEATURE_STATUS%2CTREETRIMLEVEL%2CTREETRIMDATE%2CASSETID%2CCONDUCTOR_LENGTH%2CCURRENTUNPLANNEDOUTAGE%2CCONDUCTORINSTALLATIONDATE%2CCOMMENTS2%2CPHASEDESIGNATION2%2CCOMPATIBLEUNITID2%2COHPRIMARYLINEOBJECTID%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 74310,
+          "sha256": "f4ff63a36d770dd82389c14f00ef8313142a2ba4d3f44b0cf137b4538069b46f",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=geojson&objectIds=9134%2C9252%2C9256%2C9377%2C9378%2C9379%2C9445%2C9446%2C9447%2C9563%2C9564%2C9565%2C9702%2C9703%2C9704%2C9711%2C9721%2C9722%2C9723%2C9769%2C9770%2C9771%2C9829%2C9830%2C9831%2C10019%2C10020%2C10021%2C10150%2C10377%2C10378%2C10379%2C10555%2C11036%2C11037%2C11038%2C11052%2C11053%2C11054%2C11295%2C11325%2C11326%2C11327%2C11367%2C11368%2C11369%2C11390%2C11492%2C11493%2C11494%2C11796%2C12131%2C12278%2C12279%2C12280%2C12313%2C12314%2C12315%2C12361%2C12362%2C12363%2C12417%2C12612%2C12613%2C12614%2C12946%2C12947%2C12948%2C12949%2C13026%2C13051%2C13052%2C13053%2C13073%2C13074%2C13075%2C13084%2C13085%2C13086%2C13146%2C13147%2C13148%2C13194%2C13195%2C13196%2C13298%2C13299%2C13300%2C13407%2C13408%2C13409%2C13452%2C13491%2C13492%2C13493%2C13504%2C13514%2C13515%2C13516%2C13668&where=1%3D1&outFields=OBJECTID%2CBASE_OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2CPHASEDESIGNATION%2COPERATINGVOLTAGE%2CISFEEDERTRUNK%2CPHASECONFIGURATION%2CFEATURE_STATUS%2CTREETRIMLEVEL%2CTREETRIMDATE%2CASSETID%2CCONDUCTOR_LENGTH%2CCURRENTUNPLANNEDOUTAGE%2CCONDUCTORINSTALLATIONDATE%2CCOMMENTS2%2CPHASEDESIGNATION2%2CCOMPATIBLEUNITID2%2COHPRIMARYLINEOBJECTID%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 74475,
+          "sha256": "15024fc7d3cdf876a32a41668b3d3003eb192d88bd50e9d423331ad96efb8762",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=geojson&objectIds=13669%2C13670%2C13689%2C13690%2C13691%2C13779%2C13780%2C13781%2C13897%2C13959%2C13960%2C13961%2C14006%2C14007%2C14008%2C14048%2C14049%2C14050%2C14117%2C14118%2C14119%2C14302%2C14303%2C14304%2C14316%2C14317%2C14318%2C14338%2C14339%2C14340%2C14459%2C14571%2C14686%2C14687%2C14688%2C14689%2C14690%2C14691%2C14716%2C14717%2C14718%2C14739%2C14740%2C14741%2C14845%2C14846%2C14847%2C14881%2C14882%2C14883%2C14986%2C14987%2C14988%2C15008%2C15009%2C15010%2C15038%2C15041%2C15042%2C15043%2C15083%2C15084%2C15085%2C15114%2C15202%2C15203%2C15204%2C15529%2C15530%2C15531%2C15556%2C15557%2C15558%2C15767%2C15768%2C15769%2C15855%2C15856%2C15857%2C16007%2C16183%2C16184%2C16185%2C16336%2C16423%2C16424%2C16425%2C16503%2C16607%2C16651%2C16652%2C16653%2C16794%2C16795%2C16796%2C16856%2C16889%2C16955%2C16956%2C16957&where=1%3D1&outFields=OBJECTID%2CBASE_OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2CPHASEDESIGNATION%2COPERATINGVOLTAGE%2CISFEEDERTRUNK%2CPHASECONFIGURATION%2CFEATURE_STATUS%2CTREETRIMLEVEL%2CTREETRIMDATE%2CASSETID%2CCONDUCTOR_LENGTH%2CCURRENTUNPLANNEDOUTAGE%2CCONDUCTORINSTALLATIONDATE%2CCOMMENTS2%2CPHASEDESIGNATION2%2CCOMPATIBLEUNITID2%2COHPRIMARYLINEOBJECTID%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 74622,
+          "sha256": "ebd6b67aa706475480120f0559c65aa1c34b7a2eb7966cc60ee369effa5e3e40",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=geojson&objectIds=17017%2C17018%2C17019%2C17044%2C17045%2C17046%2C17067%2C17068%2C17069%2C17159%2C17160%2C17161%2C17169%2C17170%2C17171%2C17216%2C17217%2C17218%2C17376%2C17377%2C17378%2C17382%2C17415%2C17416%2C17417%2C17532%2C17533%2C17534%2C17539%2C17540%2C17541%2C17607%2C17608%2C17609%2C17733%2C17794%2C17795%2C17796%2C17940%2C18098%2C18099%2C18100%2C18281%2C18282%2C18283%2C18291%2C18467%2C18596%2C18597%2C18598%2C18609%2C18610%2C18611%2C18637%2C18638%2C18639%2C18643%2C18644%2C18645%2C18649%2C18650%2C18651%2C18837%2C18838%2C18839%2C18882%2C18933%2C18934%2C18935%2C19026%2C19049%2C19050%2C19051%2C19055%2C19056%2C19057%2C19397%2C19469%2C19470%2C19471%2C19493%2C19494%2C19495%2C19511%2C19600%2C19601%2C19602%2C19702%2C19722%2C19723%2C19724%2C19746%2C19755%2C19756%2C19757%2C19901%2C19902%2C19903%2C19905%2C19906&where=1%3D1&outFields=OBJECTID%2CBASE_OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2CPHASEDESIGNATION%2COPERATINGVOLTAGE%2CISFEEDERTRUNK%2CPHASECONFIGURATION%2CFEATURE_STATUS%2CTREETRIMLEVEL%2CTREETRIMDATE%2CASSETID%2CCONDUCTOR_LENGTH%2CCURRENTUNPLANNEDOUTAGE%2CCONDUCTORINSTALLATIONDATE%2CCOMMENTS2%2CPHASEDESIGNATION2%2CCOMPATIBLEUNITID2%2COHPRIMARYLINEOBJECTID%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 74332,
+          "sha256": "e925236dc45d1d907d72958421063b8933f69c0dfabee0c00b16ba20e5db9a14",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=geojson&objectIds=19907%2C19940%2C19941%2C19942%2C20131%2C20132%2C20133%2C20221%2C20222%2C20223%2C20356%2C20357%2C20358%2C21169%2C21170%2C21171%2C21172%2C21173%2C21174%2C21175%2C21176%2C21177%2C21178%2C21179%2C21454%2C21495%2C21496%2C21497%2C21498&where=1%3D1&outFields=OBJECTID%2CBASE_OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2CPHASEDESIGNATION%2COPERATINGVOLTAGE%2CISFEEDERTRUNK%2CPHASECONFIGURATION%2CFEATURE_STATUS%2CTREETRIMLEVEL%2CTREETRIMDATE%2CASSETID%2CCONDUCTOR_LENGTH%2CCURRENTUNPLANNEDOUTAGE%2CCONDUCTORINSTALLATIONDATE%2CCOMMENTS2%2CPHASEDESIGNATION2%2CCOMPATIBLEUNITID2%2COHPRIMARYLINEOBJECTID%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 21621,
+          "sha256": "852fe29939bd49c9bff2cd154b5e3eba1da425666ea049529f51bf26b5d3808a",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-110.69%2C50.03%2C-110.68%2C50.04&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 3463,
+          "sha256": "72bc4c138c278d0949dc0f8deff047e1454154ae78b1d84b363e8ff861b9ea69",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117?f=json",
+          "bytes": 5056,
+          "sha256": "774e50a85d995aca20aed7bf40280c5f3f3b74e34062ec86a7b5a2083feff98a",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/117/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 118816,
+          "sha256": "d862d6ffa71e6f2c4a1d3b13c31c63a575c2e8d4cef846a3e34082047da01d16",
+          "cors": "https://gostrogis.github.io"
+        }
+      ]
+    },
+    {
+      "id": "ab-medicinehat-secondary-overhead-distribution-live",
+      "endpoint": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127",
+      "checkedAt": "2026-10-25T17:41:17.267Z",
+      "sourceUpdatedAt": null,
+      "fullInventoryCount": 15878,
+      "fullInventoryStable": true,
+      "fullInventorySha256": "b015ff25c278d8bf57d937d7face99fb57317f591288d8c263e44aee4c85ac2f",
+      "publisherFields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "ObjectID",
+          "domain": null
+        },
+        {
+          "name": "INSTALLATIONDATE",
+          "type": "esriFieldTypeDate",
+          "alias": "INSTALLATIONDATE",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "COMMENTS",
+          "type": "esriFieldTypeString",
+          "alias": "COMMENTS",
+          "length": 100,
+          "domain": null
+        },
+        {
+          "name": "FEEDERID",
+          "type": "esriFieldTypeString",
+          "alias": "FeederID",
+          "length": 25,
+          "domain": null
+        },
+        {
+          "name": "SUBTYPECD",
+          "type": "esriFieldTypeInteger",
+          "alias": "SubtypeCode",
+          "domain": null
+        },
+        {
+          "name": "COMPATIBLEUNITID",
+          "type": "esriFieldTypeString",
+          "alias": "COMPATIBLEUNITID",
+          "length": 5,
+          "domain": {
+            "type": "codedValue",
+            "name": "Secondary Wire Material",
+            "description": "SecondaryOHLine FC",
+            "codedValues": [
+              {
+                "name": "Cable/Wire #2 AL TPX 600V",
+                "code": "68"
+              },
+              {
+                "name": "Cable/Wire #14 CU - 4 Conductor",
+                "code": "494"
+              },
+              {
+                "name": "Cable/Wire #14 CU - 8 Conductor",
+                "code": "495"
+              },
+              {
+                "name": "Cable/Wire #14 CU - 9 Conductor",
+                "code": "496"
+              },
+              {
+                "name": "Cable/Wire #2 AL QPX 600V",
+                "code": "69"
+              },
+              {
+                "name": "Cable/Wire #4 AL DUPLEX",
+                "code": "469"
+              },
+              {
+                "name": "Cable/Wire #4 AL TPX 600V",
+                "code": "93"
+              },
+              {
+                "name": "Cable/Wire #6 AL TPX 600V",
+                "code": "95"
+              },
+              {
+                "name": "Cable/Wire #6 DUPLEX",
+                "code": "429"
+              },
+              {
+                "name": "Cable/Wire 1/0 AL QPX",
+                "code": "390"
+              },
+              {
+                "name": "Cable/Wire 2/0 AL QPX 600V",
+                "code": "73"
+              },
+              {
+                "name": "Cable/Wire 2/0 AL TPX 600V",
+                "code": "72"
+              },
+              {
+                "name": "Cable/Wire 336 AL QPX 600V",
+                "code": "96"
+              },
+              {
+                "name": "Cable/Wire 336 QPX",
+                "code": "392"
+              },
+              {
+                "name": "Cable/Wire #14 CU - 12 Conductor",
+                "code": "497"
+              },
+              {
+                "name": "Cable/Wire #4 AL QPX 600V",
+                "code": "532"
+              },
+              {
+                "name": "Cable/Wire #12 CU",
+                "code": "922"
+              },
+              {
+                "name": "Unknown Cable/Wire",
+                "code": "1270"
+              },
+              {
+                "name": "No Neutral",
+                "code": "1291"
+              },
+              {
+                "name": "Cable/Wire Customer Owned",
+                "code": "500"
+              },
+              {
+                "name": "Cable/Wire #10 CU",
+                "code": "373"
+              },
+              {
+                "name": "Cable/Wire 4/0 AL QPX 600V",
+                "code": "391"
+              },
+              {
+                "name": "Cable/Wire 1/0 AL TPX 600V",
+                "code": "425"
+              },
+              {
+                "name": "Cable/Wire 4/0 AL TPX 600V",
+                "code": "442"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate"
+          }
+        },
+        {
+          "name": "OPERATINGVOLTAGE",
+          "type": "esriFieldTypeInteger",
+          "alias": "OperatingVoltage",
+          "domain": {
+            "type": "codedValue",
+            "name": "Master Voltage Code",
+            "description": "CMH voltges",
+            "codedValues": [
+              {
+                "name": "120V",
+                "code": 10
+              },
+              {
+                "name": "120/208V",
+                "code": 20
+              },
+              {
+                "name": "120/240V",
+                "code": 22
+              },
+              {
+                "name": "208V",
+                "code": 25
+              },
+              {
+                "name": "240V/480V",
+                "code": 40
+              },
+              {
+                "name": "240V",
+                "code": 45
+              },
+              {
+                "name": "277/480V",
+                "code": 50
+              },
+              {
+                "name": "347V",
+                "code": 55
+              },
+              {
+                "name": "347/600V",
+                "code": 60
+              },
+              {
+                "name": "480V",
+                "code": 65
+              },
+              {
+                "name": "600V",
+                "code": 70
+              },
+              {
+                "name": "8kV",
+                "code": 190
+              },
+              {
+                "name": "13.8/7.9kV",
+                "code": 240
+              },
+              {
+                "name": "13.8kV",
+                "code": 250
+              },
+              {
+                "name": "13.8kV Delta",
+                "code": 260
+              },
+              {
+                "name": "13.8kV Grounded Y",
+                "code": 270
+              },
+              {
+                "name": "15kV",
+                "code": 300
+              },
+              {
+                "name": "69kV",
+                "code": 440
+              },
+              {
+                "name": "138kV",
+                "code": 1237
+              },
+              {
+                "name": "0kV",
+                "code": 1267
+              },
+              {
+                "name": "145kV",
+                "code": 1450
+              },
+              {
+                "name": "80.5kV",
+                "code": 1451
+              },
+              {
+                "name": "12kV",
+                "code": 1452
+              },
+              {
+                "name": "125V DC",
+                "code": 1453
+              },
+              {
+                "name": "225V",
+                "code": 1454
+              },
+              {
+                "name": "72.5kV",
+                "code": 1455
+              },
+              {
+                "name": "150kV",
+                "code": 1456
+              },
+              {
+                "name": "40.25kV",
+                "code": 1457
+              },
+              {
+                "name": "72kV",
+                "code": 1458
+              },
+              {
+                "name": "76kV",
+                "code": 1459
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate"
+          }
+        },
+        {
+          "name": "PHASEDESIGNATION",
+          "type": "esriFieldTypeInteger",
+          "alias": "PhaseDesignation",
+          "domain": {
+            "type": "codedValue",
+            "name": "Phase Designation",
+            "description": "PhaseDesignation Field",
+            "codedValues": [
+              {
+                "name": "R",
+                "code": 4
+              },
+              {
+                "name": "Y",
+                "code": 2
+              },
+              {
+                "name": "B",
+                "code": 1
+              },
+              {
+                "name": "RY",
+                "code": 6
+              },
+              {
+                "name": "RB",
+                "code": 5
+              },
+              {
+                "name": "YB",
+                "code": 3
+              },
+              {
+                "name": "RYB",
+                "code": 7
+              },
+              {
+                "name": "UNKNOWN",
+                "code": 8
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate"
+          }
+        },
+        {
+          "name": "ENABLED",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Enabled",
+          "domain": {
+            "type": "codedValue",
+            "name": "EnabledDomain",
+            "description": "Geometric Network FC's",
+            "codedValues": [
+              {
+                "name": "False",
+                "code": 0
+              },
+              {
+                "name": "True",
+                "code": 1
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate"
+          }
+        },
+        {
+          "name": "FEATURE_STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "FEATURE_STATUS",
+          "length": 20,
+          "domain": {
+            "type": "codedValue",
+            "name": "Feature Status Domain",
+            "description": "Status of Feature",
+            "codedValues": [
+              {
+                "name": "Existing Feature",
+                "code": "Existing"
+              },
+              {
+                "name": "New Feature",
+                "code": "New"
+              },
+              {
+                "name": "Proposed Feature",
+                "code": "Proposed"
+              },
+              {
+                "name": "Abandoned Feature",
+                "code": "Abandoned"
+              },
+              {
+                "name": "Customer Owned",
+                "code": "CustOwnd"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "STREETLIGHT_FACILITY",
+          "type": "esriFieldTypeString",
+          "alias": "STREETLIGHT_FACILITY",
+          "length": 50,
+          "domain": {
+            "type": "codedValue",
+            "name": "Streetlight Facility",
+            "description": "Who the light is billed to",
+            "codedValues": [
+              {
+                "name": "Streetlights-rental lights",
+                "code": "STLT-REN"
+              },
+              {
+                "name": "Lights - Other",
+                "code": "LT-OTHER"
+              },
+              {
+                "name": "Streetlights-in Medicine Hat (529760)",
+                "code": "STLT-MED"
+              },
+              {
+                "name": "Streetlights-in Redcliff (527719)",
+                "code": "STLT-RED"
+              },
+              {
+                "name": "Streetlights-along No.1 Highway (522089)",
+                "code": "STLT-1"
+              },
+              {
+                "name": "Streetlights-along No.3 Highway (522089)",
+                "code": "STLT-3"
+              },
+              {
+                "name": "Streetlights-along No.1 Highway not in Med Hat (522089)",
+                "code": "STLT-ALT"
+              },
+              {
+                "name": "Streetlights-along No.41A Highway (529761)",
+                "code": "STLT-41A"
+              },
+              {
+                "name": "Streetlights-in Dunmore (529207)",
+                "code": "STLT-DM"
+              },
+              {
+                "name": "Streetlights-in Veinerville (530856)",
+                "code": "STLT-VV"
+              },
+              {
+                "name": "Streetlights-in Desert Blume (530857)",
+                "code": "STLT-DB"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate"
+          }
+        },
+        {
+          "name": "REPLACED_DATE_MM_DD_YYYY",
+          "type": "esriFieldTypeDate",
+          "alias": "REPLACED_DATE_MM_DD_YYYY",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "CONTROL_CABLE",
+          "type": "esriFieldTypeString",
+          "alias": "Control Cable",
+          "length": 50,
+          "domain": {
+            "type": "codedValue",
+            "name": "Yes No Indicator Numeric",
+            "description": "Used Everywhere (text:0,1)",
+            "codedValues": [
+              {
+                "name": "No",
+                "code": "0"
+              },
+              {
+                "name": "Yes",
+                "code": "1"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate"
+          }
+        },
+        {
+          "name": "ASSETID",
+          "type": "esriFieldTypeString",
+          "alias": "ASSETID",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "STLTRELAYPOWER",
+          "type": "esriFieldTypeInteger",
+          "alias": "StLt Relay Powered",
+          "domain": {
+            "type": "codedValue",
+            "name": "Yes No Numeric Indicator",
+            "description": "Used Everywhere (Int:0,1)",
+            "codedValues": [
+              {
+                "name": "No",
+                "code": 0
+              },
+              {
+                "name": "Yes",
+                "code": 1
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "SHAPE",
+          "type": "esriFieldTypeGeometry",
+          "alias": "Shape",
+          "domain": null
+        },
+        {
+          "name": "TREETRIMLEVEL",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "TreeTrimLevel",
+          "domain": {
+            "type": "codedValue",
+            "name": "TreeTrimLevel",
+            "description": "Primary OH Line and T_OverheadLine FC",
+            "codedValues": [
+              {
+                "name": "No Cutting",
+                "code": 0
+              },
+              {
+                "name": "Light Cut",
+                "code": 1
+              },
+              {
+                "name": "Medium Cut",
+                "code": 2
+              },
+              {
+                "name": "Heavy Cut",
+                "code": 3
+              },
+              {
+                "name": "Tree Removed",
+                "code": 9
+              },
+              {
+                "name": "Patrol Required",
+                "code": 7
+              },
+              {
+                "name": "Trimming Required",
+                "code": 11
+              },
+              {
+                "name": "Trimming Required (Elm)",
+                "code": 12
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate"
+          }
+        },
+        {
+          "name": "TREETRIMDATE",
+          "type": "esriFieldTypeDate",
+          "alias": "TreeTrimDate",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "SHAPE.LEN",
+          "type": "esriFieldTypeDouble",
+          "alias": "SHAPE.LEN",
+          "domain": null
+        }
+      ],
+      "allPublishedFields": [
+        "OBJECTID",
+        "INSTALLATIONDATE",
+        "COMMENTS",
+        "FEEDERID",
+        "SUBTYPECD",
+        "COMPATIBLEUNITID",
+        "OPERATINGVOLTAGE",
+        "PHASEDESIGNATION",
+        "ENABLED",
+        "FEATURE_STATUS",
+        "STREETLIGHT_FACILITY",
+        "REPLACED_DATE_MM_DD_YYYY",
+        "CONTROL_CABLE",
+        "ASSETID",
+        "STLTRELAYPOWER",
+        "TREETRIMLEVEL",
+        "TREETRIMDATE",
+        "SHAPE.LEN"
+      ],
+      "publishedCRS": {
+        "wkid": 3779,
+        "latestWkid": 3779
+      },
+      "outputCRS": "EPSG:4326",
+      "coordinateOperation": "Publisher outSR=4326 reprojection; no precision reduction, simplification, buffering or geometry inference",
+      "fieldDomains": {
+        "COMPATIBLEUNITID": {
+          "codedValues": [
+            {
+              "name": "Cable/Wire #2 AL TPX 600V",
+              "code": "68"
+            },
+            {
+              "name": "Cable/Wire #14 CU - 4 Conductor",
+              "code": "494"
+            },
+            {
+              "name": "Cable/Wire #14 CU - 8 Conductor",
+              "code": "495"
+            },
+            {
+              "name": "Cable/Wire #14 CU - 9 Conductor",
+              "code": "496"
+            },
+            {
+              "name": "Cable/Wire #2 AL QPX 600V",
+              "code": "69"
+            },
+            {
+              "name": "Cable/Wire #4 AL DUPLEX",
+              "code": "469"
+            },
+            {
+              "name": "Cable/Wire #4 AL TPX 600V",
+              "code": "93"
+            },
+            {
+              "name": "Cable/Wire #6 AL TPX 600V",
+              "code": "95"
+            },
+            {
+              "name": "Cable/Wire #6 DUPLEX",
+              "code": "429"
+            },
+            {
+              "name": "Cable/Wire 1/0 AL QPX",
+              "code": "390"
+            },
+            {
+              "name": "Cable/Wire 2/0 AL QPX 600V",
+              "code": "73"
+            },
+            {
+              "name": "Cable/Wire 2/0 AL TPX 600V",
+              "code": "72"
+            },
+            {
+              "name": "Cable/Wire 336 AL QPX 600V",
+              "code": "96"
+            },
+            {
+              "name": "Cable/Wire 336 QPX",
+              "code": "392"
+            },
+            {
+              "name": "Cable/Wire #14 CU - 12 Conductor",
+              "code": "497"
+            },
+            {
+              "name": "Cable/Wire #4 AL QPX 600V",
+              "code": "532"
+            },
+            {
+              "name": "Cable/Wire #12 CU",
+              "code": "922"
+            },
+            {
+              "name": "Unknown Cable/Wire",
+              "code": "1270"
+            },
+            {
+              "name": "No Neutral",
+              "code": "1291"
+            },
+            {
+              "name": "Cable/Wire Customer Owned",
+              "code": "500"
+            },
+            {
+              "name": "Cable/Wire #10 CU",
+              "code": "373"
+            },
+            {
+              "name": "Cable/Wire 4/0 AL QPX 600V",
+              "code": "391"
+            },
+            {
+              "name": "Cable/Wire 1/0 AL TPX 600V",
+              "code": "425"
+            },
+            {
+              "name": "Cable/Wire 4/0 AL TPX 600V",
+              "code": "442"
+            }
+          ]
+        },
+        "OPERATINGVOLTAGE": {
+          "codedValues": [
+            {
+              "name": "120V",
+              "code": 10
+            },
+            {
+              "name": "120/208V",
+              "code": 20
+            },
+            {
+              "name": "120/240V",
+              "code": 22
+            },
+            {
+              "name": "208V",
+              "code": 25
+            },
+            {
+              "name": "240V/480V",
+              "code": 40
+            },
+            {
+              "name": "240V",
+              "code": 45
+            },
+            {
+              "name": "277/480V",
+              "code": 50
+            },
+            {
+              "name": "347V",
+              "code": 55
+            },
+            {
+              "name": "347/600V",
+              "code": 60
+            },
+            {
+              "name": "480V",
+              "code": 65
+            },
+            {
+              "name": "600V",
+              "code": 70
+            },
+            {
+              "name": "8kV",
+              "code": 190
+            },
+            {
+              "name": "13.8/7.9kV",
+              "code": 240
+            },
+            {
+              "name": "13.8kV",
+              "code": 250
+            },
+            {
+              "name": "13.8kV Delta",
+              "code": 260
+            },
+            {
+              "name": "13.8kV Grounded Y",
+              "code": 270
+            },
+            {
+              "name": "15kV",
+              "code": 300
+            },
+            {
+              "name": "69kV",
+              "code": 440
+            },
+            {
+              "name": "138kV",
+              "code": 1237
+            },
+            {
+              "name": "0kV",
+              "code": 1267
+            },
+            {
+              "name": "145kV",
+              "code": 1450
+            },
+            {
+              "name": "80.5kV",
+              "code": 1451
+            },
+            {
+              "name": "12kV",
+              "code": 1452
+            },
+            {
+              "name": "125V DC",
+              "code": 1453
+            },
+            {
+              "name": "225V",
+              "code": 1454
+            },
+            {
+              "name": "72.5kV",
+              "code": 1455
+            },
+            {
+              "name": "150kV",
+              "code": 1456
+            },
+            {
+              "name": "40.25kV",
+              "code": 1457
+            },
+            {
+              "name": "72kV",
+              "code": 1458
+            },
+            {
+              "name": "76kV",
+              "code": 1459
+            }
+          ]
+        },
+        "PHASEDESIGNATION": {
+          "codedValues": [
+            {
+              "name": "R",
+              "code": 4
+            },
+            {
+              "name": "Y",
+              "code": 2
+            },
+            {
+              "name": "B",
+              "code": 1
+            },
+            {
+              "name": "RY",
+              "code": 6
+            },
+            {
+              "name": "RB",
+              "code": 5
+            },
+            {
+              "name": "YB",
+              "code": 3
+            },
+            {
+              "name": "RYB",
+              "code": 7
+            },
+            {
+              "name": "UNKNOWN",
+              "code": 8
+            }
+          ]
+        },
+        "ENABLED": {
+          "codedValues": [
+            {
+              "name": "False",
+              "code": 0
+            },
+            {
+              "name": "True",
+              "code": 1
+            }
+          ]
+        },
+        "FEATURE_STATUS": {
+          "codedValues": [
+            {
+              "name": "Existing Feature",
+              "code": "Existing"
+            },
+            {
+              "name": "New Feature",
+              "code": "New"
+            },
+            {
+              "name": "Proposed Feature",
+              "code": "Proposed"
+            },
+            {
+              "name": "Abandoned Feature",
+              "code": "Abandoned"
+            },
+            {
+              "name": "Customer Owned",
+              "code": "CustOwnd"
+            }
+          ]
+        },
+        "STREETLIGHT_FACILITY": {
+          "codedValues": [
+            {
+              "name": "Streetlights-rental lights",
+              "code": "STLT-REN"
+            },
+            {
+              "name": "Lights - Other",
+              "code": "LT-OTHER"
+            },
+            {
+              "name": "Streetlights-in Medicine Hat (529760)",
+              "code": "STLT-MED"
+            },
+            {
+              "name": "Streetlights-in Redcliff (527719)",
+              "code": "STLT-RED"
+            },
+            {
+              "name": "Streetlights-along No.1 Highway (522089)",
+              "code": "STLT-1"
+            },
+            {
+              "name": "Streetlights-along No.3 Highway (522089)",
+              "code": "STLT-3"
+            },
+            {
+              "name": "Streetlights-along No.1 Highway not in Med Hat (522089)",
+              "code": "STLT-ALT"
+            },
+            {
+              "name": "Streetlights-along No.41A Highway (529761)",
+              "code": "STLT-41A"
+            },
+            {
+              "name": "Streetlights-in Dunmore (529207)",
+              "code": "STLT-DM"
+            },
+            {
+              "name": "Streetlights-in Veinerville (530856)",
+              "code": "STLT-VV"
+            },
+            {
+              "name": "Streetlights-in Desert Blume (530857)",
+              "code": "STLT-DB"
+            }
+          ]
+        },
+        "CONTROL_CABLE": {
+          "codedValues": [
+            {
+              "name": "No",
+              "code": "0"
+            },
+            {
+              "name": "Yes",
+              "code": "1"
+            }
+          ]
+        },
+        "STLTRELAYPOWER": {
+          "codedValues": [
+            {
+              "name": "No",
+              "code": 0
+            },
+            {
+              "name": "Yes",
+              "code": 1
+            }
+          ]
+        },
+        "TREETRIMLEVEL": {
+          "codedValues": [
+            {
+              "name": "No Cutting",
+              "code": 0
+            },
+            {
+              "name": "Light Cut",
+              "code": 1
+            },
+            {
+              "name": "Medium Cut",
+              "code": 2
+            },
+            {
+              "name": "Heavy Cut",
+              "code": 3
+            },
+            {
+              "name": "Tree Removed",
+              "code": 9
+            },
+            {
+              "name": "Patrol Required",
+              "code": 7
+            },
+            {
+              "name": "Trimming Required",
+              "code": 11
+            },
+            {
+              "name": "Trimming Required (Elm)",
+              "code": 12
+            }
+          ]
+        }
+      },
+      "geometryType": "esriGeometryPolyline",
+      "geometryTypes": [
+        "LineString"
+      ],
+      "validatedScope": "Complete bounded selected-area ID inventory",
+      "bounds": {
+        "west": -110.69,
+        "south": 50.03,
+        "east": -110.68,
+        "north": 50.04
+      },
+      "validatedFeatureCount": 1148,
+      "missingGeometry": 0,
+      "allRequestedFieldsRetained": true,
+      "statusValues": [
+        "Existing"
+      ],
+      "baseObjectIdCount": null,
+      "publicFreeTextReview": {
+        "nonemptyCount": 1,
+        "containsEmail": false,
+        "containsPhoneLike": false,
+        "scope": "Bounded selected-area comments only; full-source free text is not reviewed"
+      },
+      "totalBytes": 946147,
+      "receipts": [
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127?f=json",
+          "bytes": 21980,
+          "sha256": "9ac5133c3b11d1cdbf442f9f6d0e5b60c0c7d8d16181016eabdc5510f242dcca",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=json&where=1%3D1&returnCountOnly=true",
+          "bytes": 15,
+          "sha256": "90ad745a02063c1327952bb655f46fe06277972417d3378bd709c7053d31bb6c",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 91240,
+          "sha256": "8ec93faa6ee1dcf440efa263c58daa3b7de07b0fe7eab6702a67d1fbfb593baa",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127?f=json",
+          "bytes": 21980,
+          "sha256": "9ac5133c3b11d1cdbf442f9f6d0e5b60c0c7d8d16181016eabdc5510f242dcca",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-110.69%2C50.03%2C-110.68%2C50.04&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 6989,
+          "sha256": "409fd028f879985187068d6aabdfc76639a3eb219a0684c4e38e918cff2e11c2",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=9%2C21%2C23%2C50%2C52%2C53%2C59%2C122%2C133%2C180%2C192%2C505%2C516%2C522%2C525%2C539%2C550%2C633%2C695%2C1084%2C1086%2C1107%2C1168%2C1178%2C1186%2C1194%2C1553%2C1559%2C1560%2C1570%2C1579%2C1580%2C1600%2C1603%2C1604%2C1672%2C2209%2C2228%2C2373%2C2677%2C2696%2C2697%2C2698%2C2807%2C2822%2C3191%2C3259%2C3281%2C3295%2C3301%2C3310%2C3312%2C3363%2C3396%2C3461%2C3772%2C3777%2C3787%2C3795%2C3822%2C3866%2C4257%2C4316%2C4334%2C4335%2C4338%2C4356%2C4360%2C4403%2C4422%2C4443%2C4451%2C4476%2C4821%2C4842%2C4843%2C4848%2C4849%2C4858%2C4923%2C4924%2C4929%2C5304%2C5320%2C5430%2C5434%2C5435%2C5436%2C5437%2C5455%2C5461%2C5479%2C5486%2C5497%2C5498%2C5499%2C5564%2C5565%2C5570%2C5634&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 60876,
+          "sha256": "3fc5cfe8ce86bfff9f792ae753e81bf4194dedf97b9bd5999e57977fa326c6cc",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=5699%2C5929%2C5930%2C5953%2C5982%2C6065%2C6077%2C6118%2C6128%2C6129%2C6502%2C6506%2C6565%2C6608%2C6625%2C6636%2C6680%2C6996%2C6999%2C7000%2C7013%2C7022%2C7031%2C7056%2C7114%2C7137%2C7147%2C7192%2C7552%2C7553%2C7561%2C7578%2C7579%2C7589%2C7602%2C7609%2C7689%2C8050%2C8073%2C8077%2C8092%2C8093%2C8095%2C8165%2C8166%2C8171%2C8182%2C18883%2C34310%2C34311%2C34312%2C34313%2C34316%2C34317%2C34334%2C34335%2C34336%2C34337%2C34338%2C34339%2C34340%2C34341%2C34342%2C34343%2C34344%2C34345%2C34346%2C34347%2C34348%2C34350%2C34351%2C34352%2C34353%2C34354%2C34355%2C34356%2C34357%2C34358%2C34359%2C34380%2C34381%2C34382%2C34383%2C34384%2C34385%2C34386%2C34387%2C34389%2C34390%2C34391%2C34392%2C34393%2C34394%2C34395%2C34396%2C34397%2C34398%2C34399%2C34400%2C34401&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 59503,
+          "sha256": "9e300045ee0a0df1f1dc0c7bef4cc367e2b641b0582c48b06a013713242e6bc6",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=34403%2C34404%2C34405%2C34408%2C34409%2C34410%2C34411%2C34412%2C34413%2C34414%2C34415%2C34416%2C34417%2C34419%2C34420%2C34421%2C34422%2C34423%2C34431%2C34432%2C34433%2C34435%2C34438%2C34451%2C34453%2C34455%2C34456%2C34457%2C34458%2C34459%2C34460%2C34461%2C34462%2C34463%2C34464%2C34467%2C34468%2C34469%2C34470%2C34471%2C34472%2C34473%2C34474%2C34475%2C34476%2C34670%2C34671%2C34672%2C34673%2C34674%2C34675%2C34676%2C34677%2C34678%2C34679%2C34680%2C34681%2C34682%2C34683%2C34684%2C34685%2C34686%2C34687%2C34688%2C34689%2C34691%2C34692%2C34693%2C34694%2C34695%2C34696%2C34697%2C34698%2C34699%2C34700%2C34714%2C34715%2C34716%2C34717%2C34718%2C34721%2C34722%2C34723%2C34725%2C34726%2C34727%2C34728%2C34729%2C34730%2C34731%2C34733%2C34738%2C34739%2C34740%2C34741%2C34883%2C34884%2C34895%2C34896%2C34897&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 58898,
+          "sha256": "eb6280c1e9aa27ee41b78704d0894463f5fd782e9a408516fe09f13fb6e133b4",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=34898%2C34910%2C34911%2C34912%2C34913%2C34914%2C34915%2C34918%2C34919%2C34920%2C34921%2C34922%2C34923%2C34924%2C34925%2C34926%2C34927%2C34928%2C34929%2C34931%2C34932%2C34933%2C34934%2C34935%2C34936%2C34937%2C34938%2C34940%2C34941%2C34943%2C34946%2C34947%2C34948%2C34949%2C34951%2C34952%2C34953%2C34955%2C34957%2C34959%2C34960%2C34961%2C34962%2C34963%2C34964%2C34965%2C34966%2C34967%2C34968%2C34969%2C34970%2C34971%2C34972%2C34973%2C34974%2C34975%2C34976%2C34977%2C34984%2C34997%2C34998%2C34999%2C35000%2C36481%2C36483%2C37121%2C37122%2C37123%2C37124%2C37125%2C37126%2C37132%2C37138%2C37139%2C37140%2C37141%2C37142%2C37143%2C37144%2C37145%2C37146%2C37147%2C37148%2C37149%2C37150%2C37151%2C37152%2C37153%2C37154%2C37155%2C37156%2C37157%2C37158%2C37159%2C37161%2C37163%2C37166%2C37167%2C37168%2C37169&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 58705,
+          "sha256": "bb44e192143d3035f7747ced035583d1a62f5ad84c2da781f428fb201de0f738",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=37170%2C37171%2C37172%2C37173%2C37174%2C37175%2C37176%2C37177%2C37178%2C37179%2C37181%2C37182%2C37183%2C37184%2C37185%2C37186%2C37187%2C37188%2C37189%2C37190%2C37191%2C37192%2C37193%2C37194%2C37195%2C37196%2C37197%2C37198%2C37199%2C37200%2C37202%2C37203%2C37204%2C37205%2C37206%2C37207%2C37208%2C37209%2C37210%2C37212%2C37213%2C37214%2C37215%2C37216%2C37217%2C37218%2C37220%2C37221%2C37222%2C37223%2C37225%2C37226%2C37228%2C37229%2C37230%2C37231%2C37232%2C37233%2C37234%2C37235%2C37236%2C37237%2C37238%2C37239%2C37240%2C37241%2C37242%2C37243%2C37244%2C37245%2C37246%2C37247%2C37248%2C37249%2C37250%2C37251%2C37253%2C37254%2C37255%2C37256%2C37257%2C37258%2C37260%2C37262%2C37264%2C37265%2C37266%2C37267%2C37268%2C37269%2C37270%2C37271%2C37272%2C37273%2C37274%2C37275%2C37276%2C37277%2C37278%2C37279&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 58940,
+          "sha256": "cab10aedea3e1eb7b9cfd064d9a50ac3d93858fabc3381edf1c134e189c16392",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=37280%2C37281%2C37282%2C37283%2C37284%2C37285%2C37286%2C37288%2C37289%2C37290%2C37291%2C37292%2C37293%2C37294%2C37295%2C37296%2C37297%2C37298%2C37299%2C37300%2C37301%2C37302%2C37303%2C37304%2C37305%2C37306%2C37307%2C37308%2C37309%2C37310%2C37311%2C37312%2C37313%2C37324%2C37325%2C37326%2C37327%2C37328%2C37329%2C37330%2C37331%2C37332%2C37333%2C37334%2C37335%2C37336%2C37337%2C37338%2C37339%2C37341%2C37342%2C37344%2C37345%2C37346%2C37347%2C37348%2C37460%2C37469%2C37470%2C38149%2C38151%2C38152%2C38155%2C38159%2C38160%2C38164%2C38165%2C38166%2C38167%2C38169%2C38170%2C38171%2C38172%2C38173%2C38174%2C38175%2C38176%2C38177%2C38178%2C38179%2C38180%2C38181%2C38182%2C38184%2C38185%2C38188%2C38189%2C38190%2C38191%2C38192%2C38193%2C38194%2C38196%2C38197%2C38198%2C38200%2C38201%2C38202%2C38203%2C38204&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 59205,
+          "sha256": "bd01a057cba222a0a04b7ca1f028af705324984bc48a55a4c9aaf8811e1db478",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=38205%2C38206%2C38207%2C38402%2C38403%2C38404%2C38405%2C38406%2C38407%2C38408%2C38409%2C38410%2C38411%2C38412%2C38413%2C38414%2C38415%2C38416%2C38417%2C38418%2C38419%2C38420%2C38421%2C38422%2C38423%2C38424%2C38425%2C38426%2C38427%2C38428%2C38429%2C38430%2C38431%2C38432%2C38433%2C38435%2C38436%2C38437%2C38438%2C38439%2C38440%2C38441%2C38442%2C38443%2C38444%2C38445%2C38446%2C38447%2C38449%2C38450%2C38451%2C38452%2C38453%2C38454%2C38455%2C38456%2C38457%2C38458%2C38459%2C38460%2C38461%2C38462%2C38463%2C38464%2C38465%2C38466%2C38467%2C38468%2C38469%2C38470%2C38471%2C38472%2C38473%2C38474%2C38475%2C38476%2C38477%2C38479%2C38480%2C38481%2C38482%2C38483%2C38484%2C38485%2C38486%2C38487%2C38488%2C38489%2C38490%2C38491%2C38492%2C38493%2C38494%2C38496%2C38497%2C38498%2C38499%2C38500%2C38501%2C38502&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 59000,
+          "sha256": "76d89dbe40354ba23370d2d408bc9c04ca4a0d69c872261eb5965c66422b9503",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=38503%2C38504%2C38505%2C38506%2C38507%2C38508%2C38509%2C38510%2C38511%2C38512%2C38513%2C38514%2C38515%2C38516%2C38517%2C38518%2C38519%2C38520%2C38521%2C38522%2C38523%2C38524%2C38525%2C38526%2C38527%2C38528%2C38529%2C38530%2C38532%2C38533%2C38723%2C38724%2C38725%2C38731%2C38739%2C38740%2C38741%2C38742%2C38743%2C38744%2C38745%2C38746%2C38747%2C38748%2C38749%2C38750%2C38751%2C38752%2C38754%2C38755%2C38768%2C38769%2C38770%2C38771%2C38772%2C38773%2C38774%2C38775%2C38776%2C38777%2C38778%2C38779%2C38939%2C38958%2C38960%2C38961%2C38962%2C38963%2C38964%2C38965%2C38966%2C38967%2C38968%2C38969%2C38970%2C38971%2C38972%2C38973%2C38974%2C38975%2C38976%2C38977%2C38979%2C38980%2C38981%2C38982%2C38983%2C38984%2C38985%2C38986%2C38987%2C38988%2C38989%2C38991%2C38992%2C38993%2C38994%2C38996%2C38997%2C38998&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 58918,
+          "sha256": "64cfb4d54b05b1078394de8c5e56345e3b62943d8ec27054d219d293a2b22dee",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=38999%2C39000%2C39001%2C39002%2C39003%2C39004%2C39005%2C39006%2C39007%2C39008%2C39009%2C39010%2C39012%2C39013%2C39014%2C39015%2C39016%2C39017%2C39018%2C39019%2C39020%2C39021%2C39022%2C39023%2C39024%2C39025%2C39026%2C39027%2C39028%2C39029%2C39030%2C39031%2C39032%2C39033%2C39034%2C39048%2C39049%2C39050%2C39051%2C39052%2C39053%2C39054%2C39055%2C39056%2C39057%2C39058%2C39059%2C39060%2C39061%2C39063%2C39064%2C39065%2C39066%2C39067%2C39068%2C39069%2C39070%2C39071%2C39072%2C39073%2C39406%2C39407%2C39408%2C39409%2C46401%2C54081%2C72650%2C72651%2C73927%2C73928%2C73929%2C73930%2C73933%2C73934%2C73949%2C73950%2C74115%2C74116%2C74195%2C74196%2C74197%2C74198%2C74259%2C74261%2C74262%2C74323%2C74324%2C74329%2C74330%2C74333%2C74334%2C74337%2C74338%2C74395%2C74396%2C74411%2C74412%2C74473%2C74474%2C74561&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 58919,
+          "sha256": "0850e2ac66387b052c45a81d9d7939e8b79b9cd26bf1926d28456016e012fd33",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=77136%2C77137%2C77443%2C77444%2C77445%2C77446%2C81285%2C81287%2C81288%2C88721%2C88722%2C96787%2C96788%2C96790%2C96791%2C96792%2C97730%2C97731%2C98049%2C116961%2C116962%2C116963%2C120481%2C131697%2C139490%2C139491%2C142882%2C144834%2C145491%2C145506%2C145507%2C148112%2C148688%2C148689%2C148706%2C148709%2C148710%2C148711%2C148712%2C148714%2C148715%2C148716%2C148754%2C148755%2C148877%2C149451%2C149452%2C149453%2C149454%2C149455%2C149456%2C149457%2C149458%2C149459%2C149460%2C149462%2C149463%2C149464%2C149465%2C149467%2C149470%2C149681%2C154098%2C157602%2C157603%2C157604%2C157605%2C157606%2C157607%2C157608%2C157609%2C157610%2C157611%2C157612%2C157618%2C157619%2C161762%2C161763%2C161764%2C161765%2C161766%2C161767%2C161811%2C161812%2C161813%2C161814%2C162099%2C162100%2C162105%2C162106%2C162107%2C162108%2C162109%2C162402%2C162403%2C162404%2C162405%2C162406%2C162407%2C162408&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 64108,
+          "sha256": "2d7dcda1ee902409ea461ec5f57138a1bb8c32b449f7cbd18fea235f867c09b0",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=162409%2C162410%2C162411%2C162412%2C162413%2C162414%2C162415%2C162416%2C162417%2C162418%2C162419%2C162420%2C162421%2C162422%2C162423%2C162424%2C162425%2C162426%2C162427%2C162428%2C162429%2C162430%2C162431%2C162432%2C162433%2C162434%2C162435%2C162436%2C162437%2C162438%2C162439%2C162440%2C162441%2C162442%2C162443%2C162444%2C162445%2C162552%2C162553%2C162554%2C162555%2C162556%2C162557%2C162558%2C162559%2C162693%2C162694%2C162695%2C162696%2C162697%2C162698%2C162699%2C162700%2C162701%2C162702%2C162703%2C162704%2C162705%2C162706%2C162707%2C162708%2C162709%2C163403%2C163404%2C163405%2C163406%2C163407%2C163408%2C163409%2C163446%2C163447%2C163448%2C163450%2C163451%2C163452%2C163453%2C163454%2C163455%2C163456%2C163457%2C163458%2C163459%2C163474%2C163475%2C163476%2C163477%2C163478%2C163479%2C163480%2C163481%2C163482%2C163483%2C163484%2C163485%2C163486%2C163487%2C163488%2C163489%2C164005%2C164362&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 58146,
+          "sha256": "bfafb07b7472623562960c56d6d881851fbf79c9317a5d2692e18e65cdcae9ca",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=geojson&objectIds=164402%2C165346%2C165347%2C165348%2C165349%2C165988%2C166643%2C166834%2C166835%2C167283%2C167618%2C171682%2C173954%2C175858%2C180962%2C181922%2C181923%2C182883%2C182886%2C187362%2C188322%2C188653%2C189618%2C192802%2C193123%2C193778%2C194178%2C195794%2C196354%2C203378%2C203379%2C204338%2C206578%2C207218%2C217138%2C218100%2C218738%2C222258%2C222578%2C228022%2C245941%2C246581%2C251381%2C251382%2C253303%2C267381%2C267702%2C268341&where=1%3D1&outFields=OBJECTID%2CINSTALLATIONDATE%2CCOMMENTS%2CFEEDERID%2CSUBTYPECD%2CCOMPATIBLEUNITID%2COPERATINGVOLTAGE%2CPHASEDESIGNATION%2CENABLED%2CFEATURE_STATUS%2CSTREETLIGHT_FACILITY%2CREPLACED_DATE_MM_DD_YYYY%2CCONTROL_CABLE%2CASSETID%2CSTLTRELAYPOWER%2CTREETRIMLEVEL%2CTREETRIMDATE%2CSHAPE.LEN&outSR=4326&returnGeometry=true",
+          "bytes": 28516,
+          "sha256": "c9fadd45bc36d7dbf1d8c531094000f81c70fc32e9083cea5c09d1fd3779fc0e",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=json&where=1%3D1&returnIdsOnly=true&geometry=-110.69%2C50.03%2C-110.68%2C50.04&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects",
+          "bytes": 6989,
+          "sha256": "409fd028f879985187068d6aabdfc76639a3eb219a0684c4e38e918cff2e11c2",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127?f=json",
+          "bytes": 21980,
+          "sha256": "9ac5133c3b11d1cdbf442f9f6d0e5b60c0c7d8d16181016eabdc5510f242dcca",
+          "cors": "https://gostrogis.github.io"
+        },
+        {
+          "url": "https://gis.medicinehat.ca/arcgis/rest/services/Electric/1500/MapServer/127/query?f=json&where=1%3D1&returnIdsOnly=true",
+          "bytes": 91240,
+          "sha256": "8ec93faa6ee1dcf440efa263c58daa3b7de07b0fe7eab6702a67d1fbfb593baa",
+          "cors": "https://gostrogis.github.io"
+        }
+      ]
+    }
+  ],
+  "commentFieldAudit": [
+    {
+      "layer": 117,
+      "nonemptyRecordCount": 250,
+      "distinctValues": 20,
+      "contactLikeValues": 6,
+      "allAttributesComplete": true,
+      "noPersonalContactsObserved": true,
+      "reviewMethod": "Complete non-null comment inventory; all 20 primary and 30 secondary distinct values manually reviewed; engineering/status/customer-owned notes and one service-location address only; no copied comment values"
+    },
+    {
+      "layer": 127,
+      "nonemptyRecordCount": 47,
+      "distinctValues": 30,
+      "contactLikeValues": 1,
+      "allAttributesComplete": true,
+      "noPersonalContactsObserved": true,
+      "reviewMethod": "Complete non-null comment inventory; all 20 primary and 30 secondary distinct values manually reviewed; engineering/status/customer-owned notes and one service-location address only; no copied comment values"
+    }
+  ],
+  "dailyHealthVerification": {
+    "checkedAt": "2026-10-25T17:42:39.290Z",
+    "results": [
+      {
+        "id": "ab-medicinehat-primary-overhead-distribution-live",
+        "checkedAt": "2026-10-25T17:42:39.290Z",
+        "sourceUpdatedAt": null,
+        "sourceRecordCount": 21646,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T17:42:39.290Z"
+      },
+      {
+        "id": "ab-medicinehat-secondary-overhead-distribution-live",
+        "checkedAt": "2026-10-25T17:42:39.290Z",
+        "sourceUpdatedAt": null,
+        "sourceRecordCount": 15878,
+        "status": "checked",
+        "lastSuccess": "2026-10-25T17:42:39.290Z"
+      }
+    ]
+  }
+}

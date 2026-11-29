@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "us-noaa-dem-footprints-live",
+  "checkedAt": "2026-10-25T16:13:16.979732Z",
+  "endpoint": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/ncei_dem_extents/FeatureServer/0",
+  "publisherItem": {
+    "id": "0afa88a1701749dbbf76fcadca4f77f3",
+    "owner": "ncei_noaa",
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/ncei_dem_extents/FeatureServer",
+    "title": "NCEI Digital Elevation Model (DEM) Extents",
+    "licence": "Please credit the NOAA National Centers for Environmental Information (NCEI).<br /><br />WARNING: These data not to be used for navigation. Although these data are of high quality and useful for planning and modeling purposes, they are not suitable for navigation. For official navigation products, please refer to the U.S. nautical charts available from the NOAA Office of Coast Survey. <a href='https://www.nauticalcharts.noaa.gov/' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.nauticalcharts.noaa.gov</a>"
+  },
+  "metadataRequest": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/ncei_dem_extents/FeatureServer/0?f=json",
+    "bytes": 11508,
+    "sha256": "627322b37f90e33b54e93368707e7a6c6afa188a99f4acecee4a010b5d715d15",
+    "cors": "*"
+  },
+  "geometryType": "esriGeometryPolygon",
+  "objectIdField": "OBJECTID",
+  "sourceUpdatedAt": "2026-02-23T21:25:07.274000Z",
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "sqlType": "sqlTypeOther",
+      "nullable": false,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"Unique identifier for each feature in the layer\",\"fieldValueType\":\"uniqueIdentifier\"}",
+      "required": true
+    },
+    {
+      "name": "NAME",
+      "type": "esriFieldTypeString",
+      "alias": "Name",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"Name of the digital elevation model or its coverage area\",\"fieldValueType\":\"nameOrTitle\"}"
+    },
+    {
+      "name": "CELL_SIZE",
+      "type": "esriFieldTypeString",
+      "alias": "Cell Size",
+      "sqlType": "sqlTypeOther",
+      "length": 100,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"Spatial resolution of the DEM in arc-seconds or fractions thereof\",\"fieldValueType\":\"typeOrCategory\"}"
+    },
+    {
+      "name": "CATEGORY",
+      "type": "esriFieldTypeString",
+      "alias": "Category",
+      "sqlType": "sqlTypeOther",
+      "length": 100,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"Category or classification of the DEM dataset\",\"fieldValueType\":\"typeOrCategory\"}"
+    },
+    {
+      "name": "VERTICAL_DATUM",
+      "type": "esriFieldTypeString",
+      "alias": "Vertical Datum",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"Vertical datum used as reference for elevation values in the DEM\",\"fieldValueType\":\"typeOrCategory\"}"
+    },
+    {
+      "name": "HORIZONTAL_DATUM",
+      "type": "esriFieldTypeString",
+      "alias": "Horizontal Datum",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"Horizontal datum used for the DEM spatial coordinates\",\"fieldValueType\":\"typeOrCategory\"}"
+    },
+    {
+      "name": "DATE_COMPLETED",
+      "type": "esriFieldTypeDate",
+      "alias": "Date Completed",
+      "sqlType": "sqlTypeOther",
+      "length": 8,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"Date when the DEM dataset was completed\",\"fieldValueType\":\"dateAndTime\"}",
+      "precision": 1
+    },
+    {
+      "name": "DOWNLOAD_URL",
+      "type": "esriFieldTypeString",
+      "alias": "Download URL",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"URL link to download the DEM dataset or view its details online\",\"fieldValueType\":\"description\"}"
+    },
+    {
+      "name": "METADATA_URL",
+      "type": "esriFieldTypeString",
+      "alias": "Metadata URL",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"URL link to the metadata information of the DEM dataset\",\"fieldValueType\":\"description\"}"
+    },
+    {
+      "name": "BULK_DOWNLOAD_URL",
+      "type": "esriFieldTypeString",
+      "alias": "Bulk Download URL",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"URL link for bulk downloading multiple DEM data files\",\"fieldValueType\":\"description\"}"
+    },
+    {
+      "name": "CELL_SIZE_ARCSECONDS",
+      "type": "esriFieldTypeSingle",
+      "alias": "Cell Size (arc-seconds)",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "description": "{\"value\":\"Spatial resolution of the DEM expressed in decimal arc-seconds\",\"fieldValueType\":\"measurement\"}"
+    },
+    {
+      "name": "SHAPE__Area",
+      "type": "esriFieldTypeDouble",
+      "alias": "SHAPE__Area",
+      "sqlType": "sqlTypeDouble",
+      "nullable": true,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "SHAPE__Length",
+      "type": "esriFieldTypeDouble",
+      "alias": "SHAPE__Length",
+      "sqlType": "sqlTypeDouble",
+      "nullable": true,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null
+    }
+  ],
+  "completeInventory": {
+    "recordCount": 240,
+    "uniqueIdCount": 240,
+    "idSha256": "2f2b373749d47da20eb59407a56baeafe708ca0b770b588459cd0b273bafa356",
+    "request": {
+      "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/ncei_dem_extents/FeatureServer/0/query?f=json&where=1%3D1&returnIdsOnly=true",
+      "bytes": 898,
+      "sha256": "b4554fe0d070bf040c52eb6a2ae0ad95918238ae2c41db786d7888aba11ebb69",
+      "cors": "*"
+    }
+  },
+  "geometryValidation": {
+    "recordCount": 240,
+    "types": [
+      "MultiPolygon",
+      "Polygon"
+    ],
+    "crs": "RFC 7946 WGS84 longitude/latitude",
+    "allRingsClosed": true,
+    "allCoordinatesFiniteInRange": true,
+    "allOriginalFieldsPresent": true,
+    "pages": [
+      {
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/ncei_dem_extents/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10%2C11%2C12%2C13%2C14%2C15%2C16%2C17%2C18%2C19%2C20%2C21%2C22%2C23%2C24%2C25%2C26%2C27%2C28%2C29%2C30%2C31%2C32%2C33%2C34%2C35%2C36%2C37%2C38%2C39%2C40%2C41%2C42%2C43%2C44%2C45%2C46%2C47%2C48%2C49%2C50%2C51%2C52%2C53%2C54%2C55%2C56%2C57%2C58%2C59%2C60%2C61%2C62%2C63%2C64%2C65%2C66%2C67%2C68%2C69%2C70%2C71%2C72%2C73%2C74%2C75%2C76%2C77%2C78%2C79%2C80%2C81%2C82%2C83%2C84%2C85%2C86%2C87%2C88%2C89%2C90%2C91%2C92%2C93%2C94%2C95%2C96%2C97%2C98%2C99%2C100&outFields=OBJECTID%2CNAME%2CCELL_SIZE%2CCATEGORY%2CVERTICAL_DATUM%2CHORIZONTAL_DATUM%2CDATE_COMPLETED%2CDOWNLOAD_URL%2CMETADATA_URL%2CBULK_DOWNLOAD_URL%2CCELL_SIZE_ARCSECONDS%2CSHAPE__Area%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+        "bytes": 365337,
+        "sha256": "1fb0b062817186e4220bcb5c62a33409ad9f8700b34fa7e37f329e611a47b25d",
+        "cors": "*"
+      },
+      {
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/ncei_dem_extents/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=101%2C102%2C103%2C104%2C105%2C106%2C107%2C108%2C109%2C110%2C111%2C112%2C113%2C114%2C115%2C116%2C117%2C118%2C119%2C120%2C121%2C122%2C123%2C124%2C125%2C126%2C127%2C128%2C129%2C130%2C131%2C132%2C133%2C134%2C135%2C136%2C137%2C138%2C139%2C140%2C141%2C142%2C143%2C144%2C145%2C146%2C147%2C148%2C149%2C150%2C151%2C152%2C153%2C154%2C155%2C156%2C157%2C158%2C159%2C160%2C161%2C162%2C163%2C164%2C165%2C166%2C167%2C168%2C169%2C170%2C171%2C172%2C173%2C174%2C175%2C176%2C177%2C178%2C179%2C180%2C181%2C182%2C183%2C184%2C185%2C186%2C187%2C188%2C189%2C190%2C191%2C192%2C193%2C194%2C195%2C196%2C197%2C198%2C199%2C200&outFields=OBJECTID%2CNAME%2CCELL_SIZE%2CCATEGORY%2CVERTICAL_DATUM%2CHORIZONTAL_DATUM%2CDATE_COMPLETED%2CDOWNLOAD_URL%2CMETADATA_URL%2CBULK_DOWNLOAD_URL%2CCELL_SIZE_ARCSECONDS%2CSHAPE__Area%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+        "bytes": 258091,
+        "sha256": "4c37e587c2a435d1f57be97ef4673f2fcffac1f4e0b9e10a5f1545bd7ce95cd6",
+        "cors": "*"
+      },
+      {
+        "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/ncei_dem_extents/FeatureServer/0/query?f=geojson&where=1%3D1&objectIds=201%2C202%2C203%2C204%2C205%2C206%2C207%2C208%2C209%2C210%2C211%2C212%2C213%2C214%2C215%2C216%2C217%2C218%2C219%2C220%2C221%2C222%2C223%2C224%2C225%2C226%2C227%2C228%2C229%2C230%2C231%2C232%2C233%2C234%2C235%2C236%2C237%2C238%2C239%2C240&outFields=OBJECTID%2CNAME%2CCELL_SIZE%2CCATEGORY%2CVERTICAL_DATUM%2CHORIZONTAL_DATUM%2CDATE_COMPLETED%2CDOWNLOAD_URL%2CMETADATA_URL%2CBULK_DOWNLOAD_URL%2CCELL_SIZE_ARCSECONDS%2CSHAPE__Area%2CSHAPE__Length&returnGeometry=true&outSR=4326",
+        "bytes": 1289523,
+        "sha256": "3d81c0cfc8d20942e4c4ded1da65a76e042230b4c08ae352e36dc9bb6ea22a01",
+        "cors": "*"
+      }
+    ],
+    "totalBytes": 1912951
+  },
+  "bounds4326": [
+    -179.9999885408441,
+    -89.00000000000001,
+    179.9999885408441,
+    89
+  ],
+  "boundsRequest": {
+    "url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/ncei_dem_extents/FeatureServer/0/query?f=json&where=1%3D1&returnExtentOnly=true&outSR=4326",
+    "bytes": 153,
+    "sha256": "663ecd035b225aab1cd8ecdda23191ade43ea6c0374f8bda9cb4472789883073",
+    "cors": "*"
+  },
+  "datesPresent": 225,
+  "verticalDatums": [
+    "ASVD02",
+    "EGM2008 or MSL",
+    "GUVD04",
+    "Instantaneous Sea Level",
+    "Lake LWD",
+    "MHHW",
+    "MHW",
+    "MLLW",
+    "MSL",
+    "NAVD 88",
+    "NAVD88",
+    "NMVD03",
+    "PRVD02",
+    "Puerto Rico Vertical Datum of 2002",
+    "Sea Level",
+    "Sea level",
+    "VIVD09"
+  ],
+  "notes": "Complete published footprint inventory and original fields inspected in memory. Source rasters were not downloaded; these polygons describe product extents, not terrain samples.",
+  "productionFullBboxValidation": {
+    "id": "us-noaa-dem-footprints-live",
+    "checkedAt": "2026-10-25T16:14:44.685Z",
+    "records": 240,
+    "missingGeometry": 0,
+    "sourceUpdatedAt": "2026-02-23T21:25:07.274Z",
+    "requests": 7,
+    "bytes": 1937763,
+    "status": "passed",
+    "method": "Unmodified production loadFeatureService with full WGS84 bbox; exact inventory before and after, all fields/geometry original."
+  }
+}

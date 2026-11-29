@@ -1,0 +1,1149 @@
+{
+  "checkedAt": "2026-10-26T01:06:28.508Z",
+  "authoredAndGeneratedCatalogueFilesReviewed": 57,
+  "replacesExistingRasterId": "sk-regina-zoning-live",
+  "endpoint": "https://opengis.regina.ca/arcgis/rest/services/OpenData/ZoningAndLandUse/MapServer/0",
+  "layerSchema": {
+    "currentVersion": 10.91,
+    "cimVersion": "2.9.0",
+    "id": 0,
+    "name": "Zoning and Land Use",
+    "type": "Feature Layer",
+    "description": "Intended to implement the policies, objetives and strategies of the Regina Development Plan which are best adressed through Zoning. Used in preparing Zoning and  generalized Land Use maps.",
+    "geometryType": "esriGeometryPolygon",
+    "sourceSpatialReference": {
+      "wkid": 26913,
+      "latestWkid": 26913,
+      "xyTolerance": 6.40000000596046e-05,
+      "zTolerance": 1.9999999999999998e-05,
+      "mTolerance": 1.9999999999999998e-05,
+      "falseX": -5120899.99998277,
+      "falseY": -9998099.99998407,
+      "xyUnits": 124999.99988358498,
+      "falseZ": 0,
+      "zUnits": 1,
+      "falseM": 0,
+      "mUnits": 1
+    },
+    "copyrightText": "Planning & SustainabilityDepartment, GIS Planner",
+    "parentLayer": null,
+    "subLayers": [],
+    "minScale": 0,
+    "maxScale": 0,
+    "drawingInfo": {
+      "renderer": {
+        "type": "uniqueValue",
+        "field1": "GIS.ZONING_CODE_2019.TYPE",
+        "defaultSymbol": {
+          "type": "esriSFS",
+          "style": "esriSFSSolid",
+          "color": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "outline": {
+            "type": "esriSLS",
+            "style": "esriSLSSolid",
+            "color": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "width": 0.4
+          }
+        },
+        "defaultLabel": "<all other values>",
+        "uniqueValueInfos": [
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                250,
+                142,
+                194,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "DCD Zones",
+            "label": "DCD Zones"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                247,
+                239,
+                87,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "High Density Residential",
+            "label": "High Density Residential"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                82,
+                81,
+                168,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Industrial Heavy",
+            "label": "Industrial Heavy"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                168,
+                95,
+                245,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Industrial Light",
+            "label": "Industrial Light"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                69,
+                102,
+                138,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Industrial Prestige",
+            "label": "Industrial Prestige"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                255,
+                170,
+                0,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Large Format Commercial",
+            "label": "Large Format Commercial"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                0,
+                112,
+                255,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Lower Density Residential",
+            "label": "Lower Density Residential"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                186,
+                136,
+                65,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Medium Density Residential",
+            "label": "Medium Density Residential"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                174,
+                154,
+                230,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Mixed Commercial",
+            "label": "Mixed Commercial"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                88,
+                135,
+                93,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Mobile Residential Zone",
+            "label": "Mobile Residential Zone"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                117,
+                203,
+                209,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Other Commercial",
+            "label": "Other Commercial"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                128,
+                54,
+                107,
+                255
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Small Format Commercial",
+            "label": "Small Format Commercial"
+          },
+          {
+            "symbol": {
+              "type": "esriSFS",
+              "style": "esriSFSSolid",
+              "color": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "outline": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "width": 0.4
+              }
+            },
+            "value": "Special Zones",
+            "label": "Special Zones"
+          }
+        ],
+        "fieldDelimiter": ",",
+        "authoringInfo": {
+          "colorRamp": {
+            "type": "multipart",
+            "colorRamps": [
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  244,
+                  161,
+                  247,
+                  255
+                ],
+                "toColor": [
+                  244,
+                  161,
+                  247,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  157,
+                  250,
+                  95,
+                  255
+                ],
+                "toColor": [
+                  157,
+                  250,
+                  95,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  76,
+                  143,
+                  132,
+                  255
+                ],
+                "toColor": [
+                  76,
+                  143,
+                  132,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  212,
+                  118,
+                  80,
+                  255
+                ],
+                "toColor": [
+                  212,
+                  118,
+                  80,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  50,
+                  56,
+                  140,
+                  255
+                ],
+                "toColor": [
+                  50,
+                  56,
+                  140,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  247,
+                  231,
+                  141,
+                  255
+                ],
+                "toColor": [
+                  247,
+                  231,
+                  141,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  108,
+                  172,
+                  245,
+                  255
+                ],
+                "toColor": [
+                  108,
+                  172,
+                  245,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  133,
+                  56,
+                  108,
+                  255
+                ],
+                "toColor": [
+                  133,
+                  56,
+                  108,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  95,
+                  245,
+                  202,
+                  255
+                ],
+                "toColor": [
+                  95,
+                  245,
+                  202,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  103,
+                  135,
+                  49,
+                  255
+                ],
+                "toColor": [
+                  103,
+                  135,
+                  49,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  182,
+                  96,
+                  247,
+                  255
+                ],
+                "toColor": [
+                  182,
+                  96,
+                  247,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  247,
+                  101,
+                  152,
+                  255
+                ],
+                "toColor": [
+                  247,
+                  101,
+                  152,
+                  255
+                ]
+              },
+              {
+                "type": "algorithmic",
+                "algorithm": "esriCIELabAlgorithm",
+                "fromColor": [
+                  59,
+                  93,
+                  130,
+                  255
+                ],
+                "toColor": [
+                  59,
+                  93,
+                  130,
+                  255
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "scaleSymbols": false,
+      "transparency": 0,
+      "labelingInfo": [
+        {
+          "labelExpression": "[GIS.Zoning.LAND_U]",
+          "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+          "multiPart": "labelPerPart",
+          "allowOverrun": true,
+          "deconflictionStrategy": "dynamic",
+          "repeatLabel": false,
+          "stackLabel": true,
+          "stackRowLength": 24,
+          "stackAlignment": "dynamic",
+          "removeDuplicates": "all",
+          "removeDuplicatesDistance": 216,
+          "useCodedValues": true,
+          "maxScale": 0,
+          "minScale": 0,
+          "name": "Default",
+          "priority": 1,
+          "symbol": {
+            "type": "esriTS",
+            "color": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "backgroundColor": null,
+            "borderLineColor": null,
+            "borderLineSize": null,
+            "verticalAlignment": "baseline",
+            "horizontalAlignment": "left",
+            "rightToLeft": false,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0,
+            "kerning": true,
+            "haloColor": null,
+            "haloSize": null,
+            "font": {
+              "family": "Calibri",
+              "size": 11,
+              "style": "normal",
+              "weight": "bold",
+              "decoration": "none"
+            }
+          }
+        }
+      ]
+    },
+    "defaultVisibility": true,
+    "extent": {
+      "xmin": 515709.760546718,
+      "ymin": 5582771.25243071,
+      "xmax": 565658.1771932361,
+      "ymax": 5618014.16896753,
+      "spatialReference": {
+        "wkid": 26913,
+        "latestWkid": 26913,
+        "xyTolerance": 0.001,
+        "zTolerance": 2,
+        "mTolerance": 0.001,
+        "falseX": -5120900,
+        "falseY": -9998100,
+        "xyUnits": 450445547.3910538,
+        "falseZ": 0,
+        "zUnits": 1,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "hasAttachments": false,
+    "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+    "displayField": "GIS.Zoning.ZONING",
+    "typeIdField": null,
+    "subtypeFieldName": null,
+    "subtypeField": null,
+    "defaultSubtypeCode": null,
+    "fields": [
+      {
+        "name": "GIS.Zoning.AREA",
+        "type": "esriFieldTypeDouble",
+        "alias": "AREA",
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID",
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.PERIMETER",
+        "type": "esriFieldTypeDouble",
+        "alias": "PERIMETER",
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.ZONING_",
+        "type": "esriFieldTypeInteger",
+        "alias": "ZONING_",
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.ZONING_ID",
+        "type": "esriFieldTypeInteger",
+        "alias": "ZONING_ID",
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.ZONING",
+        "type": "esriFieldTypeString",
+        "alias": "ZONING",
+        "length": 40,
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.LAND_U",
+        "type": "esriFieldTypeString",
+        "alias": "LAND_U",
+        "length": 20,
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.UPDATE_DATE",
+        "type": "esriFieldTypeDate",
+        "alias": "UPDATE_DATE",
+        "length": 8,
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.UPDATE_USER",
+        "type": "esriFieldTypeString",
+        "alias": "UPDATE_USER",
+        "length": 8,
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.GLOBALID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GLOBALID",
+        "length": 38,
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.LAND_DENSITY",
+        "type": "esriFieldTypeString",
+        "alias": "LAND_DENSITY",
+        "length": 50,
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.ZONING_DESC",
+        "type": "esriFieldTypeString",
+        "alias": "ZONING_DESC",
+        "length": 50,
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.SHAPE",
+        "type": "esriFieldTypeGeometry",
+        "alias": "SHAPE",
+        "domain": null
+      },
+      {
+        "name": "GIS.ZONING_CODE_2019.OBJECTID",
+        "type": "esriFieldTypeInteger",
+        "alias": "OBJECTID",
+        "domain": null
+      },
+      {
+        "name": "GIS.ZONING_CODE_2019.CODE",
+        "type": "esriFieldTypeString",
+        "alias": "CODE",
+        "length": 7,
+        "domain": null
+      },
+      {
+        "name": "GIS.ZONING_CODE_2019.TYPE",
+        "type": "esriFieldTypeString",
+        "alias": "TYPE",
+        "length": 36,
+        "domain": null
+      },
+      {
+        "name": "GIS.ZONING_CODE_2019.DESCRIPTION",
+        "type": "esriFieldTypeString",
+        "alias": "DESCRIPTION",
+        "length": 41,
+        "domain": null
+      },
+      {
+        "name": "GIS.ZONING_CODE_2019.DEVELOPMENT_TYPE",
+        "type": "esriFieldTypeString",
+        "alias": "DEVELOPMENT_TYPE",
+        "length": 278,
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.GISID",
+        "type": "esriFieldTypeInteger",
+        "alias": "GISID",
+        "domain": null
+      },
+      {
+        "name": "GIS.Zoning.BYLAW_NUMBER",
+        "type": "esriFieldTypeString",
+        "alias": "BYLAW_NUMBER",
+        "length": 100,
+        "domain": null
+      }
+    ],
+    "geometryField": {
+      "name": "GIS.Zoning.SHAPE",
+      "type": "esriFieldTypeGeometry",
+      "alias": "SHAPE"
+    },
+    "indexes": [
+      {
+        "name": "R1949514_SDE_ROWID_UK",
+        "fields": "GIS.Zoning.OBJECTID",
+        "isAscending": true,
+        "isUnique": true,
+        "description": ""
+      },
+      {
+        "name": "UUID_1949514",
+        "fields": "GIS.Zoning.GLOBALID",
+        "isAscending": true,
+        "isUnique": false,
+        "description": ""
+      },
+      {
+        "name": "UUID_OID_1949514",
+        "fields": "GIS.Zoning.GLOBALID,GIS.Zoning.OBJECTID",
+        "isAscending": true,
+        "isUnique": true,
+        "description": ""
+      },
+      {
+        "name": "A5685_IX1",
+        "fields": "GIS.Zoning.SHAPE",
+        "isAscending": true,
+        "isUnique": true,
+        "description": ""
+      },
+      {
+        "name": "CODE",
+        "fields": "GIS.ZONING_CODE_2019.CODE",
+        "isAscending": true,
+        "isUnique": false,
+        "description": ""
+      },
+      {
+        "name": "R1949519_SDE_ROWID_UK",
+        "fields": "GIS.ZONING_CODE_2019.OBJECTID",
+        "isAscending": true,
+        "isUnique": true,
+        "description": ""
+      }
+    ],
+    "subtypes": [],
+    "relationships": [],
+    "canModifyLayer": true,
+    "canScaleSymbols": false,
+    "hasLabels": true,
+    "capabilities": "Map,Query,Data",
+    "maxRecordCount": 1000,
+    "supportsStatistics": true,
+    "supportsExceedsLimitStatistics": true,
+    "supportsAdvancedQueries": true,
+    "supportedQueryFormats": "JSON, geoJSON, PBF",
+    "isDataVersioned": true,
+    "ownershipBasedAccessControlForFeatures": {
+      "allowOthersToQuery": true
+    },
+    "useStandardizedQueries": true,
+    "supportedSpatialRelationships": [
+      "esriSpatialRelIntersects",
+      "esriSpatialRelContains",
+      "esriSpatialRelCrosses",
+      "esriSpatialRelEnvelopeIntersects",
+      "esriSpatialRelIndexIntersects",
+      "esriSpatialRelOverlaps",
+      "esriSpatialRelTouches",
+      "esriSpatialRelWithin",
+      "esriSpatialRelRelation"
+    ],
+    "advancedQueryCapabilities": {
+      "useStandardizedQueries": true,
+      "supportsStatistics": true,
+      "supportsPercentileStatistics": true,
+      "supportsHavingClause": true,
+      "supportsOrderBy": true,
+      "supportsDistinct": true,
+      "supportsCountDistinct": true,
+      "supportsPagination": true,
+      "supportsLod": false,
+      "supportsQueryWithLodSR": false,
+      "supportsTrueCurve": true,
+      "supportsQueryWithDatumTransformation": true,
+      "supportsReturningQueryExtent": true,
+      "supportsQueryWithDistance": true,
+      "supportsSqlExpression": true,
+      "supportsTimeRelation": true,
+      "supportsSqlFormat": false,
+      "supportsQueryAnalytic": true
+    },
+    "supportsDatumTransformation": true,
+    "advancedQueryAnalyticCapabilities": {
+      "supportsLinearRegression": true,
+      "supportsAsync": false,
+      "supportsPercentileAnalytic": true
+    },
+    "dateFieldsTimeReference": {
+      "timeZone": "Canada Central Standard Time",
+      "respectsDaylightSaving": false
+    },
+    "preferredTimeReference": null,
+    "datesInUnknownTimezone": false,
+    "hasGeometryProperties": true,
+    "geometryProperties": {
+      "shapeAreaFieldName": "SHAPE.AREA",
+      "shapeLengthFieldName": "SHAPE.LEN",
+      "units": "esriMeters"
+    },
+    "hasMetadata": true,
+    "isDataArchived": false,
+    "archivingInfo": {
+      "supportsQueryWithHistoricMoment": false,
+      "startArchivingMoment": -1
+    },
+    "supportsCoordinatesQuantization": true,
+    "supportsDynamicLegends": true
+  },
+  "publishedCount": 1143,
+  "uniquePublishedIds": 1143,
+  "spatiallyIndexedCount": 1142,
+  "uniqueSpatialIds": 1142,
+  "fullMinusSpatialIds": [
+    33629
+  ],
+  "globalGeometryValidated": false,
+  "sourceGeometryDownloadedLocally": false,
+  "sourceUpdatedAt": null,
+  "recordGeometry": {
+    "arcgis": "rings: []",
+    "geojson": "Polygon with coordinates: []",
+    "null": false,
+    "missing": false
+  },
+  "sourceMetadataReceipts": [
+    {
+      "name": "regina-layer",
+      "url": "https://opengis.regina.ca/arcgis/rest/services/OpenData/ZoningAndLandUse/MapServer/0?f=pjson",
+      "bytes": 17751,
+      "sha256": "f02bdb9173094a2e1d863d88c4b1d91b7a5e6eb0170c309662d5a5afd85aec16",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "error": null
+    },
+    {
+      "name": "regina-service",
+      "url": "https://opengis.regina.ca/arcgis/rest/services/OpenData/ZoningAndLandUse/MapServer?f=pjson",
+      "bytes": 2678,
+      "sha256": "8b1605f139e8fa7b1b785dec33b71b40dd82c1aa9b312c76bf90b698707cd324",
+      "status": 200,
+      "cors": "https://gostrogis.github.io",
+      "error": null
+    },
+    {
+      "name": "regina-package",
+      "url": "https://openregina.ca/api/3/action/package_show?id=land-use-and-zoning",
+      "bytes": 7744,
+      "sha256": "f34d695abfdc51524d33169945c41db9f8af9922d9ac5686f97cf56ec67bb9b6",
+      "status": 200,
+      "cors": null,
+      "error": null
+    }
+  ],
+  "nativeViewport": {
+    "checkedAt": "2026-10-26T01:06:28.508Z",
+    "scope": "Bounded production-loader viewport, all source geometries remain in browser memory; not a citywide geometry capture",
+    "bounds": {
+      "west": -104.612,
+      "south": 50.444,
+      "east": -104.598,
+      "north": 50.453
+    },
+    "recordCount": 24,
+    "fieldCount": 19,
+    "coordinatePositions": 1863,
+    "preservedNullAttributes": 49,
+    "originalFeatureParity": true,
+    "sourceUpdatedAt": null,
+    "missingGeometry": 0,
+    "requestCount": 6,
+    "totalResponseBytes": 133201,
+    "geojsonResponseBytes": [
+      97845
+    ]
+  },
+  "emptyRecordBrowserCheck": {
+    "checkedAt": "2026-10-26T01:03:07.919Z",
+    "scope": "Exact formerly empty record only; geometry remains in browser memory",
+    "receipts": [
+      {
+        "format": "json",
+        "status": 200,
+        "bytes": 3246,
+        "fieldCount": 19,
+        "objectId": 33629,
+        "geometryMissing": false,
+        "geometryNull": false,
+        "geometryKeys": [
+          "rings"
+        ],
+        "type": null,
+        "ringsLength": 0,
+        "coordinatesLength": null,
+        "hasAnyCoordinates": false
+      },
+      {
+        "format": "geojson",
+        "status": 200,
+        "bytes": 757,
+        "fieldCount": 19,
+        "objectId": 33629,
+        "geometryMissing": false,
+        "geometryNull": false,
+        "geometryKeys": [
+          "type",
+          "coordinates"
+        ],
+        "type": "Polygon",
+        "ringsLength": null,
+        "coordinatesLength": 0,
+        "hasAnyCoordinates": false
+      }
+    ]
+  },
+  "licence": {
+    "url": "https://www.regina.ca/city-government/open-data/open-government-licence/",
+    "datasetTermsUrl": "https://openregina.ca/pages/terms-of-use",
+    "datasetLinksExactLayer": true,
+    "commercialReuseExplicit": true,
+    "attribution": "Contains information licensed under the Open Government Licence – City of Regina."
+  },
+  "legalContext": {
+    "bylawUrl": "https://www.regina.ca/bylaws-permits-licences/bylaws/regina-zoning-bylaw/",
+    "adoptedBylaw": "Regina Zoning Bylaw, 2019",
+    "amendmentCompletenessClaimed": false,
+    "bylawTextRedistributed": false
+  },
+  "sourceDateNote": "CKAN metadata_modified 2017-05-04T19:19:30.257129 is catalogue metadata only; source editingInfo is absent. All publisher record dates remain raw.",
+  "initialCompanionCapture": "Pending GitHub-only checker. Browser proof is bounded source evidence, not a published snapshot.",
+  "candidateBrowser": {
+    "mode": "Candidate catalogue overlay on published map; real official polygons in browser memory. Not yet published.",
+    "checkedAt": "2026-10-26T01:30:45.734Z",
+    "substitutions": [
+      "one Regina zoning catalogue definition replacing its raster fallback",
+      "four companion page/CSS/module files",
+      "pending companion document and browser-memory candidate capture"
+    ],
+    "errors": [],
+    "sources": [
+      {
+        "coordinateCount": 2262,
+        "id": "sk-regina-zoning-native",
+        "viewPolygons": 41,
+        "fields": 19,
+        "geometryTypes": [
+          "Polygon"
+        ],
+        "zoom": 16,
+        "nulls": 83,
+        "originalGeometryAndPropertiesExact": true,
+        "sourceBytes": 130131,
+        "outsideAreaExcludesAll": true,
+        "clearAreaRestoresAll": true
+      }
+    ],
+    "sourceContactDisplayed": true,
+    "popupChecks": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "publishedFields": 19,
+        "naturalClose": true,
+        "lastFieldReachable": true
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "publishedFields": 19,
+        "naturalClose": true,
+        "lastFieldReachable": true
+      }
+    ],
+    "pendingDoesNotActivate": true,
+    "companionCapture": {
+      "counts": {
+        "published": 1143,
+        "spatiallyIndexed": 1142,
+        "unlocated": 1
+      },
+      "fieldCount": 19,
+      "recordId": 33629,
+      "geojsonBytes": 757,
+      "arcgisBytes": 3246,
+      "requestBudget": {
+        "requests": 13,
+        "responseBytes": 51560,
+        "elapsedMs": 1697
+      },
+      "scope": "Browser-memory-only candidate checker; not a published companion capture"
+    },
+    "companionUI": {
+      "counts": {
+        "published": 1143,
+        "spatiallyIndexed": 1142,
+        "unlocated": 1
+      },
+      "displayedFields": 19,
+      "allFieldsExact": true,
+      "rawExportsExact": true,
+      "originalEmptyPolygonPreserved": true,
+      "sourceCapturedAt": "2026-10-26T01:30:52.718Z",
+      "nulls": 14
+    },
+    "companionMobileFits": true,
+    "failedCheckRetainsRecord": true,
+    "status": "passed",
+    "checks": [
+      "Real official CORS requests and default preview viewport",
+      "All source fields and native geometry",
+      "Area filter/reset retains original geometry",
+      "Clear removes all features",
+      "390px fits"
+    ]
+  }
+}
