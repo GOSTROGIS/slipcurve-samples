@@ -1,0 +1,28 @@
+{
+  "id": "on-toronto-zoning-full",
+  "title": "Toronto zoning areas — full published municipal layer",
+  "output": "data/canada-expansion/on-toronto-zoning-full.geojson",
+  "sourceUrl": "https://open.toronto.ca/dataset/zoning-by-law/",
+  "license": "Open Government Licence — Toronto",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 11719,
+  "bounds": [
+    -79.63926495721438,
+    43.58059773098473,
+    -79.11542560255288,
+    43.85542870830896
+  ],
+  "sourceUpdatedAt": "2026-02-20T21:25:44.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 51514292,
+  "etag": "\"1771622744.499-51514292-1397953283\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "Explicit WGS84 CRS and coordinate ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "c6377fbb641a9928d39e48641098624456ed3f77022504a8387ff3d7a823aff8",
+  "byteSize": 44841306
+}

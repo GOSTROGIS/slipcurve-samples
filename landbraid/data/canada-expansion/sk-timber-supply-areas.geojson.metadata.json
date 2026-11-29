@@ -1,0 +1,32 @@
+{
+  "id": "sk-timber-supply-areas",
+  "title": "Saskatchewan timber supply areas — forestry allocation context",
+  "output": "data/canada-expansion/sk-timber-supply-areas.geojson",
+  "sourceUrl": "https://www.arcgis.com/home/item.html?id=fa0e014f6bfa4d57ae02468a7a98fd3f",
+  "license": "Government of Saskatchewan Standard Unrestricted Use Data Licence",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 21,
+  "requestedObjectIds": 21,
+  "returnedObjectIds": 21,
+  "skippedRows": 0,
+  "featureCount": 21,
+  "bounds": [
+    -110.006385,
+    51.412248,
+    -101.570539,
+    60.000034
+  ],
+  "sourceUpdatedAt": "2024-05-22T21:05:13.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 2320210,
+  "etag": "sd4172_-686910622",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "a5528695ba797ef9da0b1d2d8c49f0bb81767fbcc6a7f0248178f10ae569710c",
+  "byteSize": 2320055
+}

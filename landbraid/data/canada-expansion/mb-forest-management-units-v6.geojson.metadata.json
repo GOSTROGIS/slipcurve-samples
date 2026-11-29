@@ -1,0 +1,32 @@
+{
+  "id": "mb-forest-management-units-v6",
+  "title": "Manitoba forest management units — version 6",
+  "output": "data/canada-expansion/mb-forest-management-units-v6.geojson",
+  "sourceUrl": "https://www.arcgis.com/home/item.html?id=1ec30a1d99f64aef8ae481c7e697053f",
+  "license": "OpenMB Information and Data Use Licence",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 67,
+  "requestedObjectIds": 67,
+  "returnedObjectIds": 67,
+  "skippedRows": 0,
+  "featureCount": 67,
+  "bounds": [
+    -102.00796,
+    48.998766,
+    -88.991892,
+    59.999455
+  ],
+  "sourceUpdatedAt": "2023-08-03T12:20:08.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 825827,
+  "etag": "sd50179_-247791349",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "c866969b2aac4ea3b78aea948eb0d4ebb25df81420d45d8fd751cdcfa2ef9122",
+  "byteSize": 825433
+}

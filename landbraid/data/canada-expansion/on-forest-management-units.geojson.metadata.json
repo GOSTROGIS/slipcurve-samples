@@ -1,0 +1,32 @@
+{
+  "id": "on-forest-management-units",
+  "title": "Ontario Crown forest management units — planning areas",
+  "output": "data/canada-expansion/on-forest-management-units.geojson",
+  "sourceUrl": "https://data.ontario.ca/dataset/90ffdeb0-a2d7-41d3-9596-f5d2b2bb79dd",
+  "license": "Open Government Licence — Ontario",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 39,
+  "requestedObjectIds": 39,
+  "returnedObjectIds": 39,
+  "skippedRows": 0,
+  "featureCount": 39,
+  "bounds": [
+    -95.153635,
+    44.315637,
+    -75.816248,
+    52.398815
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 4810628,
+  "etag": "\"5537d4cb\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "4e168faea899536248ebdf838767211f16c8585005de12d445661d45eaaa55dc",
+  "byteSize": 4810388
+}

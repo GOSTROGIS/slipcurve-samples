@@ -1,0 +1,32 @@
+{
+  "id": "ns-halifax-bylaw-areas",
+  "title": "Halifax land-use bylaw areas — zoning interpretation context",
+  "output": "data/canada-expansion/ns-halifax-bylaw-areas.geojson",
+  "sourceUrl": "https://data-hrm.hub.arcgis.com/datasets/HRM::by-law-areas/about",
+  "license": "Open Government Licence — Halifax",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 69,
+  "requestedObjectIds": 69,
+  "returnedObjectIds": 69,
+  "skippedRows": 0,
+  "featureCount": 69,
+  "bounds": [
+    -64.240812,
+    44.401422,
+    -62.083971,
+    45.275699
+  ],
+  "sourceUpdatedAt": "2026-10-25T07:02:35.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 948739,
+  "etag": "sd130952_-97001227",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "b3906a96605bc47374b3542b1cfa02c28da391b3dce2aa74284d04978cce238d",
+  "byteSize": 948440
+}

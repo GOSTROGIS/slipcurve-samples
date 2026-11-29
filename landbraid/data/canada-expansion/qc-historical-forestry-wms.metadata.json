@@ -1,0 +1,37 @@
+{
+  "id": "qc-historical-forestry-wms",
+  "checkedAt": "2026-10-25T06:41:38.939741+00:00",
+  "lastSuccess": "2026-10-25T06:41:38.939741+00:00",
+  "updatedAt": "2026-10-25T06:41:38.939741+00:00",
+  "sourceUrl": "https://www.donneesquebec.ca/recherche/dataset/recolte-et-reboisement",
+  "license": "Creative Commons Attribution 4.0 International",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "visualization": {
+    "type": "wms",
+    "url": "https://geoegl.msp.gouv.qc.ca/ws/mffpecofor.fcgi",
+    "layers": "ca_interv_for_close_scale",
+    "styles": "",
+    "version": "1.3.0",
+    "format": "image/png",
+    "transparent": true,
+    "attribution": "Quebec MRNF — CC BY 4.0; historical forestry interventions",
+    "previewCenter": [
+      48.42333,
+      -75.72589
+    ],
+    "previewZoom": 13,
+    "minZoom": 13
+  },
+  "geometryTypes": [
+    "Polygon",
+    "MultiPolygon"
+  ],
+  "featureCount": null,
+  "notes": "Historical mapped harvesting and other silvicultural interventions, not valid current cutting permits. Published layer extends through 2024; documentation describes core coverage since 1976, while the service time dimension includes earlier years. Full published service, no spatial sample. Detail renders below scale denominator 100,001; use local preview. No local vector cache.",
+  "validation": {
+    "getCapabilities": "Expected layer present",
+    "getMap": "PNG signature and visual polygon rendering verified",
+    "imageBytes": 336327,
+    "imageSha256": "06a67372fc87fce2f61cb45f774971aad98de34da6c1809b2bdf2c77edc94fb9"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "nb-moncton-zoning",
+  "title": "Moncton zoning designations — full published municipal layer",
+  "output": "data/canada-expansion/nb-moncton-zoning.geojson",
+  "sourceUrl": "https://open.moncton.ca/datasets/7d1cedff68c14979aad864af7fae4631_0/about",
+  "license": "City of Moncton Open Data Terms of Use",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 2892,
+  "requestedObjectIds": 2892,
+  "returnedObjectIds": 2892,
+  "skippedRows": 0,
+  "featureCount": 2892,
+  "bounds": [
+    -64.923192,
+    46.050282,
+    -64.686575,
+    46.175747
+  ],
+  "sourceUpdatedAt": "2026-10-29T03:31:27.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 5644501,
+  "etag": "sd33032_358500253",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "f2c9186863a4a346e99772f8aa02ebb7d73364088a58c089270c69ef5ecbbc8e",
+  "byteSize": 5629687
+}

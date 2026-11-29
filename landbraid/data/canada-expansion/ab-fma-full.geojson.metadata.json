@@ -1,0 +1,32 @@
+{
+  "id": "ab-fma-full",
+  "title": "Alberta forest management agreement areas — tenure",
+  "output": "data/canada-expansion/ab-fma-full.geojson",
+  "sourceUrl": "https://www.alberta.ca/forest-management-agreements",
+  "license": "Open Government Licence — Alberta",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 21,
+  "requestedObjectIds": 21,
+  "returnedObjectIds": 21,
+  "skippedRows": 0,
+  "featureCount": 21,
+  "bounds": [
+    -120.00138,
+    49.49627,
+    -110.00585,
+    59.99978
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 1470824,
+  "etag": "\"614b2b00\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "9cc9a856659df8a2985e8e16d62813f76ed3fdc2b7f8c0cb3a64ae414264eda0",
+  "byteSize": 1470639
+}

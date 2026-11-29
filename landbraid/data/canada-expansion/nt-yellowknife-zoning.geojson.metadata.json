@@ -1,0 +1,32 @@
+{
+  "id": "nt-yellowknife-zoning-full",
+  "title": "Yellowknife zoning — full published municipal layer",
+  "output": "data/canada-expansion/nt-yellowknife-zoning.geojson",
+  "sourceUrl": "https://opendata.yellowknife.ca/datasets/52fe83e0acf54274a2216ff6dc65224e_0/about",
+  "license": "City of Yellowknife Open Data License v.1",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 210,
+  "requestedObjectIds": 210,
+  "returnedObjectIds": 210,
+  "skippedRows": 0,
+  "featureCount": 210,
+  "bounds": [
+    -114.517971,
+    62.408536,
+    -114.301296,
+    62.543241
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 574208,
+  "etag": "\"c386ea84\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "8b213c7493659ec1bd02f552d16bef2ba102c03ef0d3d636a2c5650b0c572f6c",
+  "byteSize": 573390
+}

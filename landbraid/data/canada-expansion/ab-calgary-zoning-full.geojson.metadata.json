@@ -1,0 +1,28 @@
+{
+  "id": "ab-calgary-zoning-full",
+  "title": "Calgary land-use districts — full published municipal layer",
+  "output": "data/canada-expansion/ab-calgary-zoning-full.geojson",
+  "sourceUrl": "https://data.calgary.ca/Urban-Planning/Land-Use-Districts/qe6k-p9nh",
+  "license": "Open Government Licence — City of Calgary",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 13160,
+  "bounds": [
+    -114.3158105,
+    50.8428288,
+    -113.8599194,
+    51.2124321
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 23468661,
+  "etag": null,
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "bbee5d9e35e08982ded93bf3dd45c43bb37f9bb26a48ab8a409e674f7af8a015",
+  "byteSize": 23468648
+}
