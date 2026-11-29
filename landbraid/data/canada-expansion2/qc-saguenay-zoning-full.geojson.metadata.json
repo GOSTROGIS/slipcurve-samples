@@ -1,0 +1,28 @@
+{
+  "id": "qc-saguenay-zoning-full",
+  "title": "Saguenay municipal zoning â€” full published city export",
+  "output": "data/canada-expansion2/qc-saguenay-zoning-full.geojson",
+  "sourceUrl": "https://www.donneesquebec.ca/recherche/dataset/sag_zonage",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 2840,
+  "bounds": [
+    -71.5634588766,
+    48.1899225737,
+    -70.6955560256,
+    48.5661663035
+  ],
+  "sourceUpdatedAt": "2026-10-25T19:02:08.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 14252353,
+  "etag": "W/\"1792954928.0319612-14252353-1269372368\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "d130e82d579e07bed91afd8308033509b096fc1f31ebd033ba7e4deed028e9e5",
+  "byteSize": 10388158
+}

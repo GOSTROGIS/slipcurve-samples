@@ -1,0 +1,28 @@
+{
+  "id": "qc-quebec-city-zoning-full",
+  "title": "QuÃ©bec municipal zoning â€” full published city export",
+  "output": "data/canada-expansion2/qc-quebec-city-zoning-full.geojson",
+  "sourceUrl": "https://www.donneesquebec.ca/recherche/dataset/vque_56",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 4786,
+  "bounds": [
+    -71.5490766935,
+    46.7311418772,
+    -71.1369526597,
+    46.9807020908
+  ],
+  "sourceUpdatedAt": "2026-10-04T05:29:37.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 10303901,
+  "etag": "W/\"1791091777.868188-10303901-806491448\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "50394f993179f8652b3b9f7ec7d7eee77650d4d3d32ece58ab9cdf63af0cfb1e",
+  "byteSize": 7412674
+}

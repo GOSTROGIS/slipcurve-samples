@@ -1,0 +1,28 @@
+{
+  "id": "mb-winnipeg-zoning-full",
+  "title": "Winnipeg zoning parcels — full published municipal export",
+  "output": "data/canada-expansion2/mb-winnipeg-zoning-full.geojson",
+  "sourceUrl": "https://data.winnipeg.ca/d/dxrp-w6re",
+  "license": "Open Government Licence — Winnipeg",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 18526,
+  "bounds": [
+    -97.34912671606503,
+    49.713704241736664,
+    -96.95654121399562,
+    49.993788062017
+  ],
+  "sourceUpdatedAt": "2026-10-26T09:58:49.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 46655224,
+  "etag": "\"NTlBzSavfbDqaxYQtJlgiwUsXnsT7g-3PikMiQNoO10g6I1KNvyAL-Mpkk--gzip--gzip\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "Explicit WGS84 CRS and coordinate ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "afc257bf1c683bbab7102182aa6681da661285a35f670a4a76be16554afd7c55",
+  "byteSize": 46655013
+}

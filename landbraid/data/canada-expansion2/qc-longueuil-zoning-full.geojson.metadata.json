@@ -1,0 +1,28 @@
+{
+  "id": "qc-longueuil-zoning-full",
+  "title": "Longueuil municipal zoning â€” full published city export",
+  "output": "data/canada-expansion2/qc-longueuil-zoning-full.geojson",
+  "sourceUrl": "https://www.donneesquebec.ca/recherche/dataset/zonage",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 2085,
+  "bounds": [
+    -73.52690239810097,
+    45.43281762269578,
+    -73.33862698374205,
+    45.58882098863035
+  ],
+  "sourceUpdatedAt": "2024-03-01T15:44:16.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 7781692,
+  "etag": "W/\"1709307856.2986479-7781692-1341658643\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "8ff233c731b21bd5fc601440ee7b242efa40598eb8b596c5e80dc528683d5794",
+  "byteSize": 6010334
+}

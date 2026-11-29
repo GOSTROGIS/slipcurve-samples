@@ -1,0 +1,28 @@
+{
+  "id": "qc-rimouski-zoning-full",
+  "title": "Rimouski municipal zoning â€” full published city export",
+  "output": "data/canada-expansion2/qc-rimouski-zoning-full.geojson",
+  "sourceUrl": "https://www.donneesquebec.ca/recherche/dataset/plan-de-zonage",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 1068,
+  "bounds": [
+    -68.8973635919,
+    48.2804808591,
+    -68.3321947815,
+    48.528563234
+  ],
+  "sourceUpdatedAt": "2026-10-01T07:02:15.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 6927880,
+  "etag": "W/\"1790838135.777134-6927880-1096160635\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "b7ecdd4e1fc03bd774d627afe5a4d9b08684b5b9a19c580b2e0e8604be9b9123",
+  "byteSize": 5078981
+}

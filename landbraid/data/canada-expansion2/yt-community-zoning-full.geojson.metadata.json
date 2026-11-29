@@ -1,0 +1,32 @@
+{
+  "id": "yt-community-zoning-full",
+  "title": "Yukon community zoning â€” full published territorial collection",
+  "output": "data/canada-expansion2/yt-community-zoning-full.geojson",
+  "sourceUrl": "https://open.yukon.ca/data/community-zoning",
+  "license": "Open Government Licence â€” Yukon",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 819,
+  "requestedObjectIds": 819,
+  "returnedObjectIds": 819,
+  "skippedRows": 0,
+  "featureCount": 819,
+  "bounds": [
+    -139.499081,
+    60.010505,
+    -132.344598,
+    64.080522
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 1682404,
+  "etag": "\"f4b9666\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "4b4b774a2d77df93e348fcdd9e04ba37f1a7c6eaaf57300c50b1e198ace7a14f",
+  "byteSize": 1679027
+}

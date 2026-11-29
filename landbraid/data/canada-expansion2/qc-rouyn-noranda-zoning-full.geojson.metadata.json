@@ -1,0 +1,28 @@
+{
+  "id": "qc-rouyn-noranda-zoning-full",
+  "title": "Rouyn-Noranda municipal zoning â€” full published city export",
+  "output": "data/canada-expansion2/qc-rouyn-noranda-zoning-full.geojson",
+  "sourceUrl": "https://www.donneesquebec.ca/recherche/dataset/4a69c2484a2540de9f9eb58b908d4d0f_0",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 1058,
+  "bounds": [
+    -79.517636337,
+    47.7023747183,
+    -78.2210651017,
+    48.5751679136
+  ],
+  "sourceUpdatedAt": "2025-07-29T18:56:55.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 50481096,
+  "etag": "W/\"1753815415.5005412-50481096-1232934504\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "166de6cd2816b1ed7eb158630a2800be9bffdcab0b07a4a66e01b702cce90fb2",
+  "byteSize": 37121675
+}

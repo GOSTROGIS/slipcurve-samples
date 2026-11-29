@@ -1,0 +1,28 @@
+{
+  "id": "qc-levis-zoning-full",
+  "title": "LÃ©vis municipal zoning â€” full published city export",
+  "output": "data/canada-expansion2/qc-levis-zoning-full.geojson",
+  "sourceUrl": "https://www.donneesquebec.ca/recherche/dataset/zonage-levis",
+  "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "featureCount": 1716,
+  "bounds": [
+    -71.5173068148,
+    46.5728976875,
+    -70.9944366119,
+    46.8426878252
+  ],
+  "sourceUpdatedAt": "2026-09-29T12:17:40.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 5206501,
+  "etag": "W/\"1790684260.1773996-5206501-1025578435\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "300fcf3523a7b3dd2da50d4aeba673ec3089aa88e624d074db0e729f9cccbbf5",
+  "byteSize": 3769177
+}
