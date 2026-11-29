@@ -1,0 +1,118 @@
+{
+  "checkedAt": "2026-10-25T08:24:46.871870+00:00",
+  "sources": {
+    "nl-domestic-harvest-areas-newfoundland": {
+      "endpoint": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_DomesticHarvestBlocks_NF/FeatureServer/0",
+      "sourceUrl": "https://gnl.maps.arcgis.com/home/item.html?id=9083ad05b0ed470abdc589d72727d385",
+      "license": "Open Government Licence - Newfoundland and Labrador",
+      "licenseUrl": "https://opendata.gov.nl.ca/public/opendata/page/?page-id=licence",
+      "recordCount": 623,
+      "inventoryRecheckMatched": true,
+      "geometryCounts": {
+        "Polygon": 485,
+        "MultiPolygon": 138
+      },
+      "snapshotBytes": 6896294,
+      "sha256": "5bfbf845226ec624886343526bcc13f1de88d901088621e8c7fcafad874e820e",
+      "arcgisEditingInfo": {
+        "lastEditDate": 1792877904225,
+        "schemaLastEditDate": 1707488430256,
+        "dataLastEditDate": 1705587272860
+      },
+      "arcgisEditingInfoIso": {
+        "lastEditDate": "2026-10-24T21:38:24.225000+00:00",
+        "schemaLastEditDate": "2024-02-09T14:20:30.256000+00:00",
+        "dataLastEditDate": "2024-01-18T14:14:32.860000+00:00"
+      },
+      "BLOCKDATE": {
+        "nonNull": 622,
+        "null": 1,
+        "minIso": "2024-01-31T03:30:00+00:00",
+        "maxIso": "2024-01-31T03:30:00+00:00"
+      },
+      "note": "All published source IDs matched after download; no subset or arbitrary sample. Coordinates generalized at requested 0.00001 degree tolerance and 6 decimal precision, not a positional-accuracy claim. BLOCKDATE is source block-date field, not permit issue/expiry. Data edit date and later service edit date remain distinct."
+    },
+    "nl-domestic-harvest-areas-labrador": {
+      "endpoint": "https://services8.arcgis.com/aCyQID5qQcyrJMm2/arcgis/rest/services/FFA_DomesticHarvestBlocks_LB/FeatureServer/0",
+      "sourceUrl": "https://gnl.maps.arcgis.com/home/item.html?id=2c25879fabed4251b070fe60afb2fa5a",
+      "license": "Open Government Licence - Newfoundland and Labrador",
+      "licenseUrl": "https://opendata.gov.nl.ca/public/opendata/page/?page-id=licence",
+      "recordCount": 102,
+      "inventoryRecheckMatched": true,
+      "geometryCounts": {
+        "Polygon": 100,
+        "MultiPolygon": 2
+      },
+      "snapshotBytes": 790900,
+      "sha256": "94dfc0d73b239dfebd0cfab9b745e733c73994e6a7f84fea5b5bd9449538f5e6",
+      "arcgisEditingInfo": {
+        "lastEditDate": 1792877897664,
+        "schemaLastEditDate": 1707488418942,
+        "dataLastEditDate": 1706278383391
+      },
+      "arcgisEditingInfoIso": {
+        "lastEditDate": "2026-10-24T21:38:17.664000+00:00",
+        "schemaLastEditDate": "2024-02-09T14:20:18.942000+00:00",
+        "dataLastEditDate": "2024-01-26T14:13:03.391000+00:00"
+      },
+      "BLOCKDATE": {
+        "nonNull": 0,
+        "null": 102,
+        "minIso": null,
+        "maxIso": null
+      },
+      "note": "All published source IDs matched after download; no subset or arbitrary sample. Coordinates generalized at requested 0.00001 degree tolerance and 6 decimal precision, not a positional-accuracy claim. BLOCKDATE is source block-date field, not permit issue/expiry. Data edit date and later service edit date remain distinct."
+    },
+    "ns-crown-harvest-plans-archive-full": {
+      "endpoint": "https://nsgiwa.novascotia.ca/arcgis/rest/services/PLAN/PLAN_CrownHarvestPlans_WM84/MapServer/1",
+      "sourceUrl": "https://data.novascotia.ca/Lands-Forests-and-Wildlife/Crown-Land-Harvest-Plans/ag3d-ztdm",
+      "license": "Open Government Licence - Nova Scotia",
+      "licenseMetadataUrl": "https://data.novascotia.ca/api/views/ag3d-ztdm.json",
+      "licensedDownloadUrl": "https://nsgi.novascotia.ca/WSF_DDS/DDS.svc/DownloadFile?tkey=fhrTtdnDvfytwLz6&id=183",
+      "licensedDownloadBytes": 24413297,
+      "licensedDownloadSha256": "576d53ea68c9c2e831b28d567a32dbd1b1f7943f177d6dea9ae4435fc420c7fa",
+      "licensedArchiveFilename": "PLAN_CrownHarvestPlansArchived_UT83.shp",
+      "licensedArchiveRecordCount": 7151,
+      "licensedArchiveShapeTypes": {
+        "15": 7151
+      },
+      "licensedArchiveCRS": "EPSG:2961 - NAD83(CSRS) / UTM zone 20N",
+      "archiveRecordCount": 7151,
+      "currentLayerRecordCount": 0,
+      "inventoryRecheckMatched": true,
+      "licensedExportComparison": {
+        "matchedObjectIds": 7151,
+        "comparedNonGeometryAttributeValues": 107265,
+        "attributeDifferences": 0,
+        "comparisonMethod": "Compared all 15 retained non-geometry fields by OBJECTID. Mapped DBF-truncated field names; parsed YYYYMMDDHHMMSS as UTC; numeric tolerance 1e-6. Geometry differs by explicit server reprojection/generalization; source SHP inventory contains 7,151 PolygonZ records."
+      },
+      "geometryCounts": {
+        "Polygon": 4248,
+        "MultiPolygon": 2903
+      },
+      "statuses": {
+        "Comment Period Expired": 7151
+      },
+      "sourceDateRanges": {
+        "Rev_Date": {
+          "nonNull": 7151,
+          "min": "2016-04-10T12:00:00+00:00",
+          "max": "2026-09-06T12:00:00+00:00"
+        },
+        "Sub_Date": {
+          "nonNull": 7151,
+          "min": "2016-03-14T12:00:00+00:00",
+          "max": "2026-08-13T12:00:00+00:00"
+        },
+        "Sub_Release": {
+          "nonNull": 7151,
+          "min": "2016-03-21T12:00:00+00:00",
+          "max": "2026-08-17T12:00:00+00:00"
+        }
+      },
+      "snapshotBytes": 31614979,
+      "sha256": "3e3e8dc34f873815162fce9e41cc05d4ac15e550433de42511a36cad9b5f5984",
+      "interpretation": "All archived plans have expired comment periods. No inference of approval, issued permits, completed harvest or current operational validity. The complete archive matches the specifically licensed download, so the daily refresh uses the same public ArcGIS archive through the existing adapter."
+    }
+  }
+}

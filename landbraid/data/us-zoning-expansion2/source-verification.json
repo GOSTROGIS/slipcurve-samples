@@ -1,0 +1,305 @@
+{
+  "checkedAt": "2026-10-25T09:27:26.957820+00:00",
+  "verificationStage": "Complete geometry snapshots; counts, complete object-ID inventories and layer metadata/revisions agreed before and after acquisition",
+  "sources": {
+    "us-az-phoenix-zoning-full": {
+      "publisher": "City of Phoenix",
+      "itemUrl": "https://www.arcgis.com/home/item.html?id=254b382eecd64c548e587b9aaa5de54d",
+      "itemMetadataUrl": "https://www.arcgis.com/sharing/rest/content/items/254b382eecd64c548e587b9aaa5de54d?f=json",
+      "itemOwner": "City_of_Phoenix",
+      "itemOrganization": "cfKakmeHE95cgeEK",
+      "itemAccess": "public",
+      "itemMetadataSha256": "13ec9ab73afee96e6a64c4a405db3682d23a42b9d9baaa3bba16cea240396cc4",
+      "itemModifiedAt": "2026-10-22T15:09:11+00:00",
+      "endpoint": "https://services.arcgis.com/cfKakmeHE95cgeEK/arcgis/rest/services/AllZoning/FeatureServer/2",
+      "layerName": "Zoning",
+      "geometryType": "esriGeometryPolygon",
+      "nativeCRS": {
+        "wkid": 2868,
+        "latestWkid": 2868
+      },
+      "sourceFields": {
+        "ACRES": {
+          "type": "esriFieldTypeDouble",
+          "alias": "Acres",
+          "domain": null
+        },
+        "REDEFINE1": {
+          "type": "esriFieldTypeString",
+          "alias": "Case",
+          "domain": null
+        },
+        "LABEL1": {
+          "type": "esriFieldTypeString",
+          "alias": "Zoning",
+          "domain": null
+        },
+        "OBJECTID": {
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        "GEN_ZONE": {
+          "type": "esriFieldTypeString",
+          "alias": "GEN_ZONE",
+          "domain": null
+        },
+        "INSERT_DATE": {
+          "type": "esriFieldTypeDate",
+          "alias": "INSERT_DATE",
+          "domain": null
+        },
+        "UPDATE_DATE": {
+          "type": "esriFieldTypeDate",
+          "alias": "UPDATE_DATE",
+          "domain": null
+        },
+        "TOD": {
+          "type": "esriFieldTypeString",
+          "alias": "TOD",
+          "domain": null
+        },
+        "ANID": {
+          "type": "esriFieldTypeInteger",
+          "alias": "ANID",
+          "domain": null
+        }
+      },
+      "layerMetadataSha256": "b990a38aae50e172306a932035e12a3a55788c8b0db4f4423385a39c1faf6006",
+      "snapshot": {
+        "path": "data/us-zoning-expansion2/phoenix-zoning.geojson",
+        "featureCount": 9667,
+        "uniqueObjectIds": 9667,
+        "geometryTypeCounts": {
+          "Polygon": 9398,
+          "MultiPolygon": 269
+        },
+        "bounds": [
+          -112.324054446398,
+          33.2904479897306,
+          -111.925506246135,
+          33.9183598421512
+        ],
+        "byteSize": 25831750,
+        "sha256": "348ca652fe2104f016cead2b39c63d2b661134ed6c9f86dbfc55f1178588d99d",
+        "sourceIdInventorySha256": "b71bbccf96549540a4a363b3de83a3f27c92ac5bb49385506dfba908c26a4616",
+        "skippedFeatures": 0,
+        "simplified": false,
+        "sample": false
+      },
+      "dates": {
+        "checkedAt": "2026-10-25T09:22:44.771Z",
+        "sourceDataLastEditDate": "2026-09-17T23:09:48.172Z",
+        "sourceMaintenanceLastEditDate": "2026-09-17T23:09:48.172Z",
+        "sourceSchemaLastEditDate": "2026-09-17T23:09:48.172Z"
+      },
+      "dateInterpretation": "Data-edit, metadata/item and retrieval timestamps are separate; none establishes a legal effective date for every zone.",
+      "licenceReview": {
+        "reviewedAt": "2026-10-25T09:27:26.957820+00:00",
+        "documentBytes": 27768,
+        "documentSha256": "2b855bfc6b782c88c94d222c902e05e4b0bf67ad6c259cb1b283c1ffa7748ff6",
+        "canonicalUrl": "https://phoenixopendata.com/pages/terms-of-use",
+        "evidenceUrl": "https://phoenixopendata.com/pages/terms-of-use",
+        "interpretation": "Limited, revocable reuse/reproduction/redistribution grant for City Open Data; City ownership retained; no warranty, no implied endorsement, exclusions and other terms apply."
+      },
+      "sourceMaintenanceFieldRanges": {
+        "INSERT_DATE": {
+          "min": 1681763460000,
+          "max": 1789668400000
+        },
+        "UPDATE_DATE": {
+          "min": 1681763461000,
+          "max": 1789678903000
+        }
+      }
+    },
+    "us-co-denver-zoning-full": {
+      "publisher": "City and County of Denver",
+      "itemUrl": "https://opendata-geospatialdenver.hub.arcgis.com/datasets/geospatialDenver::zoning/about",
+      "itemMetadataUrl": "https://www.arcgis.com/sharing/rest/content/items/480d73ed76e041ba9f4faa05699c4f93?f=json",
+      "itemOwner": "The_City_and_County_of_Denver",
+      "itemOrganization": "zdB7qR0BtYrg0Xpl",
+      "itemAccess": "public",
+      "itemMetadataSha256": "85fe1da71044c04dd81342a43c6da30227f59718cec42d7368c6d628f4b5ee08",
+      "itemModifiedAt": "2026-10-16T11:38:51+00:00",
+      "endpoint": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_ZONE_ZONING_A/FeatureServer/209",
+      "layerName": "ZONE_ZONING_A",
+      "geometryType": "esriGeometryPolygon",
+      "nativeCRS": {
+        "wkid": 2877,
+        "latestWkid": 2877
+      },
+      "sourceFields": {
+        "OBJECTID": {
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        "ZCODE_VERSION": {
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "ZCODE_VERSION",
+          "domain": null
+        },
+        "ZONE_DESCRIPTION": {
+          "type": "esriFieldTypeString",
+          "alias": "ZONE_DESCRIPTION",
+          "domain": null
+        },
+        "NBHD_CONTEXT": {
+          "type": "esriFieldTypeString",
+          "alias": "NBHD_CONTEXT",
+          "domain": null
+        },
+        "ZONE_DISTRICT_GROUP": {
+          "type": "esriFieldTypeString",
+          "alias": "ZONE_DISTRICT_GROUP",
+          "domain": null
+        },
+        "ZONE_USE_FORM": {
+          "type": "esriFieldTypeString",
+          "alias": "ZONE_USE_FORM",
+          "domain": null
+        },
+        "ZONE_DISTRICT": {
+          "type": "esriFieldTypeString",
+          "alias": "ZONE_DISTRICT",
+          "domain": null
+        },
+        "ZONE_DIST_TYPE": {
+          "type": "esriFieldTypeString",
+          "alias": "ZONE_DIST_TYPE",
+          "domain": null
+        },
+        "OVERLAY_DISTRICT": {
+          "type": "esriFieldTypeString",
+          "alias": "OVERLAY_DISTRICT",
+          "domain": null
+        },
+        "WAIVERS": {
+          "type": "esriFieldTypeString",
+          "alias": "WAIVERS",
+          "domain": null
+        },
+        "CONDITIONS": {
+          "type": "esriFieldTypeString",
+          "alias": "CONDITIONS",
+          "domain": null
+        },
+        "PUD_NUM": {
+          "type": "esriFieldTypeString",
+          "alias": "PUD_NUM",
+          "domain": null
+        },
+        "PUD_STD_ZONE_DIST": {
+          "type": "esriFieldTypeString",
+          "alias": "PUD_STD_ZONE_DIST",
+          "domain": null
+        },
+        "ORD_NUM": {
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "ORD_NUM",
+          "domain": null
+        },
+        "ORD_YEAR": {
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "ORD_YEAR",
+          "domain": null
+        },
+        "NOTES": {
+          "type": "esriFieldTypeString",
+          "alias": "NOTES",
+          "domain": null
+        },
+        "PUD_DOCUMENT": {
+          "type": "esriFieldTypeString",
+          "alias": "PUD_DOCUMENT",
+          "domain": null
+        },
+        "GlobalID": {
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GLOBALID",
+          "domain": null
+        },
+        "HEIGHT_STORIES": {
+          "type": "esriFieldTypeDouble",
+          "alias": "HEIGHT_STORIES",
+          "domain": null
+        },
+        "ADU": {
+          "type": "esriFieldTypeString",
+          "alias": "ADU",
+          "domain": null
+        }
+      },
+      "layerMetadataSha256": "b41b2cc24e9c7b95ca236aec9ca0edd90f2db65efc88afe683ed4687a4909a43",
+      "snapshot": {
+        "path": "data/us-zoning-expansion2/denver-zoning.geojson",
+        "featureCount": 3780,
+        "uniqueObjectIds": 3780,
+        "geometryTypeCounts": {
+          "Polygon": 3760,
+          "MultiPolygon": 20
+        },
+        "bounds": [
+          -105.10996707996,
+          39.6142829111771,
+          -104.599538414438,
+          39.9142092412793
+        ],
+        "byteSize": 9080309,
+        "sha256": "f29991a365cde62f505d4315d36e651d5aaec5b2d10cc7011d744dbd5a164be6",
+        "sourceIdInventorySha256": "2a9fd95a9d325ea47b670a671d0e99c6a4f27b68900159d54a9ef8aa4bbba4aa",
+        "skippedFeatures": 0,
+        "simplified": false,
+        "sample": false
+      },
+      "dates": {
+        "checkedAt": "2026-10-25T09:17:59.230Z",
+        "sourceDataLastEditDate": "2026-10-16T11:38:42.442Z",
+        "sourceMaintenanceLastEditDate": "2026-10-16T11:39:00.017Z",
+        "sourceSchemaLastEditDate": "2026-10-16T11:39:00.017Z"
+      },
+      "dateInterpretation": "Data-edit, metadata/item and retrieval timestamps are separate; none establishes a legal effective date for every zone.",
+      "licenceReview": {
+        "reviewedAt": "2026-10-25T09:27:26.957820+00:00",
+        "documentBytes": 35841,
+        "documentSha256": "1b29a03e0a2b21ba4ab7484e6a2b4fae3f676e6ced596ad7361dd1675e52b89c",
+        "canonicalUrl": "https://opendata-geospatialdenver.hub.arcgis.com/",
+        "evidenceUrl": "https://www.arcgis.com/sharing/rest/content/items/08ac95d2733c45059ec5a3c76faa770d/data?f=json",
+        "interpretation": "Catalogue explicitly licenses open data under CC BY 3.0. Credit City of Denver Open Data Catalog and link licence; dataset-specific as-is and not-for-engineering use constraints remain visible."
+      },
+      "sourceCodeVersionCounts": {
+        "1959": 951,
+        "2010": 2829
+      }
+    }
+  },
+  "rejectedDirectPhoenixFeed": {
+    "endpoint": "https://maps.phoenix.gov/pub/rest/services/Public/Zoning/MapServer/0",
+    "itemUrl": "https://www.arcgis.com/home/item.html?id=d4e1e600f9404d9ea104de8ac36b5724",
+    "count": 9671,
+    "uniqueObjectIds": 9671,
+    "failingObjectId": 7447776,
+    "sourceLabel": "S-1",
+    "geometryType": "MultiPolygon",
+    "zeroBasedPolygonIndex": 5,
+    "zeroBasedRingIndex": 1,
+    "ring": [
+      [
+        -112.10026184974733,
+        33.374310026343856
+      ],
+      [
+        -112.10025251641538,
+        33.37435993903283
+      ],
+      [
+        -112.10026184974733,
+        33.374310026343856
+      ]
+    ],
+    "reason": "Closed interior ring has only three positions and two distinct vertices; structurally invalid GeoJSON ring. Raw export and tested server generalizations retain defect. No feature was discarded and no geometry repaired. Entire direct refresh was rejected.",
+    "sourceDataLastEditDate": null,
+    "gap": "The older official hosted copy contains 9667 features with different IDs; the count difference is not an identified missing-feature list or proof of equal content. Direct data date is not published; item/HTTP/record-maintenance dates do not establish complete geometry currency."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ns-crown-harvest-plans-archive-full",
+  "title": "Nova Scotia archived Crown harvest plans — full published archive",
+  "output": "data/canada-expansion4/ns-crown-harvest-plans-archive-full.geojson",
+  "sourceUrl": "https://data.novascotia.ca/Lands-Forests-and-Wildlife/Crown-Land-Harvest-Plans/ag3d-ztdm",
+  "license": "Open Government Licence - Nova Scotia; archive matched to licensed SHP export",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 7151,
+  "requestedObjectIds": 7151,
+  "returnedObjectIds": 7151,
+  "skippedRows": 0,
+  "featureCount": 7151,
+  "bounds": [
+    -66.127975,
+    43.646997,
+    -59.889094,
+    46.867951
+  ],
+  "sourceUpdatedAt": null,
+  "sourcePublishedAt": null,
+  "receivedBytes": 31655601,
+  "etag": "\"1788882709\"",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "3e3e8dc34f873815162fce9e41cc05d4ac15e550433de42511a36cad9b5f5984",
+  "byteSize": 31614979
+}

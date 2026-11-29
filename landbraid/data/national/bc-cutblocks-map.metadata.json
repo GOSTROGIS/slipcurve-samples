@@ -1,0 +1,32 @@
+{
+  "id": "bc-forest-cutblocks",
+  "updatedAt": "2026-10-25T05:11:23.269453+00:00",
+  "sourceUrl": "https://open.canada.ca/data/dataset/dfb8b498-fa4b-4286-b3ec-58db88aca1cf",
+  "endpoint": "https://openmaps.gov.bc.ca/geo/pub/WHSE_FOREST_TENURE.FTEN_CUT_BLOCK_POLY_SVW/ows",
+  "layer": "pub:WHSE_FOREST_TENURE.FTEN_CUT_BLOCK_POLY_SVW",
+  "style": "2840_2841",
+  "styleTitle": "All_Forest_Cut_Blocks_FTEN",
+  "version": "1.3.0",
+  "maxScaleDenominator": 125000,
+  "capabilitiesBytes": 21584,
+  "getMapCheck": {
+    "crs": "EPSG:3857",
+    "bbox": [
+      -14007500,
+      7232800,
+      -14003500,
+      7236800
+    ],
+    "width": 512,
+    "height": 512,
+    "pngBytes": 58016,
+    "visuallyChecked": true,
+    "result": "Visible cutblock polygon fills, outlines and source labels"
+  },
+  "geometryTypes": [
+    "Polygon",
+    "MultiPolygon"
+  ],
+  "featureCount": null,
+  "notes": "No feature count asserted. All published life-cycle statuses shown through the publisher all-cutblocks style; rendered imagery, not a local vector copy."
+}

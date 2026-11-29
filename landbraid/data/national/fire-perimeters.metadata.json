@@ -1,0 +1,52 @@
+{
+  "id": "ca-nbac-fire-perimeters",
+  "updatedAt": "2026-10-25T04:57:12.184781+00:00",
+  "sourceUrl": "https://cwfis.cfs.nrcan.gc.ca/en/fire-history",
+  "endpoint": "https://cwfis.cfs.nrcan.gc.ca/geoserver/public/wms",
+  "rendering": "Live WMS polygon imagery; no local vector copy",
+  "typeName": "public:nbac",
+  "featureCount": 50831,
+  "minimumYear": 1972,
+  "maximumYear": 2024,
+  "spatialCheck": {
+    "filter": "BBOX(geometry,-142,40,-50,84,'EPSG:4326')",
+    "matched": 50831,
+    "unfilteredMatched": 50831,
+    "meaning": "Every published polygon intersects this broad Canadian envelope; not per-vertex validation or an exact national-boundary clip"
+  },
+  "wmsCheck": {
+    "version": "1.1.1",
+    "crs": "EPSG:3857",
+    "imageBytes": 148857,
+    "imageSignature": "PNG",
+    "layer": "nbac",
+    "style": "nbac_year_ramp"
+  },
+  "localVectorGap": "NFDB polygon ZIP742MB and full NBAC ZIP1GB; no public server-side simplification verified. Live WMS chosen to preserve complete published polygon display without a huge local download.",
+  "pointFallbackExclusion": {
+    "sourceId": "PC-BA-2018-2018BA5",
+    "sourceLatitude": 0,
+    "sourceLongitude": 0,
+    "invalidGeometry": [
+      -144.95614481,
+      -90
+    ],
+    "reason": "Zero source coordinates and non-Canadian transformed sentinel location"
+  },
+  "fcsiBoundaryCheck": {
+    "endpoint": "https://geo.sac-isc.gc.ca/geomatics/rest/services/ATRIS_PRD/FEDERAL_CONTAMINATED_SITES_E/MapServer/1",
+    "geometryType": "esriGeometryPoint",
+    "result": "No published national site polygons verified; keep actual points, no buffers"
+  },
+  "pointFallbackQuery": "https://cwfis.cfs.nrcan.gc.ca/geoserver/public/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=public%3ANFDB_point&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=30000&CQL_FILTER=BBOX%28the_geom%2C-142%2C40%2C-50%2C84%2C%27EPSG%3A4326%27%29",
+  "pointAttributeGeometryDiscrepancies": [
+    {
+      "id": "NL-2023-2023-603",
+      "issue": "Longitude attribute is positive61.07878 but published geometry longitude is-61.07877761; published Canadian geometry retained."
+    },
+    {
+      "id": "YT-2000-9900DA999",
+      "issue": "Latitude/longitude attributes are0/0 but published geometry is[-136.16073158,65.63636243]; published Canadian geometry retained."
+    }
+  ]
+}

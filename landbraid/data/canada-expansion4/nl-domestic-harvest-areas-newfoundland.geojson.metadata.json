@@ -1,0 +1,32 @@
+{
+  "id": "nl-domestic-harvest-areas-newfoundland",
+  "title": "Newfoundland domestic harvest areas — full published areas",
+  "output": "data/canada-expansion4/nl-domestic-harvest-areas-newfoundland.geojson",
+  "sourceUrl": "https://gnl.maps.arcgis.com/home/item.html?id=9083ad05b0ed470abdc589d72727d385",
+  "license": "Open Government Licence - Newfoundland and Labrador",
+  "checkedAt": "2026-10-29T19:00:21.402Z",
+  "retrievedAt": "2026-10-29T19:00:21.402Z",
+  "lastSuccess": "2026-10-29T19:00:21.402Z",
+  "maxAgeHours": 24,
+  "sourceFeatureCount": 623,
+  "requestedObjectIds": 623,
+  "returnedObjectIds": 623,
+  "skippedRows": 0,
+  "featureCount": 623,
+  "bounds": [
+    -59.39586,
+    46.641705,
+    -52.633974,
+    51.595469
+  ],
+  "sourceUpdatedAt": "2026-10-28T21:37:40.000Z",
+  "sourcePublishedAt": null,
+  "receivedBytes": 6899072,
+  "etag": "sd6905_-1181036277",
+  "partial": false,
+  "crs": "EPSG:4326",
+  "crsNote": "GeoJSON default WGS84 coordinates; longitude/latitude ranges validated.",
+  "snapshotIntegrity": "sha256-pair-v1",
+  "sha256": "5bfbf845226ec624886343526bcc13f1de88d901088621e8c7fcafad874e820e",
+  "byteSize": 6896294
+}
