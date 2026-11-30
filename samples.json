@@ -189,86 +189,6 @@
    "open": "MODULE_DRW"
   },
   {
-   "id": "old-exhibition-arena",
-   "title": "Old Exhibition Arena Redevelopment (Winnipeg)",
-   "detail": "Issued for Construction set (2024-12-18), 103 sheets across six disciplines: City of Winnipeg Bid Opportunity 313-2024B.",
-   "drawings": [
-    {
-     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-1.pdf",
-     "number": "A-SET-1",
-     "title": "Architectural IFC set part 1 (A0.0 to A4.1)",
-     "discipline": "Architectural",
-     "sha256": "521e86cf46473c0e0b280b40ece5d31e76d0901790b16f438cfc3414fe294d84",
-     "size": 14019145,
-     "pages": 21
-    },
-    {
-     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-2.pdf",
-     "number": "A-SET-2",
-     "title": "Architectural IFC set part 2 (A5.0 to A6.9)",
-     "discipline": "Architectural",
-     "sha256": "e180dd945370e14cc7c32ae99e1fb5f4c109444d759fc54254e61f4263919106",
-     "size": 11652346,
-     "pages": 11
-    },
-    {
-     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-3.pdf",
-     "number": "A-SET-3",
-     "title": "Architectural IFC set part 3 (A7.0 to A9.3)",
-     "discipline": "Architectural",
-     "sha256": "1357097a7a6181916f89512196f06f2ef7b897beb50b40a132f93e79f5067338",
-     "size": 13526135,
-     "pages": 14
-    },
-    {
-     "path": "old-exhibition-arena/OldExhibitionArena-Civil.pdf",
-     "number": "C-SET",
-     "title": "Civil IFC set (survey, C1.1 to C2.1)",
-     "discipline": "Civil",
-     "sha256": "5d5a09c65fb1519d62327ae78022199df645fa68e0f871be0271dcb776853387",
-     "size": 8196171,
-     "pages": 4
-    },
-    {
-     "path": "old-exhibition-arena/OldExhibitionArena-Structural.pdf",
-     "number": "S-SET",
-     "title": "Structural IFC set (S0.1 to S6.2)",
-     "discipline": "Structural",
-     "sha256": "e6e040c3d6f1ea2971ecefb14d956ee1b44dd6fe57847391492f0f41b81efe49",
-     "size": 13523173,
-     "pages": 14
-    },
-    {
-     "path": "old-exhibition-arena/OldExhibitionArena-Mechanical.pdf",
-     "number": "M-SET",
-     "title": "Mechanical IFC set (M0.0 to M5.4)",
-     "discipline": "Mechanical",
-     "sha256": "18e3bb06357d7a16110d164757dfc5132f6cc419a9b805adec727e6555d23d08",
-     "size": 17940578,
-     "pages": 15
-    },
-    {
-     "path": "old-exhibition-arena/OldExhibitionArena-Electrical.pdf",
-     "number": "E-SET",
-     "title": "Electrical IFC set (E1.0 to E7.2)",
-     "discipline": "Electrical",
-     "sha256": "b5b42dd1e9ad4de62e07e34b1717ae1425f0c9a4b893c49feafdf4d16a90cbbd",
-     "size": 10941413,
-     "pages": 15
-    },
-    {
-     "path": "old-exhibition-arena/OldExhibitionArena-Landscape.pdf",
-     "number": "L-SET",
-     "title": "Landscape IFC set (L1.1 to L2.4)",
-     "discipline": "Architectural",
-     "sha256": "7408cb98728f27a818814b7ab715d9a7a87b228d2342b8ca3eefe4ec47558713",
-     "size": 7044863,
-     "pages": 9
-    }
-   ],
-   "open": "MODULE_DRW"
-  },
-  {
    "id": "pleasant-hill-adu",
    "title": "Pleasant Hill ADU — Plan 2 (1-bed, 636 sf)",
    "detail": "Public-domain pre-approved ADU set: 45 sheets, architectural + structural (City of Pleasant Hill, CA).",
@@ -388,6 +308,32 @@
    "open": "MODULE_DRW"
   },
   {
+   "id": "cmhc-bc-fourplex-01",
+   "title": "CMHC BC Fourplex 01 (4 units, 3 storeys)",
+   "detail": "CMHC Housing Design Catalogue drawing book (MGA, 2025): architectural, structural, mechanical and electrical, split into two PDFs at a page break.",
+   "drawings": [
+    {
+     "path": "cmhc-bc-fourplex-01/CMHC-BC-Fourplex-01-1.pdf",
+     "number": "A-BOOK-1",
+     "title": "Drawing book, part 1",
+     "discipline": "Architectural",
+     "sha256": "b9f42e45c5883b714d9f09ad08c30f2a72a71bf4d84264137b427e6f5f3c571e",
+     "size": 21256453,
+     "pages": 18
+    },
+    {
+     "path": "cmhc-bc-fourplex-01/CMHC-BC-Fourplex-01-2.pdf",
+     "number": "A-BOOK-2",
+     "title": "Drawing book, part 2",
+     "discipline": "Architectural",
+     "sha256": "ccd26b17200b446b0d6abd852597f5cc1d532b2d415879bd4f4df2ed9a954a76",
+     "size": 22945431,
+     "pages": 18
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
    "id": "cmhc-bc-fourplex-02",
    "title": "CMHC BC Fourplex 02 (4 units, 556 sq.m)",
    "detail": "CMHC Housing Design Catalogue architectural drawing book (MGA, 2025), split into two PDFs at a page break.",
@@ -435,6 +381,86 @@
      "sha256": "8d7ee6311e95fd5c129832d88fbdfc2c7beb4fe0c844c85c6d2e23d0d8bfc566",
      "size": 3545259,
      "pages": 25
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "old-exhibition-arena",
+   "title": "Old Exhibition Arena Redevelopment (Winnipeg)",
+   "detail": "Issued for Construction set (2024-12-18), 103 sheets across six disciplines: City of Winnipeg Bid Opportunity 313-2024B.",
+   "drawings": [
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-1.pdf",
+     "number": "A-SET-1",
+     "title": "Architectural IFC set part 1 (A0.0 to A4.1)",
+     "discipline": "Architectural",
+     "sha256": "521e86cf46473c0e0b280b40ece5d31e76d0901790b16f438cfc3414fe294d84",
+     "size": 14019145,
+     "pages": 21
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-2.pdf",
+     "number": "A-SET-2",
+     "title": "Architectural IFC set part 2 (A5.0 to A6.9)",
+     "discipline": "Architectural",
+     "sha256": "e180dd945370e14cc7c32ae99e1fb5f4c109444d759fc54254e61f4263919106",
+     "size": 11652346,
+     "pages": 11
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-3.pdf",
+     "number": "A-SET-3",
+     "title": "Architectural IFC set part 3 (A7.0 to A9.3)",
+     "discipline": "Architectural",
+     "sha256": "1357097a7a6181916f89512196f06f2ef7b897beb50b40a132f93e79f5067338",
+     "size": 13526135,
+     "pages": 14
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Civil.pdf",
+     "number": "C-SET",
+     "title": "Civil IFC set (survey, C1.1 to C2.1)",
+     "discipline": "Civil",
+     "sha256": "5d5a09c65fb1519d62327ae78022199df645fa68e0f871be0271dcb776853387",
+     "size": 8196171,
+     "pages": 4
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Structural.pdf",
+     "number": "S-SET",
+     "title": "Structural IFC set (S0.1 to S6.2)",
+     "discipline": "Structural",
+     "sha256": "e6e040c3d6f1ea2971ecefb14d956ee1b44dd6fe57847391492f0f41b81efe49",
+     "size": 13523173,
+     "pages": 14
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Mechanical.pdf",
+     "number": "M-SET",
+     "title": "Mechanical IFC set (M0.0 to M5.4)",
+     "discipline": "Mechanical",
+     "sha256": "18e3bb06357d7a16110d164757dfc5132f6cc419a9b805adec727e6555d23d08",
+     "size": 17940578,
+     "pages": 15
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Electrical.pdf",
+     "number": "E-SET",
+     "title": "Electrical IFC set (E1.0 to E7.2)",
+     "discipline": "Electrical",
+     "sha256": "b5b42dd1e9ad4de62e07e34b1717ae1425f0c9a4b893c49feafdf4d16a90cbbd",
+     "size": 10941413,
+     "pages": 15
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Landscape.pdf",
+     "number": "L-SET",
+     "title": "Landscape IFC set (L1.1 to L2.4)",
+     "discipline": "Architectural",
+     "sha256": "7408cb98728f27a818814b7ab715d9a7a87b228d2342b8ca3eefe4ec47558713",
+     "size": 7044863,
+     "pages": 9
     }
    ],
    "open": "MODULE_DRW"
