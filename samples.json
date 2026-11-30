@@ -170,6 +170,351 @@
     "size": 13457614
    },
    "open": "MODULE_11"
+  },
+  {
+   "id": "culver-city-adu",
+   "title": "Culver City ADU — Plan 2 (1-bed, 637 sf)",
+   "detail": "Complete public-domain pre-approved ADU set: 34 sheets — architectural, structural, mechanical & electrical, energy.",
+   "drawings": [
+    {
+     "path": "culver-city-adu/Culver-City-ADU-Plan-2.pdf",
+     "number": "ADU-SET",
+     "title": "Complete ADU drawing set (G, T24, A, S)",
+     "discipline": "Architectural",
+     "sha256": "accd1cfe4c0c9db1666d895204738698b9800ba7e23cb9cb1529f4db0dbf6578",
+     "size": 23568370,
+     "pages": 34
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "old-exhibition-arena",
+   "title": "Old Exhibition Arena Redevelopment (Winnipeg)",
+   "detail": "Issued for Construction set (2024-12-18), 103 sheets across six disciplines: City of Winnipeg Bid Opportunity 313-2024B.",
+   "drawings": [
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-1.pdf",
+     "number": "A-SET-1",
+     "title": "Architectural IFC set part 1 (A0.0 to A4.1)",
+     "discipline": "Architectural",
+     "sha256": "521e86cf46473c0e0b280b40ece5d31e76d0901790b16f438cfc3414fe294d84",
+     "size": 14019145,
+     "pages": 21
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-2.pdf",
+     "number": "A-SET-2",
+     "title": "Architectural IFC set part 2 (A5.0 to A6.9)",
+     "discipline": "Architectural",
+     "sha256": "e180dd945370e14cc7c32ae99e1fb5f4c109444d759fc54254e61f4263919106",
+     "size": 11652346,
+     "pages": 11
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Architectural-3.pdf",
+     "number": "A-SET-3",
+     "title": "Architectural IFC set part 3 (A7.0 to A9.3)",
+     "discipline": "Architectural",
+     "sha256": "1357097a7a6181916f89512196f06f2ef7b897beb50b40a132f93e79f5067338",
+     "size": 13526135,
+     "pages": 14
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Civil.pdf",
+     "number": "C-SET",
+     "title": "Civil IFC set (survey, C1.1 to C2.1)",
+     "discipline": "Civil",
+     "sha256": "5d5a09c65fb1519d62327ae78022199df645fa68e0f871be0271dcb776853387",
+     "size": 8196171,
+     "pages": 4
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Structural.pdf",
+     "number": "S-SET",
+     "title": "Structural IFC set (S0.1 to S6.2)",
+     "discipline": "Structural",
+     "sha256": "e6e040c3d6f1ea2971ecefb14d956ee1b44dd6fe57847391492f0f41b81efe49",
+     "size": 13523173,
+     "pages": 14
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Mechanical.pdf",
+     "number": "M-SET",
+     "title": "Mechanical IFC set (M0.0 to M5.4)",
+     "discipline": "Mechanical",
+     "sha256": "18e3bb06357d7a16110d164757dfc5132f6cc419a9b805adec727e6555d23d08",
+     "size": 17940578,
+     "pages": 15
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Electrical.pdf",
+     "number": "E-SET",
+     "title": "Electrical IFC set (E1.0 to E7.2)",
+     "discipline": "Electrical",
+     "sha256": "b5b42dd1e9ad4de62e07e34b1717ae1425f0c9a4b893c49feafdf4d16a90cbbd",
+     "size": 10941413,
+     "pages": 15
+    },
+    {
+     "path": "old-exhibition-arena/OldExhibitionArena-Landscape.pdf",
+     "number": "L-SET",
+     "title": "Landscape IFC set (L1.1 to L2.4)",
+     "discipline": "Architectural",
+     "sha256": "7408cb98728f27a818814b7ab715d9a7a87b228d2342b8ca3eefe4ec47558713",
+     "size": 7044863,
+     "pages": 9
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "pleasant-hill-adu",
+   "title": "Pleasant Hill ADU — Plan 2 (1-bed, 636 sf)",
+   "detail": "Public-domain pre-approved ADU set: 45 sheets, architectural + structural (City of Pleasant Hill, CA).",
+   "drawings": [
+    {
+     "path": "pleasant-hill-adu/Pleasant-Hill-ADU-Plan-2.pdf",
+     "number": "ADU-SET",
+     "title": "Complete ADU drawing set (A + S)",
+     "discipline": "Architectural",
+     "sha256": "08fce8f493ea6c47b465047e935a6f278cf05075227fc6583cd6ced975a3ab5d",
+     "size": 9134899,
+     "pages": 45
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "agoura-hills-adu",
+   "title": "Agoura Hills ADU — Plan 2 Cottage (1-bed, 750 sf)",
+   "detail": "Public-domain pre-approved ADU set: architectural (incl. mechanical & electrical plan) + structural, three exterior styles (City of Agoura Hills, CA).",
+   "drawings": [
+    {
+     "path": "agoura-hills-adu/Agoura-Hills-ADU-Plan-2.pdf",
+     "number": "ADU-SET",
+     "title": "Complete ADU drawing set (G, T24, A, S)",
+     "discipline": "Architectural",
+     "sha256": "37c232e58dd06c04c0136e0182457bcb1fba127ee73d7cfc673e7c3d5a1d2e56",
+     "size": 18313188,
+     "pages": 37
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "rocklin-adu",
+   "title": "Rocklin ADU — Model B1 (749 sf)",
+   "detail": "Permit-ready ADU set: architectural, electrical power plan, structural plans + details, Title 24 (City of Rocklin, CA).",
+   "drawings": [
+    {
+     "path": "rocklin-adu/Rocklin-ADU-Model-B1.pdf",
+     "number": "ADU-SET",
+     "title": "Permit-ready ADU drawing set (A, E, S, T24)",
+     "discipline": "Architectural",
+     "sha256": "142525bfef3c28c63956518ac2a502526c79da814dae36eaf554ce43714b5f54",
+     "size": 13047424,
+     "pages": 20
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "cmhc-bc-adu-01",
+   "title": "CMHC BC ADU 01 (1 unit, 50 sq.m)",
+   "detail": "CMHC Housing Design Catalogue architectural drawing book (MGA, 2025): assemblies, schedules, plans incl. adaptable variant, elevations, sections.",
+   "drawings": [
+    {
+     "path": "cmhc-bc-adu-01/CMHC-BC-ADU-01.pdf",
+     "number": "A-BOOK",
+     "title": "Architectural drawing book (A001 to A300)",
+     "discipline": "Architectural",
+     "sha256": "89d7c21f1460e37a265fe372abbe657d287b984cf550e1146f132e05512ae642",
+     "size": 19298912,
+     "pages": 28
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "cmhc-bc-adu-02",
+   "title": "CMHC BC ADU 02 (1 unit, 2 storeys, 94 sq.m)",
+   "detail": "CMHC Housing Design Catalogue architectural drawing book (MGA, 2025).",
+   "drawings": [
+    {
+     "path": "cmhc-bc-adu-02/CMHC-BC-ADU-02.pdf",
+     "number": "A-BOOK",
+     "title": "Architectural drawing book (A001 to A300)",
+     "discipline": "Architectural",
+     "sha256": "2a7a7591592015d53f2e3037eadec360292b7fb2dfc5667e03e3f9ddc83bf20b",
+     "size": 5892826,
+     "pages": 29
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "cmhc-bc-duplex",
+   "title": "CMHC BC Duplex (2 units, 272 sq.m)",
+   "detail": "CMHC Housing Design Catalogue architectural drawing book (MGA, 2025).",
+   "drawings": [
+    {
+     "path": "cmhc-bc-duplex/CMHC-BC-Duplex.pdf",
+     "number": "A-BOOK",
+     "title": "Architectural drawing book (A001 to A300)",
+     "discipline": "Architectural",
+     "sha256": "53a07191a309f09d6d86d9e552bbc0abead651af789186145ef64d36d94ffcbc",
+     "size": 7431141,
+     "pages": 35
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "cmhc-bc-rowhouse",
+   "title": "CMHC BC Rowhouse (2 units, 253 sq.m)",
+   "detail": "CMHC Housing Design Catalogue architectural drawing book (MGA, 2025), repeatable rowhouse unit.",
+   "drawings": [
+    {
+     "path": "cmhc-bc-rowhouse/CMHC-BC-Rowhouse.pdf",
+     "number": "A-BOOK",
+     "title": "Architectural drawing book (A001 to A300)",
+     "discipline": "Architectural",
+     "sha256": "6a265f8868cc16857c0fd7df33a841f16930783bfe0f3f4112e2d785948213cb",
+     "size": 7029925,
+     "pages": 35
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "cmhc-bc-fourplex-02",
+   "title": "CMHC BC Fourplex 02 (4 units, 556 sq.m)",
+   "detail": "CMHC Housing Design Catalogue architectural drawing book (MGA, 2025), split into two PDFs at a page break.",
+   "drawings": [
+    {
+     "path": "cmhc-bc-fourplex-02/CMHC-BC-Fourplex-02-1.pdf",
+     "number": "A-BOOK-1",
+     "title": "Architectural drawing book, part 1",
+     "discipline": "Architectural",
+     "sha256": "c5a3f4ffb4d155ad3ddeddf111409c860216399bf611069b7b92a63b56c6f7d7",
+     "size": 24248353,
+     "pages": 8
+    },
+    {
+     "path": "cmhc-bc-fourplex-02/CMHC-BC-Fourplex-02-2.pdf",
+     "number": "A-BOOK-2",
+     "title": "Architectural drawing book, part 2",
+     "discipline": "Architectural",
+     "sha256": "cba700a088c8c91bda47f696d7f4cb6a42170dc21a576d55a999f35e8c6dea0a",
+     "size": 18396280,
+     "pages": 9
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "cmhc-bc-sixplex",
+   "title": "CMHC BC Courtyard Sixplex (6 units, 577 sq.m)",
+   "detail": "CMHC Housing Design Catalogue architectural drawing book (MGA, 2025), split into two PDFs at a page break.",
+   "drawings": [
+    {
+     "path": "cmhc-bc-sixplex/CMHC-BC-Sixplex-Courtyard-1.pdf",
+     "number": "A-BOOK-1",
+     "title": "Architectural drawing book, part 1",
+     "discipline": "Architectural",
+     "sha256": "d688476a8f8a331ffccd9281a908b4daf868eb6de7ff0b941708d7f6f5da6623",
+     "size": 23132019,
+     "pages": 24
+    },
+    {
+     "path": "cmhc-bc-sixplex/CMHC-BC-Sixplex-Courtyard-2.pdf",
+     "number": "A-BOOK-2",
+     "title": "Architectural drawing book, part 2",
+     "discipline": "Architectural",
+     "sha256": "8d7ee6311e95fd5c129832d88fbdfc2c7beb4fe0c844c85c6d2e23d0d8bfc566",
+     "size": 3545259,
+     "pages": 25
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "whistler-emerald-uv",
+   "title": "Emerald UV Water Treatment Station (Whistler, BC)",
+   "detail": "Issued for Tender set (2026-01-12, HDR): general, architectural, civil, structural, mechanical, electrical, process and P&ID — 46 pages in one PDF.",
+   "drawings": [
+    {
+     "path": "whistler-emerald-uv/Whistler-Emerald-UV-IFT.pdf",
+     "number": "IFT-SET",
+     "title": "Complete IFT drawing set (G, A, C, S, M, E, D, Y)",
+     "discipline": "Architectural",
+     "sha256": "1f787e5afdf743e3177b63218bd04b86f089e1d0814fa2926be35bcdb1bea622",
+     "size": 13846010,
+     "pages": 46
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "pioneer-park-school",
+   "title": "Pioneer Park Public School — Interior Renovations (Kitchener, ON)",
+   "detail": "Issued-for-tender set (WRDSB RFT 7540): architectural, mechanical and electrical in one PDF.",
+   "drawings": [
+    {
+     "path": "pioneer-park-school/Pioneer-Park-School-Renovations.pdf",
+     "number": "IFT-SET",
+     "title": "Renovation drawing set (A, M, E)",
+     "discipline": "Architectural",
+     "sha256": "fa3ae9e59bd3aa8d48b65da42be42a7275f38c3943622a792127922b36b0dce7",
+     "size": 12421848,
+     "pages": 26
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "summerside-city-hall",
+   "title": "Summerside City Hall — Accessibility Upgrades (Summerside, PE)",
+   "detail": "Issued for Tender set (2026-10-23): architectural + electrical and a structural sheet — compact renovation set.",
+   "drawings": [
+    {
+     "path": "summerside-city-hall/Summerside-City-Hall-IFT.pdf",
+     "number": "IFT-SET",
+     "title": "IFT drawing set (A, E, S)",
+     "discipline": "Architectural",
+     "sha256": "4338f2d5376826e6db8e05de394c775cb0ca61527c5fa4050d33d03ebb312a48",
+     "size": 1690767,
+     "pages": 6
+    }
+   ],
+   "open": "MODULE_DRW"
+  },
+  {
+   "id": "lakehead-cases",
+   "title": "Lakehead University CASES Building (Thunder Bay, ON)",
+   "detail": "Addition & renovation, Issued for Permit (2016): architectural (A0.0 to A2.18) and structural sets from tender LU2015-74A.",
+   "drawings": [
+    {
+     "path": "lakehead-cases/Lakehead-CASES-Architectural.pdf",
+     "number": "A-SET",
+     "title": "Architectural set (A0.0 to A2.18)",
+     "discipline": "Architectural",
+     "sha256": "7dd965d715429b2fd8dafee46248425100707175b4123514b06fcb864830040b",
+     "size": 4461830,
+     "pages": 27
+    },
+    {
+     "path": "lakehead-cases/Lakehead-CASES-Structural.pdf",
+     "number": "S-SET",
+     "title": "Structural set",
+     "discipline": "Structural",
+     "sha256": "cbde3e1ae8f1509790d49c5d4670ea4b53faa561c6232b663da5729e398938f7",
+     "size": 9876571,
+     "pages": 13
+    }
+   ],
+   "open": "MODULE_DRW"
   }
  ]
 }
